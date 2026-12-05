@@ -1792,5 +1792,2929 @@
     "kcal_estime": {
       "gouter": 170
     }
+  },
+  {
+    "id": "curry-doux-poulet-coco",
+    "titre": "Curry doux de poulet au lait de coco, courgettes et riz basmati",
+    "emoji": "🍛",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 30,
+    "difficulte": 1,
+    "cuisine": "orientale",
+    "tags": [
+      "familial",
+      "batch",
+      "mijote"
+    ],
+    "composants": {
+      "proteine": [
+        "poulet"
+      ],
+      "feculent": [
+        "riz-basmati"
+      ],
+      "legumes": [
+        {
+          "aliment": "courgette",
+          "quantite": 120
+        },
+        {
+          "aliment": "poivron",
+          "quantite": 80
+        }
+      ],
+      "lipides": [
+        "lait-coco"
+      ],
+      "condiment": [
+        "epices"
+      ]
+    },
+    "aromates_libres": [
+      "1 oignon",
+      "1 gousse d'ail",
+      "1 cm de gingembre frais râpé",
+      "coriandre fraîche",
+      "jus de citron vert"
+    ],
+    "etapes": [
+      "Fais cuire le riz.",
+      "Fais revenir l'oignon émincé dans une cocotte avec 2 c. à soupe d'eau, jusqu'à ce qu'il soit tendre.",
+      "Ajoute l'ail, le gingembre et le curry doux (tes épices). Remue 1 minute pour réveiller les arômes.",
+      "Ajoute le poulet en morceaux, fais-le colorer 3 minutes.",
+      "Ajoute la courgette et le poivron en dés, puis le lait de coco. Laisse mijoter 15 minutes à couvert.",
+      "Termine avec le jus de citron vert et la coriandre."
+    ],
+    "astuce_gout": "Faire griller les épices 1 minute avant d'ajouter le liquide multiplie leur parfum. Prends bien un curry « doux » : c'est écrit sur le pot.",
+    "kcal_estime": {
+      "dejeuner": 520,
+      "diner": 490
+    }
+  },
+  {
+    "id": "wok-crevettes-brocoli-sesame",
+    "titre": "Wok de crevettes, brocoli et carottes au sésame",
+    "emoji": "🦐",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 20,
+    "difficulte": 1,
+    "cuisine": "asiatique",
+    "tags": [
+      "rapide",
+      "wok"
+    ],
+    "composants": {
+      "proteine": [
+        "crevettes"
+      ],
+      "feculent": [
+        "riz-complet"
+      ],
+      "legumes": [
+        {
+          "aliment": "brocoli",
+          "quantite": 130
+        },
+        {
+          "aliment": "carotte",
+          "quantite": 70
+        }
+      ],
+      "lipides": [
+        "huile-sesame"
+      ],
+      "condiment": [
+        "sauce-soja"
+      ]
+    },
+    "aromates_libres": [
+      "1 gousse d'ail",
+      "1 cm de gingembre frais",
+      "2 oignons nouveaux",
+      "coriandre"
+    ],
+    "etapes": [
+      "Fais cuire le riz complet.",
+      "Coupe le brocoli en petits bouquets et la carotte en fines lamelles.",
+      "Fais chauffer un wok à feu vif avec 3 c. à soupe d'eau. Fais sauter les légumes 4 minutes : ils doivent rester croquants.",
+      "Ajoute l'ail, le gingembre et les crevettes. Fais sauter 2 minutes.",
+      "Hors du feu, ajoute la sauce soja et l'huile de sésame. Parsème d'oignons nouveaux et de coriandre."
+    ],
+    "astuce_gout": "L'huile de sésame toastée se met à la fin, hors du feu : c'est elle qui donne le parfum du restaurant asiatique.",
+    "kcal_estime": {
+      "dejeuner": 430,
+      "diner": 420
+    }
+  },
+  {
+    "id": "lentilles-carottes-oeufs-mollets",
+    "titre": "Lentilles mijotées aux carottes et œufs mollets",
+    "emoji": "🫘",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 35,
+    "difficulte": 1,
+    "cuisine": "francaise",
+    "tags": [
+      "familial",
+      "batch",
+      "mijote",
+      "hiver"
+    ],
+    "composants": {
+      "proteine": [
+        "oeufs"
+      ],
+      "feculent": [
+        "lentilles-vertes"
+      ],
+      "legumes": [
+        {
+          "aliment": "carotte",
+          "quantite": 150
+        },
+        {
+          "aliment": "poireau",
+          "quantite": 50
+        }
+      ],
+      "lipides": [
+        "huile-olive"
+      ],
+      "condiment": [
+        "moutarde"
+      ]
+    },
+    "aromates_libres": [
+      "1 oignon piqué d'un clou de girofle",
+      "thym",
+      "laurier",
+      "persil",
+      "poivre"
+    ],
+    "etapes": [
+      "Mets les lentilles sèches dans une casserole avec 3 fois leur volume d'eau froide, l'oignon piqué, le thym et le laurier.",
+      "Porte à ébullition puis laisse frémir 15 minutes.",
+      "Ajoute les carottes en rondelles et le poireau émincé, et laisse cuire encore 10 minutes.",
+      "Pendant ce temps, fais cuire les œufs 6 minutes dans l'eau bouillante, puis écale-les.",
+      "Égoutte les lentilles et assaisonne-les avec la moutarde et l'huile d'olive. Sers avec les œufs et le persil."
+    ],
+    "astuce_gout": "La moutarde mélangée aux lentilles chaudes, c'est le goût du petit salé, sans le gras. Les lentilles se gardent 3 jours au frigo.",
+    "kcal_estime": {
+      "dejeuner": 470,
+      "diner": 450
+    }
+  },
+  {
+    "id": "frittata-courgettes-pommes-de-terre",
+    "titre": "Frittata courgettes-menthe et pommes de terre, salade au balsamique",
+    "emoji": "🍳",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 25,
+    "difficulte": 1,
+    "cuisine": "italienne",
+    "tags": [
+      "poele",
+      "lunchbox",
+      "restes"
+    ],
+    "composants": {
+      "proteine": [
+        "oeufs"
+      ],
+      "feculent": [
+        "pomme-de-terre"
+      ],
+      "legumes": [
+        {
+          "aliment": "courgette",
+          "quantite": 150
+        },
+        {
+          "aliment": "salade",
+          "quantite": 50
+        }
+      ],
+      "lipides": [
+        "parmesan"
+      ],
+      "condiment": [
+        "vinaigre-balsamique"
+      ]
+    },
+    "aromates_libres": [
+      "menthe fraîche",
+      "1 échalote",
+      "poivre"
+    ],
+    "etapes": [
+      "Coupe les pommes de terre cuites et la courgette en fines rondelles.",
+      "Fais dorer la courgette et l'échalote 5 minutes dans une poêle antiadhésive avec un fond d'eau.",
+      "Bats les œufs avec la menthe ciselée, la moitié du parmesan et le poivre.",
+      "Ajoute les pommes de terre dans la poêle, verse les œufs et fais cuire 8 minutes à feu doux, couvert.",
+      "Parsème le reste du parmesan. Sers avec la salade arrosée de vinaigre balsamique."
+    ],
+    "astuce_gout": "La menthe et la courgette, c'est un mariage italien très frais. La frittata est aussi bonne froide, dans une boîte pour le lendemain.",
+    "kcal_estime": {
+      "dejeuner": 400,
+      "diner": 370
+    }
+  },
+  {
+    "id": "bouillon-thai-crevettes",
+    "titre": "Bouillon thaï doux aux crevettes, champignons et riz",
+    "emoji": "🍜",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 25,
+    "difficulte": 1,
+    "cuisine": "asiatique",
+    "tags": [
+      "soupe",
+      "leger"
+    ],
+    "composants": {
+      "proteine": [
+        "crevettes"
+      ],
+      "feculent": [
+        "riz-basmati"
+      ],
+      "legumes": [
+        {
+          "aliment": "champignons",
+          "quantite": 80
+        },
+        {
+          "aliment": "carotte",
+          "quantite": 60
+        },
+        {
+          "aliment": "epinards",
+          "quantite": 60
+        }
+      ],
+      "lipides": [
+        "lait-coco"
+      ],
+      "condiment": [
+        "sauce-soja"
+      ]
+    },
+    "aromates_libres": [
+      "500 ml de bouillon de volaille dégraissé",
+      "1 bâton de citronnelle",
+      "1 cm de gingembre",
+      "coriandre",
+      "jus de citron vert"
+    ],
+    "etapes": [
+      "Fais cuire le riz.",
+      "Fais frémir le bouillon 10 minutes avec la citronnelle écrasée et le gingembre en lamelles.",
+      "Ajoute les champignons émincés et la carotte en julienne. Laisse cuire 5 minutes.",
+      "Ajoute le lait de coco, la sauce soja, les crevettes et les épinards. Chauffe 2 minutes sans faire bouillir.",
+      "Verse sur le riz dans un grand bol, avec la coriandre et le citron vert."
+    ],
+    "astuce_gout": "La citronnelle et le citron vert donnent le goût thaï, sans aucun piment. Écrase la citronnelle avec le plat d'un couteau pour qu'elle libère son parfum.",
+    "kcal_estime": {
+      "dejeuner": 450,
+      "diner": 420
+    }
+  },
+  {
+    "id": "hachis-patate-douce-dinde",
+    "titre": "Hachis parmentier de patate douce à la dinde",
+    "emoji": "🥘",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 50,
+    "difficulte": 2,
+    "cuisine": "francaise",
+    "tags": [
+      "four",
+      "familial",
+      "batch",
+      "dimanche"
+    ],
+    "composants": {
+      "proteine": [
+        "dinde"
+      ],
+      "feculent": [
+        "patate-douce"
+      ],
+      "legumes": [
+        {
+          "aliment": "carotte",
+          "quantite": 100
+        },
+        {
+          "aliment": "champignons",
+          "quantite": 100
+        }
+      ],
+      "lipides": [
+        "gruyere"
+      ],
+      "condiment": [
+        "epices"
+      ]
+    },
+    "aromates_libres": [
+      "1 oignon",
+      "1 gousse d'ail",
+      "thym",
+      "persil",
+      "1 pincée de muscade",
+      "un peu de bouillon"
+    ],
+    "etapes": [
+      "Fais cuire la patate douce en morceaux 20 minutes à la vapeur, puis écrase-la avec la muscade et un peu de bouillon.",
+      "Préchauffe le four à 200 °C.",
+      "Fais revenir l'oignon, l'ail, les carottes râpées et les champignons hachés 8 minutes dans une poêle avec un fond d'eau.",
+      "Ajoute la dinde hachée, le paprika doux (tes épices) et le thym. Fais cuire 5 minutes.",
+      "Mets la viande dans un plat, couvre de purée et parsème de gruyère râpé.",
+      "Enfourne 15 minutes, jusqu'à ce que ce soit doré."
+    ],
+    "astuce_gout": "Les carottes et champignons hachés dans la viande la rendent moelleuse et ajoutent du goût. Les petits-enfants n'y voient que du feu !",
+    "kcal_estime": {
+      "dejeuner": 520,
+      "diner": 480
+    }
+  },
+  {
+    "id": "pates-thon-tomates-capres",
+    "titre": "Pâtes complètes au thon, tomates fondues et câpres",
+    "emoji": "🍝",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 20,
+    "difficulte": 1,
+    "cuisine": "italienne",
+    "tags": [
+      "rapide",
+      "placard"
+    ],
+    "composants": {
+      "proteine": [
+        "thon"
+      ],
+      "feculent": [
+        "pates-completes"
+      ],
+      "legumes": [
+        {
+          "aliment": "tomate",
+          "quantite": 200
+        }
+      ],
+      "lipides": [
+        "huile-olive"
+      ],
+      "condiment": [
+        "capres"
+      ]
+    },
+    "aromates_libres": [
+      "1 gousse d'ail",
+      "basilic",
+      "origan",
+      "zeste de citron"
+    ],
+    "etapes": [
+      "Fais cuire les pâtes.",
+      "Fais fondre l'ail émincé et les tomates en dés 10 minutes dans une poêle, avec l'origan et un fond d'eau.",
+      "Ajoute le thon émietté et les câpres, réchauffe 2 minutes.",
+      "Mélange avec les pâtes égouttées, l'huile d'olive, le basilic et le zeste de citron."
+    ],
+    "astuce_gout": "Les câpres apportent le salé et l'acidité, et le zeste de citron allège le thon. Une recette de placard toujours prête (prends du thon Listao).",
+    "kcal_estime": {
+      "dejeuner": 480,
+      "diner": 470
+    }
+  },
+  {
+    "id": "taboule-quinoa-poulet",
+    "titre": "Taboulé de quinoa au poulet, concombre et menthe",
+    "emoji": "🥗",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 20,
+    "difficulte": 1,
+    "cuisine": "orientale",
+    "tags": [
+      "froid",
+      "lunchbox",
+      "ete"
+    ],
+    "composants": {
+      "proteine": [
+        "poulet"
+      ],
+      "feculent": [
+        "quinoa"
+      ],
+      "legumes": [
+        {
+          "aliment": "concombre",
+          "quantite": 100
+        },
+        {
+          "aliment": "tomate",
+          "quantite": 100
+        }
+      ],
+      "lipides": [
+        "huile-olive"
+      ],
+      "condiment": [
+        "olives"
+      ]
+    },
+    "aromates_libres": [
+      "menthe",
+      "persil plat",
+      "jus d'1 citron",
+      "1 oignon nouveau",
+      "1 pincée de cumin"
+    ],
+    "etapes": [
+      "Fais cuire le quinoa, puis rince-le à l'eau froide.",
+      "Fais griller le poulet à la poêle, puis coupe-le en lamelles.",
+      "Coupe le concombre et les tomates en petits dés, cisèle beaucoup de menthe et de persil.",
+      "Mélange tout avec le jus de citron, l'huile d'olive, le cumin et les olives coupées."
+    ],
+    "astuce_gout": "Dans un vrai taboulé, il y a plus d'herbes que de graines. N'aie pas peur de mettre tout le bouquet de menthe et de persil.",
+    "kcal_estime": {
+      "dejeuner": 480,
+      "diner": 470
+    }
+  },
+  {
+    "id": "poisson-puree-epinards-sauce-vierge",
+    "titre": "Poisson blanc, purée à l'huile d'olive, épinards et sauce vierge",
+    "emoji": "🐠",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 30,
+    "difficulte": 2,
+    "cuisine": "mediterraneenne",
+    "tags": [
+      "dimanche"
+    ],
+    "composants": {
+      "proteine": [
+        "poisson-blanc"
+      ],
+      "feculent": [
+        "pomme-de-terre"
+      ],
+      "legumes": [
+        {
+          "aliment": "epinards",
+          "quantite": 150
+        },
+        {
+          "aliment": "tomate",
+          "quantite": 50
+        }
+      ],
+      "lipides": [
+        "huile-olive"
+      ],
+      "condiment": [
+        "olives"
+      ]
+    },
+    "aromates_libres": [
+      "basilic",
+      "jus de citron",
+      "1 gousse d'ail",
+      "1 échalote",
+      "poivre"
+    ],
+    "etapes": [
+      "Fais cuire les pommes de terre à l'eau, puis écrase-les avec la moitié de l'huile d'olive et un peu d'eau de cuisson.",
+      "Prépare la sauce vierge : tomate en tout petits dés, olives hachées, échalote, basilic, jus de citron et le reste de l'huile.",
+      "Fais tomber les épinards 2 minutes à la poêle avec l'ail.",
+      "Fais cuire le poisson 4 minutes à la vapeur ou à la poêle antiadhésive.",
+      "Sers le poisson sur la purée et les épinards, nappé de sauce vierge."
+    ],
+    "astuce_gout": "La sauce vierge crue (tomate, olive, basilic, citron) donne au poisson blanc un goût de vacances. C'est la sauce des chefs pour le poisson.",
+    "kcal_estime": {
+      "dejeuner": 400,
+      "diner": 390
+    }
+  },
+  {
+    "id": "bowl-pois-chiches-roties-oeuf",
+    "titre": "Bowl de pois chiches rôtis au paprika, œuf mollet et carottes",
+    "emoji": "🥙",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 30,
+    "difficulte": 1,
+    "cuisine": "orientale",
+    "tags": [
+      "four",
+      "lunchbox"
+    ],
+    "composants": {
+      "proteine": [
+        "oeufs"
+      ],
+      "feculent": [
+        "pois-chiches"
+      ],
+      "legumes": [
+        {
+          "aliment": "carotte",
+          "quantite": 100
+        },
+        {
+          "aliment": "chou",
+          "quantite": 100
+        }
+      ],
+      "lipides": [
+        "huile-olive"
+      ],
+      "condiment": [
+        "epices"
+      ]
+    },
+    "aromates_libres": [
+      "jus de citron",
+      "coriandre",
+      "1 gousse d'ail",
+      "poivre"
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C. Sèche bien les pois chiches avec un torchon.",
+      "Mélange-les avec la moitié de l'huile et les épices (paprika doux et cumin), et fais-les rôtir 20 minutes.",
+      "Fais cuire les œufs 6 minutes, puis écale-les.",
+      "Râpe les carottes et émince finement le chou. Assaisonne avec le citron, l'ail et le reste de l'huile.",
+      "Dans un bol, dispose les crudités, les pois chiches croustillants et les œufs coupés en deux, avec la coriandre."
+    ],
+    "astuce_gout": "Les pois chiches rôtis deviennent croustillants comme des chips. Bien les sécher avant de les mettre au four, c'est tout le secret.",
+    "kcal_estime": {
+      "dejeuner": 470,
+      "diner": 450
+    }
+  },
+  {
+    "id": "riz-saute-oeufs-legumes",
+    "titre": "Riz sauté aux œufs et petits légumes, façon cantonaise",
+    "emoji": "🍚",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 15,
+    "difficulte": 1,
+    "cuisine": "asiatique",
+    "tags": [
+      "rapide",
+      "restes",
+      "wok"
+    ],
+    "composants": {
+      "proteine": [
+        "oeufs"
+      ],
+      "feculent": [
+        "riz-basmati"
+      ],
+      "legumes": [
+        {
+          "aliment": "carotte",
+          "quantite": 80
+        },
+        {
+          "aliment": "champignons",
+          "quantite": 70
+        },
+        {
+          "aliment": "poivron",
+          "quantite": 50
+        }
+      ],
+      "lipides": [
+        "huile-sesame"
+      ],
+      "condiment": [
+        "sauce-soja"
+      ]
+    },
+    "aromates_libres": [
+      "2 oignons nouveaux",
+      "1 gousse d'ail",
+      "1 cm de gingembre"
+    ],
+    "etapes": [
+      "Utilise du riz cuit la veille, bien froid : il sautera sans coller.",
+      "Fais sauter les légumes en petits dés 4 minutes à feu vif dans un wok, avec un fond d'eau, l'ail et le gingembre.",
+      "Pousse les légumes sur le côté, casse les œufs dans le wok et brouille-les.",
+      "Ajoute le riz, mélange et fais sauter 3 minutes.",
+      "Hors du feu, ajoute la sauce soja, l'huile de sésame et les oignons nouveaux."
+    ],
+    "astuce_gout": "Le riz de la veille est le meilleur pour le riz sauté : les grains restent séparés et dorent. Parfait pour finir les restes !",
+    "kcal_estime": {
+      "dejeuner": 430,
+      "diner": 400
+    }
+  },
+  {
+    "id": "gratin-pates-jambon-brocoli",
+    "titre": "Gratin de pâtes complètes, jambon et brocoli",
+    "emoji": "🧀",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 35,
+    "difficulte": 1,
+    "cuisine": "francaise",
+    "tags": [
+      "four",
+      "familial",
+      "batch"
+    ],
+    "composants": {
+      "proteine": [
+        "jambon"
+      ],
+      "feculent": [
+        "pates-completes"
+      ],
+      "legumes": [
+        {
+          "aliment": "brocoli",
+          "quantite": 200
+        }
+      ],
+      "lipides": [
+        "gruyere"
+      ],
+      "condiment": [
+        "moutarde"
+      ]
+    },
+    "aromates_libres": [
+      "100 ml de bouillon de volaille dégraissé",
+      "1 pincée de muscade",
+      "poivre",
+      "persil"
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C.",
+      "Fais cuire les pâtes 2 minutes de moins qu'indiqué. Ajoute le brocoli en petits bouquets dans l'eau 4 minutes avant la fin.",
+      "Mélange le bouillon chaud avec la moutarde, la muscade et le poivre.",
+      "Dans un plat, mets pâtes, brocoli, jambon en lanières et la sauce. Mélange.",
+      "Parsème de gruyère et enfourne 15 minutes."
+    ],
+    "astuce_gout": "La moutarde dans le bouillon fait une sauce qui a du goût sans crème. Le gruyère, râpé finement, couvre tout le plat.",
+    "kcal_estime": {
+      "dejeuner": 480,
+      "diner": 470
+    }
+  },
+  {
+    "id": "poulet-basquaise-doux",
+    "titre": "Poulet basquaise tout doux, poivrons et riz complet",
+    "emoji": "🫑",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 40,
+    "difficulte": 1,
+    "cuisine": "francaise",
+    "tags": [
+      "mijote",
+      "familial",
+      "batch"
+    ],
+    "composants": {
+      "proteine": [
+        "poulet"
+      ],
+      "feculent": [
+        "riz-complet"
+      ],
+      "legumes": [
+        {
+          "aliment": "poivron",
+          "quantite": 120
+        },
+        {
+          "aliment": "tomate",
+          "quantite": 80
+        }
+      ],
+      "lipides": [
+        "huile-olive"
+      ],
+      "condiment": [
+        "epices"
+      ]
+    },
+    "aromates_libres": [
+      "1 oignon",
+      "2 gousses d'ail",
+      "thym",
+      "laurier",
+      "persil"
+    ],
+    "etapes": [
+      "Fais cuire le riz complet.",
+      "Fais dorer le poulet en morceaux dans une cocotte avec l'huile d'olive. Réserve.",
+      "Fais fondre l'oignon et les poivrons en lanières 10 minutes dans la cocotte.",
+      "Ajoute l'ail, les tomates en dés, le paprika doux (tes épices), le thym et le laurier.",
+      "Remets le poulet, couvre et laisse mijoter 20 minutes. Parsème de persil."
+    ],
+    "astuce_gout": "La vraie basquaise se fait au piment d'Espelette. Ici, le paprika doux donne la couleur et le parfum, sans piquer.",
+    "kcal_estime": {
+      "dejeuner": 500,
+      "diner": 490
+    }
+  },
+  {
+    "id": "escalope-dinde-champignons-creme",
+    "titre": "Escalope de dinde à la crème de champignons et tagliatelles complètes",
+    "emoji": "🍄",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 25,
+    "difficulte": 1,
+    "cuisine": "francaise",
+    "tags": [
+      "poele",
+      "familial"
+    ],
+    "composants": {
+      "proteine": [
+        "dinde"
+      ],
+      "feculent": [
+        "pates-completes"
+      ],
+      "legumes": [
+        {
+          "aliment": "champignons",
+          "quantite": 200
+        }
+      ],
+      "lipides": [
+        "creme-legere"
+      ],
+      "condiment": [
+        "moutarde"
+      ]
+    },
+    "aromates_libres": [
+      "1 échalote",
+      "persil",
+      "thym",
+      "poivre"
+    ],
+    "etapes": [
+      "Fais cuire les pâtes.",
+      "Fais dorer l'escalope 3 minutes de chaque côté dans une poêle antiadhésive. Réserve-la au chaud.",
+      "Dans la même poêle, fais revenir l'échalote et les champignons émincés 8 minutes, jusqu'à ce que leur eau s'évapore.",
+      "Ajoute la crème, la moutarde et le thym. Laisse réduire 2 minutes.",
+      "Remets l'escalope dans la sauce et sers avec les pâtes et le persil."
+    ],
+    "astuce_gout": "Laisse bien dorer les champignons avant d'ajouter la crème : c'est là qu'ils prennent leur goût de sous-bois.",
+    "kcal_estime": {
+      "dejeuner": 520,
+      "diner": 490
+    }
+  },
+  {
+    "id": "salade-nicoise",
+    "titre": "Salade niçoise au thon, pommes de terre et haricots verts",
+    "emoji": "🥗",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 25,
+    "difficulte": 1,
+    "cuisine": "mediterraneenne",
+    "tags": [
+      "froid",
+      "ete",
+      "lunchbox"
+    ],
+    "composants": {
+      "proteine": [
+        "thon"
+      ],
+      "feculent": [
+        "pomme-de-terre"
+      ],
+      "legumes": [
+        {
+          "aliment": "haricots-verts",
+          "quantite": 100
+        },
+        {
+          "aliment": "tomate",
+          "quantite": 80
+        },
+        {
+          "aliment": "salade",
+          "quantite": 40
+        }
+      ],
+      "lipides": [
+        "huile-olive"
+      ],
+      "condiment": [
+        "olives"
+      ]
+    },
+    "aromates_libres": [
+      "basilic",
+      "1 oignon rouge",
+      "jus de citron",
+      "poivre"
+    ],
+    "etapes": [
+      "Fais cuire les pommes de terre et les haricots verts à l'eau. Laisse refroidir.",
+      "Coupe les tomates en quartiers et l'oignon rouge en fines lamelles.",
+      "Dans une assiette, dispose la salade, les pommes de terre en rondelles, les haricots verts, les tomates, le thon et les olives.",
+      "Arrose d'huile d'olive et de jus de citron, poivre et ajoute le basilic."
+    ],
+    "astuce_gout": "Assaisonne les pommes de terre encore tièdes avec le citron : elles prennent tout le goût. L'oignon rouge en lamelles fines reste doux.",
+    "kcal_estime": {
+      "dejeuner": 430,
+      "diner": 420
+    }
+  },
+  {
+    "id": "croque-monsieur-salade",
+    "titre": "Croque-monsieur au pain complet et grande salade",
+    "emoji": "🥪",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 15,
+    "difficulte": 1,
+    "cuisine": "francaise",
+    "tags": [
+      "rapide",
+      "four",
+      "familial"
+    ],
+    "composants": {
+      "proteine": [
+        "jambon"
+      ],
+      "feculent": [
+        "pain-complet"
+      ],
+      "legumes": [
+        {
+          "aliment": "salade",
+          "quantite": 80
+        },
+        {
+          "aliment": "tomate",
+          "quantite": 70
+        },
+        {
+          "aliment": "concombre",
+          "quantite": 50
+        }
+      ],
+      "lipides": [
+        "gruyere"
+      ],
+      "condiment": [
+        "moutarde"
+      ]
+    },
+    "aromates_libres": [
+      "ciboulette",
+      "jus de citron",
+      "poivre"
+    ],
+    "etapes": [
+      "Préchauffe le four en position gril.",
+      "Tartine les tranches de pain d'une fine couche de moutarde.",
+      "Garnis de jambon et de gruyère râpé, referme.",
+      "Fais dorer 5 minutes de chaque côté sous le gril.",
+      "Sers avec la salade, les tomates et le concombre arrosés de citron et de ciboulette."
+    ],
+    "astuce_gout": "La moutarde remplace la béchamel : le croque reste fondant et a du caractère, sans gras en plus.",
+    "kcal_estime": {
+      "dejeuner": 400,
+      "diner": 370
+    }
+  },
+  {
+    "id": "boulettes-poulet-tomate-quinoa",
+    "titre": "Boulettes de poulet aux herbes, sauce tomate et quinoa",
+    "emoji": "🧆",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 35,
+    "difficulte": 2,
+    "cuisine": "mediterraneenne",
+    "tags": [
+      "familial",
+      "batch"
+    ],
+    "composants": {
+      "proteine": [
+        "poulet"
+      ],
+      "feculent": [
+        "quinoa"
+      ],
+      "legumes": [
+        {
+          "aliment": "tomate",
+          "quantite": 150
+        },
+        {
+          "aliment": "courgette",
+          "quantite": 50
+        }
+      ],
+      "lipides": [
+        "parmesan"
+      ],
+      "condiment": [
+        "epices"
+      ]
+    },
+    "aromates_libres": [
+      "persil",
+      "basilic",
+      "1 gousse d'ail",
+      "1 oignon",
+      "zeste de citron"
+    ],
+    "etapes": [
+      "Mixe le poulet avec le persil, l'ail, le zeste de citron et les épices (cumin et paprika doux). Forme des petites boulettes.",
+      "Fais-les dorer dans une poêle antiadhésive 5 minutes, en les roulant.",
+      "Ajoute l'oignon, les tomates concassées et la courgette râpée. Laisse mijoter 15 minutes.",
+      "Pendant ce temps, fais cuire le quinoa.",
+      "Sers les boulettes sur le quinoa, avec le parmesan râpé et le basilic."
+    ],
+    "astuce_gout": "Le zeste de citron dans les boulettes les rend légères et parfumées. Fais-en le double : elles se congèlent très bien.",
+    "kcal_estime": {
+      "dejeuner": 480,
+      "diner": 470
+    }
+  },
+  {
+    "id": "veloute-potiron-tartines-jambon",
+    "titre": "Velouté de potiron à la crème et tartines au jambon",
+    "emoji": "🎃",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 35,
+    "difficulte": 1,
+    "cuisine": "francaise",
+    "tags": [
+      "soupe",
+      "hiver",
+      "batch"
+    ],
+    "composants": {
+      "proteine": [
+        "jambon"
+      ],
+      "feculent": [
+        "pain-complet"
+      ],
+      "legumes": [
+        {
+          "aliment": "potiron",
+          "quantite": 300
+        },
+        {
+          "aliment": "carotte",
+          "quantite": 100
+        }
+      ],
+      "lipides": [
+        "creme-legere"
+      ],
+      "condiment": [
+        "epices"
+      ]
+    },
+    "aromates_libres": [
+      "1 oignon",
+      "bouillon de légumes dégraissé",
+      "1 pincée de muscade",
+      "ciboulette"
+    ],
+    "etapes": [
+      "Coupe le potiron, les carottes et l'oignon en morceaux.",
+      "Couvre-les de bouillon et fais cuire 20 minutes.",
+      "Mixe avec la crème, les épices (curry doux ou cumin) et la muscade.",
+      "Fais griller le pain, garnis de jambon. Sers avec le velouté parsemé de ciboulette."
+    ],
+    "astuce_gout": "Une pointe de curry doux ou de cumin dans le potiron, c'est magique. Fais-en une grande marmite : le velouté se congèle en portions.",
+    "kcal_estime": {
+      "dejeuner": 400,
+      "diner": 360
+    }
+  },
+  {
+    "id": "boeuf-carottes-mijote",
+    "titre": "Bœuf-carottes mijoté et pommes de terre vapeur",
+    "emoji": "🥕",
+    "repas": [
+      "dejeuner"
+    ],
+    "temps": 150,
+    "difficulte": 1,
+    "cuisine": "francaise",
+    "tags": [
+      "mijote",
+      "dimanche",
+      "familial",
+      "batch",
+      "hiver"
+    ],
+    "composants": {
+      "proteine": [
+        "boeuf"
+      ],
+      "feculent": [
+        "pomme-de-terre"
+      ],
+      "legumes": [
+        {
+          "aliment": "carotte",
+          "quantite": 200
+        }
+      ],
+      "lipides": [
+        "huile-olive"
+      ],
+      "condiment": [
+        "moutarde"
+      ]
+    },
+    "aromates_libres": [
+      "2 oignons",
+      "2 gousses d'ail",
+      "thym",
+      "laurier",
+      "persil",
+      "500 ml de bouillon de bœuf dégraissé"
+    ],
+    "etapes": [
+      "Coupe le bœuf (paleron ou joue) en gros cubes et fais-le dorer dans une cocotte avec l'huile d'olive.",
+      "Ajoute les oignons émincés, l'ail, le thym et le laurier, puis le bouillon.",
+      "Couvre et laisse mijoter 1 h 30 à feu très doux.",
+      "Ajoute les carottes en rondelles épaisses, et laisse cuire encore 45 minutes.",
+      "Fais cuire les pommes de terre à la vapeur. Sers avec le persil et la moutarde à part."
+    ],
+    "astuce_gout": "Plus c'est long, plus c'est bon : le bœuf devient fondant et les carottes caramélisent dans le jus. C'est encore meilleur réchauffé le lendemain.",
+    "kcal_estime": {
+      "dejeuner": 560
+    }
+  },
+  {
+    "id": "poke-bowl-saumon-avocat",
+    "titre": "Poké bowl saumon-avocat, riz et crudités",
+    "emoji": "🍣",
+    "repas": [
+      "dejeuner"
+    ],
+    "temps": 25,
+    "difficulte": 1,
+    "cuisine": "asiatique",
+    "tags": [
+      "froid",
+      "ete"
+    ],
+    "composants": {
+      "proteine": [
+        "saumon"
+      ],
+      "feculent": [
+        "riz-basmati"
+      ],
+      "legumes": [
+        {
+          "aliment": "concombre",
+          "quantite": 80
+        },
+        {
+          "aliment": "carotte",
+          "quantite": 70
+        },
+        {
+          "aliment": "radis",
+          "quantite": 50
+        }
+      ],
+      "lipides": [
+        "avocat",
+        "huile-sesame"
+      ],
+      "condiment": [
+        "sauce-soja"
+      ]
+    },
+    "aromates_libres": [
+      "jus de citron vert",
+      "1 cm de gingembre râpé",
+      "coriandre",
+      "1 oignon nouveau"
+    ],
+    "etapes": [
+      "Fais cuire le riz, puis laisse-le tiédir.",
+      "Fais cuire le saumon 8 minutes à la vapeur, laisse refroidir et coupe-le en cubes.",
+      "Mélange la sauce soja, l'huile de sésame, le citron vert et le gingembre. Fais mariner le saumon 5 minutes dedans.",
+      "Coupe le concombre, l'avocat et les radis en dés, et râpe la carotte.",
+      "Dans un bol, dispose le riz, puis chaque ingrédient en petits tas. Arrose du reste de sauce et parsème de coriandre."
+    ],
+    "astuce_gout": "La marinade soja-citron vert-gingembre fait tout le goût du poké. Les couleurs dans le bol, ça ouvre l'appétit.",
+    "kcal_estime": {
+      "dejeuner": 620
+    }
+  },
+  {
+    "id": "steak-puree-petits-pois-menthe",
+    "titre": "Steak, purée de petits pois à la menthe et carottes rôties",
+    "emoji": "🥩",
+    "repas": [
+      "dejeuner"
+    ],
+    "temps": 25,
+    "difficulte": 1,
+    "cuisine": "francaise",
+    "tags": [
+      "poele",
+      "four"
+    ],
+    "composants": {
+      "proteine": [
+        "boeuf"
+      ],
+      "feculent": [
+        "petits-pois"
+      ],
+      "legumes": [
+        {
+          "aliment": "carotte",
+          "quantite": 200
+        }
+      ],
+      "lipides": [
+        "huile-olive",
+        "creme-legere"
+      ],
+      "condiment": [
+        "moutarde"
+      ]
+    },
+    "aromates_libres": [
+      "menthe fraîche",
+      "thym",
+      "1 gousse d'ail",
+      "poivre"
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C. Coupe les carottes en bâtonnets, mélange-les avec l'huile d'olive et le thym, enfourne 25 minutes.",
+      "Fais cuire les petits pois 8 minutes dans l'eau bouillante.",
+      "Mixe-les avec la crème, la menthe et l'ail : la purée est d'un vert éclatant.",
+      "Fais cuire le steak à la poêle très chaude, 2 à 3 minutes de chaque côté. Laisse-le reposer 2 minutes.",
+      "Sers avec la moutarde."
+    ],
+    "astuce_gout": "Une purée de petits pois à la menthe, c'est sucré et frais. Laisser reposer le steak garde son jus à l'intérieur.",
+    "kcal_estime": {
+      "dejeuner": 600
+    }
+  },
+  {
+    "id": "maquereau-pommes-de-terre-betterave",
+    "titre": "Maquereau, pommes de terre tièdes et salade de betterave",
+    "emoji": "🐟",
+    "repas": [
+      "dejeuner"
+    ],
+    "temps": 20,
+    "difficulte": 1,
+    "cuisine": "francaise",
+    "tags": [
+      "rapide",
+      "placard"
+    ],
+    "composants": {
+      "proteine": [
+        "maquereau"
+      ],
+      "feculent": [
+        "pomme-de-terre"
+      ],
+      "legumes": [
+        {
+          "aliment": "betterave",
+          "quantite": 120
+        },
+        {
+          "aliment": "salade",
+          "quantite": 50
+        }
+      ],
+      "lipides": [
+        "huile-noix"
+      ],
+      "condiment": [
+        "vinaigre-cidre"
+      ]
+    },
+    "aromates_libres": [
+      "1 échalote",
+      "ciboulette",
+      "aneth",
+      "poivre"
+    ],
+    "etapes": [
+      "Fais cuire les pommes de terre à l'eau.",
+      "Coupe la betterave en dés. Cisèle l'échalote, la ciboulette et l'aneth.",
+      "Fouette le vinaigre de cidre et l'huile de noix avec l'échalote.",
+      "Coupe les pommes de terre tièdes en rondelles et arrose-les de la moitié de la vinaigrette.",
+      "Dispose la salade, la betterave, les pommes de terre et le maquereau émietté. Ajoute le reste de vinaigrette et les herbes."
+    ],
+    "astuce_gout": "L'huile de noix et la betterave s'entendent à merveille, et l'aneth adoucit le goût fort du maquereau.",
+    "kcal_estime": {
+      "dejeuner": 480
+    }
+  },
+  {
+    "id": "rillettes-sardines-crudites",
+    "titre": "Rillettes de sardines au citron, tartines et crudités",
+    "emoji": "🥖",
+    "repas": [
+      "dejeuner"
+    ],
+    "temps": 15,
+    "difficulte": 1,
+    "cuisine": "francaise",
+    "tags": [
+      "rapide",
+      "sans-cuisson",
+      "placard"
+    ],
+    "composants": {
+      "proteine": [
+        "sardines"
+      ],
+      "feculent": [
+        "pain-complet"
+      ],
+      "legumes": [
+        {
+          "aliment": "radis",
+          "quantite": 60
+        },
+        {
+          "aliment": "concombre",
+          "quantite": 70
+        },
+        {
+          "aliment": "carotte",
+          "quantite": 70
+        }
+      ],
+      "lipides": [
+        "huile-olive"
+      ],
+      "condiment": [
+        "moutarde"
+      ]
+    },
+    "aromates_libres": [
+      "jus et zeste d'1 citron",
+      "ciboulette",
+      "1 échalote",
+      "poivre"
+    ],
+    "etapes": [
+      "Égoutte les sardines et retire l'arête centrale si tu veux.",
+      "Écrase-les à la fourchette avec la moutarde, le jus et le zeste de citron, l'échalote et la ciboulette.",
+      "Coupe les crudités en bâtonnets et arrose-les d'huile d'olive et de citron.",
+      "Tartine les rillettes sur le pain grillé."
+    ],
+    "astuce_gout": "Le citron et la moutarde transforment une boîte de sardines en rillettes de bistrot. Parfait pour un déjeuner sur le pouce.",
+    "kcal_estime": {
+      "dejeuner": 480
+    }
+  },
+  {
+    "id": "filet-mignon-moutarde-ancienne",
+    "titre": "Filet mignon à la moutarde à l'ancienne, haricots verts et pommes de terre",
+    "emoji": "🐖",
+    "repas": [
+      "dejeuner"
+    ],
+    "temps": 40,
+    "difficulte": 2,
+    "cuisine": "francaise",
+    "tags": [
+      "four",
+      "dimanche",
+      "familial"
+    ],
+    "composants": {
+      "proteine": [
+        "filet-mignon"
+      ],
+      "feculent": [
+        "pomme-de-terre"
+      ],
+      "legumes": [
+        {
+          "aliment": "haricots-verts",
+          "quantite": 200
+        }
+      ],
+      "lipides": [
+        "creme-legere"
+      ],
+      "condiment": [
+        "moutarde"
+      ]
+    },
+    "aromates_libres": [
+      "thym",
+      "romarin",
+      "2 gousses d'ail",
+      "1 échalote",
+      "poivre"
+    ],
+    "etapes": [
+      "Préchauffe le four à 180 °C.",
+      "Badigeonne le filet mignon de la moitié de la moutarde, parsème de thym et de romarin.",
+      "Fais-le dorer de tous les côtés dans une poêle chaude, puis enfourne 25 minutes avec les pommes de terre coupées en deux et l'ail.",
+      "Pendant ce temps, fais cuire les haricots verts à la vapeur.",
+      "Déglace la poêle avec l'échalote, la crème et le reste de la moutarde. Coupe le filet en tranches et nappe de sauce."
+    ],
+    "astuce_gout": "Le filet mignon est maigre et tendre comme du veau. Les grains de la moutarde à l'ancienne croquent sous la dent et parfument la sauce.",
+    "kcal_estime": {
+      "dejeuner": 520
+    }
+  },
+  {
+    "id": "piccata-veau-citron-capres",
+    "titre": "Piccata de veau au citron et câpres, pâtes et épinards",
+    "emoji": "🍋",
+    "repas": [
+      "dejeuner"
+    ],
+    "temps": 20,
+    "difficulte": 1,
+    "cuisine": "italienne",
+    "tags": [
+      "rapide",
+      "poele"
+    ],
+    "composants": {
+      "proteine": [
+        "escalope-veau"
+      ],
+      "feculent": [
+        "pates"
+      ],
+      "legumes": [
+        {
+          "aliment": "epinards",
+          "quantite": 200
+        }
+      ],
+      "lipides": [
+        "huile-olive",
+        "parmesan"
+      ],
+      "condiment": [
+        "capres"
+      ]
+    },
+    "aromates_libres": [
+      "jus et zeste d'1 citron",
+      "persil plat",
+      "1 gousse d'ail",
+      "un peu de bouillon"
+    ],
+    "etapes": [
+      "Fais cuire les pâtes.",
+      "Aplatis l'escalope et fais-la dorer 2 minutes de chaque côté dans la poêle avec l'huile d'olive. Réserve.",
+      "Dans la poêle, verse un peu de bouillon, le jus de citron et les câpres. Laisse réduire 1 minute.",
+      "Fais tomber les épinards avec l'ail dans une autre poêle.",
+      "Remets l'escalope dans la sauce. Sers avec les pâtes, les épinards, le parmesan râpé, le zeste et le persil."
+    ],
+    "astuce_gout": "Citron et câpres, c'est la sauce italienne classique pour le veau : vive, acidulée, et prête en 2 minutes.",
+    "kcal_estime": {
+      "dejeuner": 560
+    }
+  },
+  {
+    "id": "salade-haricots-blancs-crevettes",
+    "titre": "Salade tiède de haricots blancs, crevettes et tomates",
+    "emoji": "🦐",
+    "repas": [
+      "dejeuner"
+    ],
+    "temps": 15,
+    "difficulte": 1,
+    "cuisine": "mediterraneenne",
+    "tags": [
+      "rapide",
+      "ete",
+      "lunchbox"
+    ],
+    "composants": {
+      "proteine": [
+        "crevettes"
+      ],
+      "feculent": [
+        "haricots-blancs"
+      ],
+      "legumes": [
+        {
+          "aliment": "tomate",
+          "quantite": 100
+        },
+        {
+          "aliment": "salade",
+          "quantite": 50
+        },
+        {
+          "aliment": "poivron",
+          "quantite": 50
+        }
+      ],
+      "lipides": [
+        "huile-olive",
+        "parmesan"
+      ],
+      "condiment": [
+        "vinaigre-vin"
+      ]
+    },
+    "aromates_libres": [
+      "1 gousse d'ail",
+      "romarin",
+      "persil",
+      "jus de citron"
+    ],
+    "etapes": [
+      "Fais chauffer les haricots blancs égouttés avec l'ail et le romarin dans un peu d'eau, 3 minutes.",
+      "Fais sauter les crevettes 2 minutes dans une poêle chaude.",
+      "Coupe les tomates et le poivron en dés.",
+      "Mélange haricots tièdes, crevettes, légumes et salade avec l'huile d'olive, le vinaigre et le citron.",
+      "Parsème de copeaux de parmesan et de persil."
+    ],
+    "astuce_gout": "Les haricots blancs encore tièdes boivent la vinaigrette. Le romarin leur donne un goût de Toscane.",
+    "kcal_estime": {
+      "dejeuner": 520
+    }
+  },
+  {
+    "id": "keftas-boeuf-boulgour-concombre",
+    "titre": "Keftas de bœuf au cumin doux, boulgour et salade concombre-feta",
+    "emoji": "🧆",
+    "repas": [
+      "dejeuner"
+    ],
+    "temps": 30,
+    "difficulte": 2,
+    "cuisine": "orientale",
+    "tags": [
+      "poele",
+      "familial"
+    ],
+    "composants": {
+      "proteine": [
+        "boeuf"
+      ],
+      "feculent": [
+        "boulgour"
+      ],
+      "legumes": [
+        {
+          "aliment": "concombre",
+          "quantite": 100
+        },
+        {
+          "aliment": "tomate",
+          "quantite": 100
+        }
+      ],
+      "lipides": [
+        "huile-olive",
+        "feta"
+      ],
+      "condiment": [
+        "epices"
+      ]
+    },
+    "aromates_libres": [
+      "1 oignon",
+      "persil",
+      "menthe",
+      "coriandre",
+      "jus de citron"
+    ],
+    "etapes": [
+      "Mélange le bœuf haché avec l'oignon râpé, le persil, la coriandre et les épices (cumin et coriandre moulue). Forme des petits boudins.",
+      "Fais cuire le boulgour.",
+      "Fais dorer les keftas 6 à 8 minutes dans une poêle chaude, en les retournant.",
+      "Coupe le concombre et les tomates en dés. Assaisonne avec l'huile d'olive, le citron et la menthe, puis émiette la feta.",
+      "Sers les keftas sur le boulgour, avec la salade."
+    ],
+    "astuce_gout": "Cumin et coriandre moulue sont des épices douces, chaleureuses et pas piquantes. Elles donnent le goût oriental des keftas.",
+    "kcal_estime": {
+      "dejeuner": 640
+    }
+  },
+  {
+    "id": "burger-maison",
+    "titre": "Burger maison au pain complet et crudités",
+    "emoji": "🍔",
+    "repas": [
+      "dejeuner"
+    ],
+    "temps": 20,
+    "difficulte": 1,
+    "cuisine": "familiale",
+    "tags": [
+      "familial",
+      "poele",
+      "week-end"
+    ],
+    "composants": {
+      "proteine": [
+        "boeuf"
+      ],
+      "feculent": [
+        "pain-complet"
+      ],
+      "legumes": [
+        {
+          "aliment": "salade",
+          "quantite": 30
+        },
+        {
+          "aliment": "tomate",
+          "quantite": 60
+        },
+        {
+          "aliment": "carotte",
+          "quantite": 60
+        }
+      ],
+      "lipides": [
+        "gruyere"
+      ],
+      "condiment": [
+        "cornichons"
+      ]
+    },
+    "aromates_libres": [
+      "1 oignon rouge",
+      "poivre",
+      "jus de citron"
+    ],
+    "etapes": [
+      "Fais cuire le steak haché à la poêle, à ton goût.",
+      "Pose le gruyère dessus 1 minute avant la fin : il fond.",
+      "Fais griller le pain coupé en deux.",
+      "Monte le burger : pain, salade, steak, tomate, oignon rouge, cornichons en lamelles, pain.",
+      "Sers avec des bâtonnets de carotte au citron."
+    ],
+    "astuce_gout": "Les cornichons en lamelles remplacent la sauce : ils apportent le croquant et le vinaigré du vrai burger.",
+    "kcal_estime": {
+      "dejeuner": 560
+    }
+  },
+  {
+    "id": "pates-pesto-poulet-haricots-verts",
+    "titre": "Pâtes au pesto, poulet grillé et haricots verts",
+    "emoji": "🌿",
+    "repas": [
+      "dejeuner"
+    ],
+    "temps": 20,
+    "difficulte": 1,
+    "cuisine": "italienne",
+    "tags": [
+      "rapide",
+      "familial"
+    ],
+    "composants": {
+      "proteine": [
+        "poulet"
+      ],
+      "feculent": [
+        "pates"
+      ],
+      "legumes": [
+        {
+          "aliment": "haricots-verts",
+          "quantite": 150
+        },
+        {
+          "aliment": "tomates-cerises",
+          "quantite": 60
+        }
+      ],
+      "lipides": [
+        "pesto",
+        "parmesan"
+      ],
+      "condiment": [
+        "vinaigre-balsamique"
+      ]
+    },
+    "aromates_libres": [
+      "basilic frais",
+      "zeste de citron",
+      "poivre"
+    ],
+    "etapes": [
+      "Fais cuire les pâtes. Ajoute les haricots verts coupés en tronçons dans l'eau 6 minutes avant la fin.",
+      "Fais griller le poulet à la poêle, puis coupe-le en lamelles.",
+      "Fais rôtir les tomates cerises 3 minutes à la poêle et arrose-les de vinaigre balsamique.",
+      "Mélange les pâtes et les haricots égouttés avec le pesto et 2 c. à soupe d'eau de cuisson.",
+      "Ajoute le poulet, les tomates, le parmesan, le basilic et le zeste."
+    ],
+    "astuce_gout": "Une cuillère d'eau de cuisson des pâtes rend le pesto crémeux et l'aide à bien enrober : 30 g suffisent alors pour toute l'assiette.",
+    "kcal_estime": {
+      "dejeuner": 620
+    }
+  },
+  {
+    "id": "assiette-burrata-tomates-jambon",
+    "titre": "Assiette italienne : burrata, tomates, jambon et pain grillé",
+    "emoji": "🍅",
+    "repas": [
+      "dejeuner"
+    ],
+    "temps": 10,
+    "difficulte": 1,
+    "cuisine": "italienne",
+    "tags": [
+      "rapide",
+      "sans-cuisson",
+      "ete"
+    ],
+    "composants": {
+      "proteine": [
+        "jambon"
+      ],
+      "feculent": [
+        "pain-complet"
+      ],
+      "legumes": [
+        {
+          "aliment": "tomate",
+          "quantite": 200
+        }
+      ],
+      "lipides": [
+        "burrata",
+        "huile-olive"
+      ],
+      "condiment": [
+        "vinaigre-balsamique"
+      ]
+    },
+    "aromates_libres": [
+      "basilic",
+      "origan",
+      "1 gousse d'ail",
+      "poivre"
+    ],
+    "etapes": [
+      "Coupe les tomates en tranches ou en quartiers, dispose-les sur une grande assiette.",
+      "Pose la burrata au centre et le jambon autour.",
+      "Arrose d'huile d'olive et de vinaigre balsamique, parsème de basilic et d'origan, poivre.",
+      "Frotte le pain grillé avec la gousse d'ail."
+    ],
+    "astuce_gout": "Prends des tomates de saison bien mûres, à température ambiante : sorties du frigo, elles n'ont aucun goût.",
+    "kcal_estime": {
+      "dejeuner": 500
+    }
+  },
+  {
+    "id": "saumon-creme-aneth-pommes-de-terre",
+    "titre": "Saumon sauce crème-citron-aneth, pommes de terre et haricots verts",
+    "emoji": "🐟",
+    "repas": [
+      "dejeuner"
+    ],
+    "temps": 25,
+    "difficulte": 1,
+    "cuisine": "francaise",
+    "tags": [
+      "poele",
+      "dimanche"
+    ],
+    "composants": {
+      "proteine": [
+        "saumon"
+      ],
+      "feculent": [
+        "pomme-de-terre"
+      ],
+      "legumes": [
+        {
+          "aliment": "haricots-verts",
+          "quantite": 200
+        }
+      ],
+      "lipides": [
+        "creme-legere"
+      ],
+      "condiment": [
+        "capres"
+      ]
+    },
+    "aromates_libres": [
+      "aneth",
+      "jus et zeste de citron",
+      "1 échalote",
+      "poivre"
+    ],
+    "etapes": [
+      "Fais cuire les pommes de terre et les haricots verts à la vapeur.",
+      "Fais cuire le saumon 8 minutes à la vapeur.",
+      "Dans une petite casserole, fais chauffer la crème avec l'échalote, le zeste et le jus de citron, les câpres et l'aneth.",
+      "Nappe le saumon de sauce et sers avec les légumes."
+    ],
+    "astuce_gout": "L'aneth et le citron, c'est le duo nordique du saumon. Les câpres apportent la touche salée qui équilibre la crème.",
+    "kcal_estime": {
+      "dejeuner": 590
+    }
+  },
+  {
+    "id": "salade-grecque-poulet-feta",
+    "titre": "Salade grecque au poulet, feta et pain grillé",
+    "emoji": "🫒",
+    "repas": [
+      "dejeuner"
+    ],
+    "temps": 15,
+    "difficulte": 1,
+    "cuisine": "mediterraneenne",
+    "tags": [
+      "rapide",
+      "ete",
+      "lunchbox"
+    ],
+    "composants": {
+      "proteine": [
+        "poulet"
+      ],
+      "feculent": [
+        "pain-complet"
+      ],
+      "legumes": [
+        {
+          "aliment": "concombre",
+          "quantite": 80
+        },
+        {
+          "aliment": "tomate",
+          "quantite": 80
+        },
+        {
+          "aliment": "poivron",
+          "quantite": 40
+        }
+      ],
+      "lipides": [
+        "feta",
+        "huile-olive"
+      ],
+      "condiment": [
+        "olives"
+      ]
+    },
+    "aromates_libres": [
+      "origan",
+      "1 oignon rouge",
+      "jus de citron",
+      "menthe"
+    ],
+    "etapes": [
+      "Fais griller le poulet à la poêle avec l'origan et le citron, puis coupe-le en lamelles.",
+      "Coupe le concombre, les tomates et le poivron en gros dés, et l'oignon rouge en lamelles.",
+      "Ajoute les olives, la feta en cubes, l'huile d'olive, l'origan et la menthe.",
+      "Sers avec le pain grillé et le poulet."
+    ],
+    "astuce_gout": "L'origan séché est l'épice de la Grèce. Frotte-le entre tes doigts au-dessus de la salade pour libérer son parfum.",
+    "kcal_estime": {
+      "dejeuner": 560
+    }
+  },
+  {
+    "id": "chili-doux-dinde-haricots-rouges",
+    "titre": "Chili tout doux à la dinde et aux haricots rouges",
+    "emoji": "🥘",
+    "repas": [
+      "diner"
+    ],
+    "temps": 35,
+    "difficulte": 1,
+    "cuisine": "mexicaine",
+    "tags": [
+      "mijote",
+      "familial",
+      "batch"
+    ],
+    "composants": {
+      "proteine": [
+        "dinde"
+      ],
+      "feculent": [
+        "haricots-rouges"
+      ],
+      "legumes": [
+        {
+          "aliment": "poivron",
+          "quantite": 100
+        },
+        {
+          "aliment": "tomate",
+          "quantite": 100
+        }
+      ],
+      "lipides": [
+        "huile-olive"
+      ],
+      "condiment": [
+        "epices"
+      ]
+    },
+    "aromates_libres": [
+      "1 oignon",
+      "2 gousses d'ail",
+      "origan",
+      "coriandre",
+      "jus de citron vert"
+    ],
+    "etapes": [
+      "Fais revenir l'oignon et le poivron en dés 5 minutes dans une cocotte avec l'huile d'olive.",
+      "Ajoute l'ail, la dinde hachée et les épices (cumin, paprika doux, origan). Fais dorer 5 minutes.",
+      "Ajoute les tomates concassées et les haricots rouges égouttés. Laisse mijoter 20 minutes.",
+      "Sers avec la coriandre et un filet de citron vert."
+    ],
+    "astuce_gout": "Le chili sans piment, c'est possible : cumin et paprika doux donnent le goût mexicain, et le citron vert à la fin apporte la fraîcheur. Il est encore meilleur le lendemain.",
+    "kcal_estime": {
+      "diner": 430
+    }
+  },
+  {
+    "id": "bowl-mexicain-poulet-mais",
+    "titre": "Bowl mexicain doux : poulet, maïs grillé et guacamole",
+    "emoji": "🌽",
+    "repas": [
+      "diner"
+    ],
+    "temps": 20,
+    "difficulte": 1,
+    "cuisine": "mexicaine",
+    "tags": [
+      "rapide",
+      "familial"
+    ],
+    "composants": {
+      "proteine": [
+        "poulet"
+      ],
+      "feculent": [
+        "mais-doux"
+      ],
+      "legumes": [
+        {
+          "aliment": "tomate",
+          "quantite": 80
+        },
+        {
+          "aliment": "salade",
+          "quantite": 50
+        },
+        {
+          "aliment": "poivron",
+          "quantite": 50
+        }
+      ],
+      "lipides": [
+        "avocat"
+      ],
+      "condiment": [
+        "epices"
+      ]
+    },
+    "aromates_libres": [
+      "jus de citron vert",
+      "coriandre",
+      "1 oignon rouge",
+      "1 gousse d'ail"
+    ],
+    "etapes": [
+      "Coupe le poulet en lamelles, saupoudre d'épices (cumin, paprika doux) et fais-le dorer à la poêle.",
+      "Dans la même poêle, fais griller le maïs 3 minutes : il doit dorer.",
+      "Écrase l'avocat avec le citron vert, l'ail et la coriandre : c'est ton guacamole.",
+      "Dans un bol, dispose la salade, les tomates et le poivron en dés, le maïs, le poulet et le guacamole."
+    ],
+    "astuce_gout": "Le maïs grillé à la poêle sans matière grasse prend un goût de barbecue. Le citron vert remplace très bien le piquant.",
+    "kcal_estime": {
+      "diner": 430
+    }
+  },
+  {
+    "id": "soiree-soupe-tartines-nordiques",
+    "titre": "Soirée soupe : bol de soupe et tartines nordiques jambon-gruyère",
+    "emoji": "🍲",
+    "repas": [
+      "diner"
+    ],
+    "temps": 10,
+    "difficulte": 1,
+    "cuisine": "francaise",
+    "tags": [
+      "rapide",
+      "soupe",
+      "hiver",
+      "restes"
+    ],
+    "composants": {
+      "proteine": [
+        "jambon"
+      ],
+      "feculent": [
+        "pain-nordique"
+      ],
+      "legumes": [
+        "soupe-legumes"
+      ],
+      "lipides": [
+        "gruyere"
+      ],
+      "condiment": [
+        "cornichons"
+      ]
+    },
+    "aromates_libres": [
+      "ciboulette",
+      "poivre"
+    ],
+    "etapes": [
+      "Fais réchauffer un grand bol de soupe de légumes (maison, ou du marché sans crème ajoutée).",
+      "Garnis le pain nordique de jambon et de gruyère, passe 3 minutes sous le gril du four.",
+      "Sers avec les cornichons et la ciboulette sur la soupe."
+    ],
+    "astuce_gout": "Le soir de flemme : n'importe quelle soupe de légumes devient un vrai repas avec ces tartines. Garde des portions de soupe au congélateur pour ces soirs-là.",
+    "kcal_estime": {
+      "diner": 400
+    }
+  },
+  {
+    "id": "veloute-brocoli-oeuf-poche",
+    "titre": "Velouté de brocoli à la crème de soja et œufs pochés",
+    "emoji": "🥦",
+    "repas": [
+      "diner"
+    ],
+    "temps": 30,
+    "difficulte": 2,
+    "cuisine": "francaise",
+    "tags": [
+      "soupe",
+      "hiver"
+    ],
+    "composants": {
+      "proteine": [
+        "oeufs"
+      ],
+      "feculent": [
+        "pomme-de-terre"
+      ],
+      "legumes": [
+        {
+          "aliment": "brocoli",
+          "quantite": 250
+        }
+      ],
+      "lipides": [
+        "creme-soja"
+      ],
+      "condiment": [
+        "epices"
+      ]
+    },
+    "aromates_libres": [
+      "1 oignon",
+      "1 gousse d'ail",
+      "bouillon de légumes dégraissé",
+      "1 pincée de muscade",
+      "1 c. à soupe de vinaigre blanc pour pocher"
+    ],
+    "etapes": [
+      "Fais cuire le brocoli, la pomme de terre et l'oignon en morceaux 20 minutes dans le bouillon.",
+      "Mixe avec la crème de soja, les épices (curry doux) et la muscade.",
+      "Fais frémir de l'eau avec le vinaigre. Casse chaque œuf dans une tasse, fais-le glisser dans l'eau et laisse cuire 3 minutes.",
+      "Sers les œufs pochés sur le velouté."
+    ],
+    "astuce_gout": "La pomme de terre rend le velouté épais et onctueux. Le jaune d'œuf qui coule dans la soupe, c'est un régal.",
+    "kcal_estime": {
+      "diner": 390
+    }
+  },
+  {
+    "id": "smorrebrod-thon-concombre",
+    "titre": "Tartines nordiques au thon, avocat, concombre et câpres",
+    "emoji": "🥒",
+    "repas": [
+      "diner"
+    ],
+    "temps": 10,
+    "difficulte": 1,
+    "cuisine": "nordique",
+    "tags": [
+      "rapide",
+      "sans-cuisson"
+    ],
+    "composants": {
+      "proteine": [
+        "thon"
+      ],
+      "feculent": [
+        "pain-nordique"
+      ],
+      "legumes": [
+        {
+          "aliment": "concombre",
+          "quantite": 100
+        },
+        {
+          "aliment": "radis",
+          "quantite": 50
+        }
+      ],
+      "lipides": [
+        "avocat"
+      ],
+      "condiment": [
+        "capres"
+      ]
+    },
+    "aromates_libres": [
+      "aneth",
+      "jus de citron",
+      "1 oignon rouge",
+      "poivre"
+    ],
+    "etapes": [
+      "Écrase l'avocat avec le citron et tartine-le sur le pain nordique.",
+      "Émiette le thon dessus.",
+      "Ajoute le concombre et les radis en fines rondelles, les câpres, l'oignon rouge et l'aneth."
+    ],
+    "astuce_gout": "Au Danemark, on appelle ça des smørrebrød : des tartines garnies très hautes. Le concombre et l'aneth les rendent fraîches et croquantes.",
+    "kcal_estime": {
+      "diner": 380
+    }
+  },
+  {
+    "id": "omelette-epinards-feta-mais",
+    "titre": "Omelette épinards-feta et salade de maïs aux tomates",
+    "emoji": "🍳",
+    "repas": [
+      "diner"
+    ],
+    "temps": 15,
+    "difficulte": 1,
+    "cuisine": "mediterraneenne",
+    "tags": [
+      "rapide",
+      "poele"
+    ],
+    "composants": {
+      "proteine": [
+        "oeufs"
+      ],
+      "feculent": [
+        "mais-doux"
+      ],
+      "legumes": [
+        {
+          "aliment": "epinards",
+          "quantite": 100
+        },
+        {
+          "aliment": "tomate",
+          "quantite": 100
+        }
+      ],
+      "lipides": [
+        "feta"
+      ],
+      "condiment": [
+        "vinaigre-cidre"
+      ]
+    },
+    "aromates_libres": [
+      "1 gousse d'ail",
+      "menthe",
+      "ciboulette",
+      "poivre"
+    ],
+    "etapes": [
+      "Fais tomber les épinards 2 minutes à la poêle avec l'ail.",
+      "Bats les œufs avec la menthe et le poivre, verse sur les épinards. Émiette la feta par-dessus.",
+      "Fais cuire à feu doux, couvert, 4 minutes, puis plie l'omelette.",
+      "Mélange le maïs, les tomates en dés, la ciboulette et le vinaigre de cidre. Sers à côté."
+    ],
+    "astuce_gout": "La feta est déjà salée : pas besoin de sel. Avec la menthe, elle donne à l'omelette un goût de Grèce.",
+    "kcal_estime": {
+      "diner": 390
+    }
+  },
+  {
+    "id": "salade-haricots-rouges-thon",
+    "titre": "Salade de haricots rouges, thon et poivrons",
+    "emoji": "🫘",
+    "repas": [
+      "diner"
+    ],
+    "temps": 10,
+    "difficulte": 1,
+    "cuisine": "mexicaine",
+    "tags": [
+      "rapide",
+      "froid",
+      "placard",
+      "ete"
+    ],
+    "composants": {
+      "proteine": [
+        "thon"
+      ],
+      "feculent": [
+        "haricots-rouges"
+      ],
+      "legumes": [
+        {
+          "aliment": "poivron",
+          "quantite": 80
+        },
+        {
+          "aliment": "tomate",
+          "quantite": 70
+        },
+        {
+          "aliment": "salade",
+          "quantite": 30
+        }
+      ],
+      "lipides": [
+        "huile-olive"
+      ],
+      "condiment": [
+        "vinaigre-cidre"
+      ]
+    },
+    "aromates_libres": [
+      "1 oignon rouge",
+      "coriandre",
+      "jus de citron vert",
+      "1 pincée de cumin"
+    ],
+    "etapes": [
+      "Rince et égoutte les haricots rouges.",
+      "Coupe le poivron et les tomates en petits dés, cisèle l'oignon rouge et la coriandre.",
+      "Fouette l'huile d'olive, le vinaigre, le citron vert et le cumin.",
+      "Mélange tout avec le thon émietté et sers sur la salade."
+    ],
+    "astuce_gout": "Une recette de placard prête en 10 minutes. La coriandre et le citron vert lui donnent un air de vacances au Mexique.",
+    "kcal_estime": {
+      "diner": 380
+    }
+  },
+  {
+    "id": "feuilles-laitue-crevettes-mais",
+    "titre": "Feuilles de laitue garnies de crevettes, maïs et carottes au sésame",
+    "emoji": "🥬",
+    "repas": [
+      "diner"
+    ],
+    "temps": 15,
+    "difficulte": 1,
+    "cuisine": "asiatique",
+    "tags": [
+      "rapide",
+      "leger",
+      "a-partager"
+    ],
+    "composants": {
+      "proteine": [
+        "crevettes"
+      ],
+      "feculent": [
+        "mais-doux"
+      ],
+      "legumes": [
+        {
+          "aliment": "salade",
+          "quantite": 70
+        },
+        {
+          "aliment": "carotte",
+          "quantite": 80
+        }
+      ],
+      "lipides": [
+        "huile-sesame"
+      ],
+      "condiment": [
+        "sauce-soja"
+      ]
+    },
+    "aromates_libres": [
+      "menthe",
+      "coriandre",
+      "jus de citron vert",
+      "1 cm de gingembre râpé"
+    ],
+    "etapes": [
+      "Détache de belles feuilles de laitue (sucrine ou iceberg), lave-les et sèche-les.",
+      "Râpe la carotte. Fais griller le maïs 3 minutes à la poêle.",
+      "Fais sauter les crevettes 2 minutes avec le gingembre.",
+      "Mélange sauce soja, huile de sésame et citron vert.",
+      "Garnis chaque feuille de carotte, maïs, crevettes et herbes. Arrose de sauce et roule."
+    ],
+    "astuce_gout": "Les feuilles de laitue remplacent les galettes : on mange avec les doigts, c'est frais et croquant. Mets beaucoup de menthe !",
+    "kcal_estime": {
+      "diner": 330
+    }
+  },
+  {
+    "id": "veloute-carottes-cumin-crevettes",
+    "titre": "Velouté de carottes au cumin et lait de coco, crevettes et pain nordique",
+    "emoji": "🥕",
+    "repas": [
+      "diner"
+    ],
+    "temps": 30,
+    "difficulte": 1,
+    "cuisine": "orientale",
+    "tags": [
+      "soupe",
+      "batch",
+      "hiver"
+    ],
+    "composants": {
+      "proteine": [
+        "crevettes"
+      ],
+      "feculent": [
+        "pain-nordique"
+      ],
+      "legumes": [
+        {
+          "aliment": "carotte",
+          "quantite": 300
+        }
+      ],
+      "lipides": [
+        "lait-coco"
+      ],
+      "condiment": [
+        "epices"
+      ]
+    },
+    "aromates_libres": [
+      "1 oignon",
+      "1 cm de gingembre",
+      "bouillon de légumes dégraissé",
+      "coriandre",
+      "zeste d'orange"
+    ],
+    "etapes": [
+      "Fais cuire les carottes, l'oignon et le gingembre 20 minutes dans le bouillon.",
+      "Mixe avec le lait de coco, le cumin (tes épices) et le zeste d'orange.",
+      "Fais sauter les crevettes 2 minutes à la poêle.",
+      "Sers le velouté avec les crevettes posées dessus, la coriandre, et le pain nordique grillé."
+    ],
+    "astuce_gout": "Carotte, cumin et orange : un trio doux et parfumé. Le zeste d'orange réveille le velouté sans le sucrer.",
+    "kcal_estime": {
+      "diner": 400
+    }
+  },
+  {
+    "id": "poulet-roti-dimanche-legumes",
+    "titre": "Poulet rôti du dimanche et ses légumes au four",
+    "emoji": "🍗",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 90,
+    "difficulte": 2,
+    "cuisine": "francaise",
+    "tags": [
+      "four",
+      "dimanche",
+      "familial",
+      "batch"
+    ],
+    "composants": {
+      "proteine": [
+        "poulet"
+      ],
+      "feculent": [
+        "pomme-de-terre"
+      ],
+      "legumes": [
+        {
+          "aliment": "carotte",
+          "quantite": 100
+        },
+        {
+          "aliment": "fenouil",
+          "quantite": 100
+        }
+      ],
+      "lipides": [
+        "huile-olive"
+      ],
+      "condiment": [
+        "epices"
+      ]
+    },
+    "aromates_libres": [
+      "1 citron",
+      "1 tête d'ail",
+      "thym",
+      "romarin",
+      "herbes de Provence",
+      "poivre"
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C. Glisse le citron coupé en deux, quelques gousses d'ail et du thym à l'intérieur du poulet entier.",
+      "Frotte la peau avec le paprika doux (tes épices) et les herbes de Provence.",
+      "Mets le poulet dans un grand plat, entouré des pommes de terre, des carottes et du fenouil en quartiers, mélangés avec l'huile d'olive et le reste de l'ail.",
+      "Enfourne 1 h 15 en arrosant 2 fois avec le jus.",
+      "Laisse reposer 10 minutes avant de découper. Retire la peau dans ton assiette, et garde les restes pour la salade César !"
+    ],
+    "astuce_gout": "Le citron et l'ail à l'intérieur parfument la chair de l'intérieur. La peau se retire facilement à l'assiette : tout le goût, sans le gras.",
+    "kcal_estime": {
+      "dejeuner": 500,
+      "diner": 470
+    }
+  },
+  {
+    "id": "salade-cesar-restes-poulet",
+    "titre": "Salade César légère avec les restes de poulet",
+    "emoji": "🥗",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 15,
+    "difficulte": 1,
+    "cuisine": "familiale",
+    "tags": [
+      "restes",
+      "rapide",
+      "froid"
+    ],
+    "composants": {
+      "proteine": [
+        "poulet"
+      ],
+      "feculent": [
+        "pain-complet"
+      ],
+      "legumes": [
+        {
+          "aliment": "salade",
+          "quantite": 150
+        },
+        {
+          "aliment": "tomates-cerises",
+          "quantite": 50
+        }
+      ],
+      "lipides": [
+        "parmesan"
+      ],
+      "condiment": [
+        "moutarde"
+      ]
+    },
+    "aromates_libres": [
+      "jus de citron",
+      "1 gousse d'ail",
+      "2 c. à soupe d'eau",
+      "poivre"
+    ],
+    "etapes": [
+      "Coupe le pain en petits cubes et fais-les dorer à sec dans une poêle : ce sont tes croûtons.",
+      "Prépare la sauce : moutarde, jus de citron, ail râpé, l'eau et la moitié du parmesan râpé finement. Fouette.",
+      "Coupe la salade romaine, les tomates cerises et le poulet en lamelles.",
+      "Mélange avec la sauce, ajoute les croûtons et le reste du parmesan en copeaux."
+    ],
+    "astuce_gout": "La moutarde, le citron et le parmesan font une sauce César crémeuse, sans mayonnaise ni anchois. Les croûtons maison croustillent davantage que ceux du commerce.",
+    "kcal_estime": {
+      "dejeuner": 430,
+      "diner": 400
+    }
+  },
+  {
+    "id": "lasagnes-legumes-dinde",
+    "titre": "Lasagnes légères à la dinde, courgettes et tomates",
+    "emoji": "🍝",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 60,
+    "difficulte": 2,
+    "cuisine": "italienne",
+    "tags": [
+      "four",
+      "dimanche",
+      "familial",
+      "batch"
+    ],
+    "composants": {
+      "proteine": [
+        "dinde"
+      ],
+      "feculent": [
+        "pates-completes"
+      ],
+      "legumes": [
+        {
+          "aliment": "courgette",
+          "quantite": 100
+        },
+        {
+          "aliment": "tomate",
+          "quantite": 100
+        }
+      ],
+      "lipides": [
+        "mozzarella"
+      ],
+      "condiment": [
+        "vinaigre-balsamique"
+      ]
+    },
+    "aromates_libres": [
+      "1 oignon",
+      "2 gousses d'ail",
+      "origan",
+      "basilic",
+      "1 pincée de muscade"
+    ],
+    "etapes": [
+      "Prépare la sauce : fais revenir l'oignon et l'ail, ajoute la dinde hachée, les tomates concassées, l'origan et le vinaigre balsamique. Laisse mijoter 15 minutes.",
+      "Coupe les courgettes en fines tranches dans la longueur.",
+      "Préchauffe le four à 180 °C.",
+      "Dans un plat, alterne feuilles de lasagne complètes, sauce, courgettes, et recommence.",
+      "Termine par la mozzarella en tranches et enfourne 35 minutes."
+    ],
+    "astuce_gout": "Un trait de vinaigre balsamique dans la sauce tomate lui donne la douceur d'une sauce qui a mijoté des heures. Prépare le plat entier (×4) : il se partage et se réchauffe très bien.",
+    "kcal_estime": {
+      "dejeuner": 520,
+      "diner": 500
+    }
+  },
+  {
+    "id": "crumble-pomme-poire-flocons",
+    "titre": "Crumble pomme-poire aux flocons et purée d'amande",
+    "emoji": "🥧",
+    "repas": [
+      "petit-dej"
+    ],
+    "temps": 30,
+    "difficulte": 1,
+    "cuisine": "douceur",
+    "tags": [
+      "douceur",
+      "four",
+      "week-end"
+    ],
+    "composants": {
+      "feculent": [
+        "flocons-avoine"
+      ],
+      "lipides": [
+        "puree-amandes"
+      ],
+      "proteine": [
+        "skyr"
+      ],
+      "fruit": [
+        {
+          "aliment": "pomme",
+          "quantite": 50
+        },
+        {
+          "aliment": "poire",
+          "quantite": 50
+        }
+      ],
+      "sucre": [
+        "sucre-coco"
+      ]
+    },
+    "aromates_libres": [
+      "cannelle",
+      "vanille",
+      "1 pincée de fleur de sel"
+    ],
+    "etapes": [
+      "Préchauffe le four à 180 °C.",
+      "Coupe la pomme et la poire en dés, mets-les dans un petit plat avec la cannelle.",
+      "Mélange du bout des doigts les flocons, la purée d'amande, le sucre de coco et la fleur de sel : ça fait des miettes.",
+      "Parsème les miettes sur les fruits et enfourne 20 minutes.",
+      "Sers tiède avec le skyr vanillé bien froid."
+    ],
+    "astuce_gout": "La purée d'amande remplace le beurre du crumble et la pincée de fleur de sel fait ressortir le caramel du sucre de coco. Le skyr froid fait office de crème.",
+    "kcal_estime": {
+      "petit-dej": 380
+    }
+  },
+  {
+    "id": "mug-cake-skyr-framboises",
+    "titre": "Mug cake au skyr et aux framboises",
+    "emoji": "☕",
+    "repas": [
+      "petit-dej"
+    ],
+    "temps": 5,
+    "difficulte": 1,
+    "cuisine": "douceur",
+    "tags": [
+      "douceur",
+      "micro-ondes",
+      "rapide"
+    ],
+    "composants": {
+      "feculent": [
+        "flocons-avoine"
+      ],
+      "proteine": [
+        "skyr"
+      ],
+      "lipides": [
+        "puree-noisettes"
+      ],
+      "fruit": [
+        {
+          "aliment": "framboises",
+          "quantite": 100
+        }
+      ],
+      "sucre": [
+        "miel"
+      ]
+    },
+    "aromates_libres": [
+      "vanille",
+      "zeste de citron",
+      "1 c. à café rase de levure chimique"
+    ],
+    "etapes": [
+      "Mixe les flocons en poudre.",
+      "Dans un grand mug, mélange les flocons, la levure, 50 g de skyr, le miel, la vanille et le zeste.",
+      "Enfonce la moitié des framboises dans la pâte.",
+      "Fais cuire 1 min 30 au micro-ondes (900 W).",
+      "Sers avec le reste du skyr, les framboises restantes et un filet de purée de noisettes."
+    ],
+    "astuce_gout": "Le skyr dans la pâte rend le mug cake moelleux et le zeste de citron lui donne un goût de cake. Ne le cuis pas trop : le cœur doit rester tendre.",
+    "kcal_estime": {
+      "petit-dej": 320
+    }
+  },
+  {
+    "id": "galette-sarrasin-oeuf-champignons",
+    "titre": "Galette de sarrasin œuf-champignons et salade",
+    "emoji": "🥞",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 15,
+    "difficulte": 1,
+    "cuisine": "francaise",
+    "tags": [
+      "poele",
+      "rapide"
+    ],
+    "idee_en_plus": true,
+    "composants": {
+      "proteine": [
+        "oeufs"
+      ],
+      "feculent": [
+        "galette-sarrasin"
+      ],
+      "legumes": [
+        {
+          "aliment": "champignons",
+          "quantite": 100
+        },
+        {
+          "aliment": "salade",
+          "quantite": 80
+        }
+      ],
+      "lipides": [
+        "gruyere"
+      ],
+      "condiment": [
+        "vinaigre-cidre"
+      ]
+    },
+    "aromates_libres": [
+      "1 échalote",
+      "persil",
+      "poivre"
+    ],
+    "etapes": [
+      "Fais revenir les champignons émincés et l'échalote 5 minutes dans une poêle.",
+      "Pose la galette dans une grande poêle chaude. Parsème de gruyère, casse les œufs au centre.",
+      "Laisse cuire 3 minutes, ajoute les champignons, puis replie les bords en carré.",
+      "Sers avec la salade au vinaigre de cidre et au persil."
+    ],
+    "astuce_gout": "Une galette bretonne, c'est le sarrasin, le cidre et le fromage fondu. Le vinaigre de cidre dans la salade rappelle la bolée.",
+    "kcal_estime": {
+      "dejeuner": 420,
+      "diner": 410
+    }
+  },
+  {
+    "id": "moules-curry-doux-creme",
+    "titre": "Moules au curry doux et à la crème, poireaux et pain",
+    "emoji": "🦪",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 25,
+    "difficulte": 1,
+    "cuisine": "francaise",
+    "tags": [
+      "mijote"
+    ],
+    "idee_en_plus": true,
+    "composants": {
+      "proteine": [
+        "moules"
+      ],
+      "feculent": [
+        "pain-complet"
+      ],
+      "legumes": [
+        {
+          "aliment": "poireau",
+          "quantite": 150
+        },
+        {
+          "aliment": "carotte",
+          "quantite": 50
+        }
+      ],
+      "lipides": [
+        "creme-legere"
+      ],
+      "condiment": [
+        "epices"
+      ]
+    },
+    "aromates_libres": [
+      "1 échalote",
+      "2 gousses d'ail",
+      "persil",
+      "thym",
+      "laurier"
+    ],
+    "etapes": [
+      "Gratte et rince les moules, jette celles qui restent ouvertes.",
+      "Fais fondre le poireau émincé, la carotte râpée et l'échalote 8 minutes dans une grande cocotte avec un fond d'eau.",
+      "Ajoute le curry doux (tes épices), l'ail, le thym, le laurier, puis les moules. Couvre et fais cuire 5 minutes à feu vif en secouant.",
+      "Retire les moules ouvertes, ajoute la crème au jus et laisse réduire 2 minutes.",
+      "Verse la sauce sur les moules, parsème de persil, et sers avec le pain pour saucer."
+    ],
+    "astuce_gout": "Les poireaux fondus et le curry doux font une sauce douce et parfumée. Le pain sert à saucer, c'est le meilleur moment !",
+    "kcal_estime": {
+      "dejeuner": 400,
+      "diner": 380
+    }
+  },
+  {
+    "id": "tofu-saute-legumes-soja",
+    "titre": "Tofu doré, légumes sautés et riz au sésame",
+    "emoji": "🧊",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 20,
+    "difficulte": 1,
+    "cuisine": "asiatique",
+    "tags": [
+      "wok",
+      "vegetarien"
+    ],
+    "idee_en_plus": true,
+    "composants": {
+      "proteine": [
+        "tofu"
+      ],
+      "feculent": [
+        "riz-basmati"
+      ],
+      "legumes": [
+        {
+          "aliment": "brocoli",
+          "quantite": 100
+        },
+        {
+          "aliment": "poivron",
+          "quantite": 100
+        }
+      ],
+      "lipides": [
+        "huile-sesame"
+      ],
+      "condiment": [
+        "sauce-soja"
+      ]
+    },
+    "aromates_libres": [
+      "1 gousse d'ail",
+      "1 cm de gingembre",
+      "2 oignons nouveaux",
+      "coriandre"
+    ],
+    "etapes": [
+      "Fais cuire le riz.",
+      "Sèche le tofu dans un torchon et coupe-le en cubes. Fais-le dorer 6 minutes dans une poêle antiadhésive bien chaude, sans le remuer trop.",
+      "Ajoute le brocoli et le poivron, l'ail et le gingembre, avec 3 c. à soupe d'eau. Fais sauter 5 minutes.",
+      "Hors du feu, ajoute la sauce soja, l'huile de sésame et les oignons nouveaux."
+    ],
+    "astuce_gout": "Le tofu n'a pas de goût en lui-même : il faut bien le dorer, puis il boit la sauce soja et le sésame. Bien le sécher avant est le secret du croustillant.",
+    "kcal_estime": {
+      "dejeuner": 450,
+      "diner": 430
+    }
+  },
+  {
+    "id": "porridge-son-avoine-pomme",
+    "titre": "Porridge au son d'avoine, pomme et cannelle",
+    "emoji": "🥣",
+    "repas": [
+      "petit-dej"
+    ],
+    "temps": 8,
+    "difficulte": 1,
+    "cuisine": "douceur",
+    "tags": [
+      "douceur",
+      "rapide",
+      "chaud"
+    ],
+    "idee_en_plus": true,
+    "composants": {
+      "feculent": [
+        "son-avoine"
+      ],
+      "proteine": [
+        "skyr"
+      ],
+      "lipides": [
+        "puree-amandes"
+      ],
+      "fruit": [
+        {
+          "aliment": "pomme",
+          "quantite": 100
+        }
+      ]
+    },
+    "aromates_libres": [
+      "cannelle",
+      "vanille",
+      "150 ml d'eau"
+    ],
+    "etapes": [
+      "Fais cuire le son d'avoine 3 minutes dans l'eau avec la pomme râpée et la cannelle.",
+      "Hors du feu, ajoute le skyr et la vanille.",
+      "Verse dans un bol et fais couler la purée d'amande."
+    ],
+    "astuce_gout": "Le son d'avoine cuit plus vite que les flocons et donne un porridge très crémeux. La pomme râpée le sucre naturellement.",
+    "kcal_estime": {
+      "petit-dej": 300
+    }
+  },
+  {
+    "id": "polenta-cremeuse-champignons-oeuf",
+    "titre": "Polenta crémeuse au parmesan, champignons et œuf",
+    "emoji": "🌽",
+    "repas": [
+      "dejeuner",
+      "diner"
+    ],
+    "temps": 20,
+    "difficulte": 1,
+    "cuisine": "italienne",
+    "tags": [
+      "poele",
+      "hiver"
+    ],
+    "idee_en_plus": true,
+    "composants": {
+      "proteine": [
+        "oeufs"
+      ],
+      "feculent": [
+        "polenta"
+      ],
+      "legumes": [
+        {
+          "aliment": "champignons",
+          "quantite": 150
+        },
+        {
+          "aliment": "epinards",
+          "quantite": 50
+        }
+      ],
+      "lipides": [
+        "parmesan"
+      ],
+      "condiment": [
+        "vinaigre-balsamique"
+      ]
+    },
+    "aromates_libres": [
+      "bouillon de légumes dégraissé",
+      "1 gousse d'ail",
+      "thym",
+      "persil",
+      "poivre"
+    ],
+    "etapes": [
+      "Fais cuire la polenta dans le bouillon en remuant, 5 minutes pour une polenta instantanée. Ajoute la moitié du parmesan.",
+      "Fais dorer les champignons avec l'ail et le thym, ajoute les épinards et le vinaigre balsamique.",
+      "Fais cuire les œufs au plat dans une poêle antiadhésive.",
+      "Dans une assiette creuse, mets la polenta, les champignons, les œufs, puis le reste du parmesan et le persil."
+    ],
+    "astuce_gout": "Cuite dans un bouillon, la polenta devient crémeuse comme une purée. Le balsamique sur les champignons apporte une touche sucrée-acidulée.",
+    "kcal_estime": {
+      "dejeuner": 400,
+      "diner": 390
+    }
   }
 ]
