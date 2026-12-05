@@ -41,9 +41,24 @@ Chaque jour, Papilles te propose un petit-déjeuner, un déjeuner, un goûter et
 
 <img src="docs/captures/idees.png" width="260" alt="L'écran Idées du jour">
 
+### 📅 Ma semaine : tes menus et tes courses d'un coup
+
+En haut de l'onglet **Idées**, touche **📅 Ma semaine**.
+
+- Choisis les repas que tu veux prévoir (par exemple seulement les déjeuners et les dîners).
+- Pour chaque jour, touche **＋ Choisir un plat**, ou **🎲 Compléter les cases vides au hasard** puis change ce qui ne te plaît pas avec 🔀.
+- Indique pour combien de personnes tu cuisines.
+- Touche **🛒 Faire ma liste de courses** : tous les ingrédients de la semaine sont additionnés et rangés par rayon.
+
+Tu as trouvé une recette qui te plaît ? Sur sa fiche, touche **📅 Ajouter à ma semaine** et choisis le jour.
+
+<img src="docs/captures/semaine.png" width="260" alt="Le menu de la semaine">
+
 ### 📖 Une recette
 
 Chaque recette te dit **ce que ça compte dans ton programme** (protéine ✔, féculent ✔, légumes ✔…) et te donne les **bonnes quantités pour toi**.
+
+Pas de balance sous la main ? Sous chaque quantité, un **repère à l'œil** en vert t'aide : « ≈ 8 amandes », « ≈ 4 c. à soupe bombées », « ≈ 1 morceau grand et épais comme la paume de ta main ». Ce sont des approximations : en cas de doute, ce sont les grammes qui comptent.
 
 - **×2** ou **×4** : pour cuisiner pour toute la famille, ou en avance pour plusieurs jours.
 - **❤️** pour la garder dans tes favoris, **✔ Je l'ai fait** quand tu l'as cuisinée, et une **note** pour toi (« un peu plus de citron la prochaine fois »).
@@ -68,7 +83,7 @@ Coche 2 ou 3 choses que tu as sous la main (du poulet, des courgettes…) : Papi
 
 ### 🛒 La liste de courses
 
-Touche le **chariot 🛒** en haut à droite. Les ingrédients sont **rangés par rayon** du supermarché, et les quantités s'additionnent quand tu ajoutes plusieurs recettes.
+Touche le **chariot 🛒** en haut à droite. Les ingrédients sont **rangés par rayon** du supermarché, et les quantités s'additionnent quand tu ajoutes plusieurs recettes. Un repère te dit combien en prendre (« 1 kg tomates ≈ 9 tomates moyennes »).
 
 - Coche au fur et à mesure dans le magasin.
 - Ajoute ce que tu veux à la main (« papier toilette » 😉).
