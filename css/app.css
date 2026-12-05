@@ -155,6 +155,7 @@ textarea.champ { min-height: 110px; resize: vertical; }
   font-size: .8rem; font-weight: 700; background: var(--vert-clair); color: var(--vert);
 }
 .badge.terre { background: var(--terre-clair); color: var(--terre); }
+.badge.idee { background: #EEE8FB; color: #4A2F91; white-space: normal; margin-top: 4px; }
 
 /* ---------- Idées du jour ---------- */
 .repas-jour { position: relative; }

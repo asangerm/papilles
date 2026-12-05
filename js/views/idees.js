@@ -1,4 +1,4 @@
-import { donnees, ORDRE_REPAS, nomRepas, emojiRepas } from '../data.js';
+import { donnees, ORDRE_REPAS, nomRepas, emojiRepas, recettesVisibles } from '../data.js';
 import { store } from '../store.js';
 import { h, rendre, definirTitre, hasard } from '../ui.js';
 import { carteRecette } from './composants.js';
@@ -6,7 +6,7 @@ import { carteRecette } from './composants.js';
 /** Tire une recette pour ce repas, en évitant celles déjà prévues dans la journée (et l'actuelle). */
 function tirer(repas, jour) {
   const dejaPrises = new Set(Object.entries(jour).filter(([r]) => r !== repas).map(([, id]) => id));
-  const candidates = donnees.recettes.filter((r) => r.repas.includes(repas));
+  const candidates = recettesVisibles().filter((r) => r.repas.includes(repas));
   const neuves = candidates.filter((r) => !dejaPrises.has(r.id) && r.id !== jour[repas]);
   const pool = neuves.length ? neuves : candidates.filter((r) => !dejaPrises.has(r.id));
   return (pool.length ? hasard(pool) : hasard(candidates))?.id ?? null;
@@ -16,7 +16,8 @@ function completerJournee({ forcer = false, seulement = null } = {}) {
   store.modifier((s) => {
     for (const repas of ORDRE_REPAS) {
       if (seulement && repas !== seulement) continue;
-      const valide = donnees.parId.get(s.jour[repas])?.repas.includes(repas);
+      const r = donnees.parId.get(s.jour[repas]);
+      const valide = r?.repas.includes(repas) && recettesVisibles().includes(r);
       const verrouille = s.verrous[repas];
       if (!valide || (forcer && !verrouille)) s.jour[repas] = tirer(repas, s.jour);
     }

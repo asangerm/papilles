@@ -3,6 +3,7 @@ import { lignesRecette, compteProgramme, fmtQuantite } from '../programme.js';
 import { store } from '../store.js';
 import { h, rendre, definirTitre, difficulte, toast } from '../ui.js';
 import { ajouterRecetteAuxCourses } from './courses.js';
+import { badgeIdee } from './composants.js';
 import { ouvrirCuisine } from './cuisine.js';
 
 const MULTS = [1, 2, 4];
@@ -25,7 +26,7 @@ export function afficher(el, route) {
   let mult = MULTS.includes(Number(route.params.get('x'))) ? Number(route.params.get('x')) : 1;
 
   function dessiner() {
-    const prog = donnees.prog;
+    const prog = donnees.progEtendu;
     const lignes = lignesRecette(prog, r, repas);
     const compte = compteProgramme(prog, r, repas);
     const rappels = prog.repas[repas].rappels || [];
@@ -50,6 +51,8 @@ export function afficher(el, route) {
         <div class="puces" role="group" aria-label="Pour quel repas ?">
           ${r.repas.map((x) => h`<button type="button" class="puce" data-repas="${x}" aria-pressed="${String(x === repas)}">${emojiRepas(x)} ${nomRepas(x)}</button>`)}
         </div>` : h`<p class="petit" style="text-align:center">${emojiRepas(repas)} ${nomRepas(repas)}</p>`}
+
+      ${r.idee_en_plus ? h`<p class="rappels">🆕 Cette recette utilise une <strong>idée en plus</strong>, un aliment qui n'est pas dans ton programme. À valider avec ta diététicienne.</p>` : ''}
 
       ${frequences.map((i) => h`<p class="rappels">⚠️ <strong>${i.nom}</strong> : ${i.frequence}</p>`)}
 
@@ -80,6 +83,7 @@ export function afficher(el, route) {
             <span>
               <span class="qte">${fmtQuantite(i, mult)}</span> ${i.nom}
               ${i.note ? h`<span class="note">${i.note}</span>` : ''}
+              ${i.idee ? badgeIdee() : ''}
             </span>
           </li>`))}
         ${compte.filter((c) => c.present && c.restant).map(({ cat, restant }) => h`

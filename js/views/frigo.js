@@ -1,7 +1,7 @@
-import { donnees, ORDRE_REPAS, nomRepas, emojiRepas, alimentsDe } from '../data.js';
+import { donnees, ORDRE_REPAS, nomRepas, emojiRepas, alimentsDe, progActif, recettesVisibles } from '../data.js';
 import { lignesRecette, fmtQuantite } from '../programme.js';
 import { h, rendre, definirTitre, hasard } from '../ui.js';
-import { carteRecette } from './composants.js';
+import { carteRecette, badgeIdee } from './composants.js';
 
 const coches = new Set();
 let repasAssemblage = new Date().getHours() < 15 ? 'dejeuner' : 'diner';
@@ -19,12 +19,12 @@ const GROUPES = [
 
 /** Remplace un aliment générique (viande-blanche) par ses membres (poulet, dinde). */
 function deplier(id) {
-  const membres = Object.entries(donnees.prog.aliments).filter(([, a]) => a.famille === id).map(([k]) => k);
+  const membres = Object.entries(progActif().aliments).filter(([, a]) => a.famille === id).map(([k]) => k);
   return membres.length ? membres : [id];
 }
 
 function construireGroupes() {
-  const { prog } = donnees;
+  const prog = progActif();
   const vus = new Set(['legume', 'fruit', 'soupe-legumes']);
   return GROUPES.map((g) => {
     let ids = [];
@@ -44,13 +44,13 @@ function construireGroupes() {
 
 /** L'aliment coché correspond-il à cet aliment de recette ? (poulet ↔ viande-blanche) */
 function correspond(coche, idRecette) {
-  const al = donnees.prog.aliments;
+  const al = progActif().aliments;
   return coche === idRecette || al[idRecette]?.famille === coche || al[coche]?.famille === idRecette;
 }
 
 function chercherRecettes() {
   const liste = [...coches];
-  return donnees.recettes
+  return recettesVisibles()
     .map((r) => {
       const al = alimentsDe(r);
       const n = liste.filter((c) => al.some((a) => correspond(c, a))).length;
@@ -62,7 +62,7 @@ function chercherRecettes() {
 
 /** Compose un repas conforme en partant de ce qui est coché, et complète avec le programme. */
 function assembler(repas) {
-  const { prog } = donnees;
+  const prog = progActif();
   const composants = {};
   const utilises = new Set();
   for (const cat of prog.repas[repas].categories) {
@@ -90,7 +90,7 @@ function assembler(repas) {
 export function afficher(el) {
   definirTitre('Mon frigo');
   const groupes = construireGroupes();
-  const al = donnees.prog.aliments;
+  const al = progActif().aliments;
 
   function dessinerResultats() {
     const zone = el.querySelector('#resultats');
@@ -104,7 +104,7 @@ export function afficher(el) {
 
     const { composants, inutilises } = assembler(repasAssemblage);
     const pseudo = { composants };
-    const lignes = lignesRecette(donnees.prog, pseudo, repasAssemblage).flatMap((g) => g.items);
+    const lignes = lignesRecette(progActif(), pseudo, repasAssemblage).flatMap((g) => g.items);
     const astuces = donnees.astuces.filter((a) => a.theme !== 'patisserie');
     const astuce = hasard(astuces.length ? astuces : donnees.astuces);
 
@@ -128,6 +128,7 @@ export function afficher(el) {
             <span><span class="qte">${fmtQuantite(i, 1)}</span> ${i.nom}
               ${coches.has(i.aliment) ? h` <span class="badge">de ton frigo</span>` : ''}
               ${i.frequence ? h`<span class="frequence">⚠️ ${i.frequence}</span>` : ''}
+              ${i.idee ? badgeIdee() : ''}
             </span></li>`)}
         <li><span class="em" aria-hidden="true">🌿</span><span><span class="qte">À volonté :</span> herbes, ail, oignon, citron, poivre…</span></li>
       </ul>

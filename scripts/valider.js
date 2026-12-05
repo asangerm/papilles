@@ -6,7 +6,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import {
-  ORDRE_REPAS, normaliserItem, trouverOption, estGenerique, compterPortions,
+  ORDRE_REPAS, normaliserItem, trouverOption, estGenerique, compterPortions, etendreProgramme,
 } from '../js/programme.js';
 
 const racine = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -15,7 +15,9 @@ const lire = (f) => JSON.parse(readFileSync(join(racine, 'data', f), 'utf8'));
 const prog = lire('programme.json');
 const recettes = lire('recettes.json');
 const { themes, astuces } = lire('astuces.json');
-const idees = lire('aliments.json');
+const ideesDoc = lire('aliments.json');
+const idees = ideesDoc.aliments;
+const progEtendu = etendreProgramme(prog, ideesDoc);
 
 const erreurs = [];
 const avertissements = [];
@@ -39,8 +41,33 @@ for (const [id, al] of Object.entries(prog.aliments)) {
   if (al.famille && !prog.aliments[al.famille]) err(`programme/aliments/${id}`, `famille inconnue « ${al.famille} »`);
 }
 
-// ---------- Idées en plus ----------
-const ideesParId = new Map(idees.map((a) => [a.id, a]));
+// ---------- Idées en plus : recalcul des portions à partir des valeurs Ciqual ----------
+const portionProgramme = (repas, catId, aliment) => {
+  const o = prog.repas[repas]?.categories.find((c) => c.id === catId)?.options.find((x) => x.aliment === aliment);
+  if (!o) return null;
+  return Array.isArray(o.quantite) ? (o.quantite[0] + o.quantite[1]) / 2 : o.quantite;
+};
+const idsIdees = new Set();
+for (const idee of idees) {
+  const ou = `idée ${idee.id}`;
+  if (idsIdees.has(idee.id)) err(ou, 'id en double');
+  idsIdees.add(idee.id);
+  if (prog.aliments[idee.id]) err(ou, 'cet id existe déjà dans le programme');
+  for (const champ of ['nom', 'emoji', 'categorie', 'base']) if (!idee[champ]) err(ou, `champ « ${champ} » manquant`);
+  for (const [repas, p] of Object.entries(idee.repas || {})) {
+    const ouR = `${ou} [${repas}]`;
+    if (!prog.repas[repas]?.categories.some((c) => c.id === idee.categorie)) { err(ouR, `pas de catégorie « ${idee.categorie} » à ce repas`); continue; }
+    const qref = portionProgramme(p.repas_reference || repas, idee.categorie, p.reference);
+    if (qref == null) { err(ouR, `référence « ${p.reference} » absente du programme`); continue; }
+    if (qref !== p.quantite_reference) err(ouR, `la portion de référence a changé dans le programme (${p.quantite_reference} → ${qref} g) : régénère aliments.json`);
+    if (idee.base === 'aucune') continue;
+    const v = idee.ciqual;
+    const r = idee.ciqual_reference?.[p.reference];
+    if (!v || !r) { err(ouR, 'valeurs Ciqual manquantes'); continue; }
+    const attendu = Math.min(qref * r[idee.base] / v[idee.base], qref * r.kcal * 1.1 / v.kcal);
+    if (Math.abs(p.quantite - attendu) > attendu * TOLERANCE) err(ouR, `portion ${p.quantite} g, le calcul Ciqual donne ${Math.round(attendu)} g`);
+  }
+}
 
 // ---------- Recettes ----------
 const ids = new Set();
@@ -58,8 +85,10 @@ for (const rec of recettes) {
   if (!Array.isArray(rec.repas) || !rec.repas.length) { err(ou, 'aucun repas'); continue; }
   if (!rec.composants) { err(ou, 'aucun composant'); continue; }
 
+  const P = rec.idee_en_plus ? progEtendu : prog;
+  let utiliseIdee = false;
   for (const repas of rec.repas) {
-    const r = prog.repas[repas];
+    const r = P.repas[repas];
     const ouR = `${ou} [${repas}]`;
     if (!r) { err(ou, `repas inconnu « ${repas} »`); continue; }
     if (!rec.kcal_estime || !Number.isFinite(rec.kcal_estime[repas])) err(ouR, 'kcal_estime manquant pour ce repas');
@@ -75,19 +104,18 @@ for (const rec of recettes) {
         if (cat.obligatoire) err(ouR, `il manque : ${cat.label.toLowerCase()}`);
         continue;
       }
-      const n = compterPortions(prog, repas, cat.id, items);
+      const n = compterPortions(P, repas, cat.id, items);
       if (cat.nombre && n > cat.nombre) err(ouR, `${n} portions de ${cat.label.toLowerCase()} (maximum ${cat.nombre})`);
 
       const groupes = {}; // somme des quantités explicites par option générique
       for (const it of items) {
         const ouA = `${ouR} ${cat.id}/${it.aliment}`;
-        const idee = ideesParId.get(it.aliment);
-        if (!prog.aliments[it.aliment] && !idee) { err(ouA, 'aliment inconnu'); continue; }
-        if (idee) {
-          if (!rec.idee_en_plus) err(ouA, '« idée en plus » utilisée sans "idee_en_plus": true');
+        if (!P.aliments[it.aliment]) {
+          err(ouA, idsIdees.has(it.aliment) ? '« idée en plus » utilisée sans "idee_en_plus": true' : 'aliment inconnu');
           continue;
         }
-        const opt = trouverOption(prog, repas, cat.id, it.aliment);
+        if (idsIdees.has(it.aliment)) utiliseIdee = true;
+        const opt = trouverOption(P, repas, cat.id, it.aliment);
         if (!opt) { err(ouA, "n'est pas au programme pour ce repas et cette catégorie"); continue; }
         if (opt.frequence) avert(ouA, `à signaler : ${opt.frequence}`);
 
@@ -117,6 +145,7 @@ for (const rec of recettes) {
       }
     }
   }
+  if (rec.idee_en_plus && !utiliseIdee) err(ou, '"idee_en_plus": true mais aucune idée en plus utilisée');
 }
 
 // ---------- Astuces ----------
@@ -148,7 +177,7 @@ for (const a of astuces) {
 // ---------- Bilan ----------
 const parRepas = Object.fromEntries(ORDRE_REPAS.map((r) => [r, recettes.filter((x) => x.repas?.includes(r)).length]));
 console.log(`Recettes : ${recettes.length} (${ORDRE_REPAS.map((r) => `${r} ${parRepas[r]}`).join(', ')})`);
-console.log(`Astuces : ${astuces.length} · Idées en plus : ${idees.length}`);
+console.log(`Astuces : ${astuces.length} · Idées en plus : ${idees.length} aliments, ${recettes.filter((r) => r.idee_en_plus).length} recettes`);
 if (avertissements.length) console.log(`\n${avertissements.join('\n')}`);
 if (erreurs.length) {
   console.error(`\n${erreurs.join('\n')}\n\n✘ ${erreurs.length} erreur(s).`);

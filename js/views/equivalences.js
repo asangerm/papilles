@@ -1,6 +1,7 @@
-import { donnees, ORDRE_REPAS, nomRepas, emojiRepas } from '../data.js';
+import { ORDRE_REPAS, nomRepas, emojiRepas, progActif, basculerIdees, donnees } from '../data.js';
 import { fmtQuantite } from '../programme.js';
 import { h, rendre, definirTitre } from '../ui.js';
+import { interrupteurIdees, badgeIdee } from './composants.js';
 
 let repas = 'dejeuner';
 
@@ -8,12 +9,14 @@ export function afficher(el) {
   definirTitre('Équivalences');
 
   function dessiner() {
-    const { prog } = donnees;
+    const prog = progActif();
     rendre(el, h`
       <p class="intro">Tout ce que tu peux échanger, repas par repas. Dans une même catégorie, chaque ligne vaut <strong>une portion</strong>.</p>
       <div class="puces" role="group" aria-label="Repas">
         ${ORDRE_REPAS.map((r) => h`<button type="button" class="puce" data-repas="${r}" aria-pressed="${String(r === repas)}">${emojiRepas(r)} ${nomRepas(r)}</button>`)}
       </div>
+      <div class="puces">${interrupteurIdees()}</div>
+      ${prog === donnees.progEtendu ? h`<p class="petit">🆕 Les idées en plus ne sont pas dans ton programme : leurs portions sont calculées avec la table Ciqual de l'ANSES. ${donnees.idees.methode}</p>` : ''}
       ${prog.repas[repas].categories.map((cat) => {
         const [premiere] = cat.options;
         const alPremier = prog.aliments[premiere.aliment];
@@ -36,6 +39,7 @@ export function afficher(el) {
                     ${o.note ? h`<br><span class="petit">${o.note}</span>` : ''}
                     ${o.frequence ? h`<br><span class="frequence">⚠️ ${o.frequence}</span>` : ''}
                     ${o.a_confirmer ? h`<br><span class="petit">❓ ${o.a_confirmer}</span>` : ''}
+                    ${o.idee ? h`<br>${badgeIdee()}` : ''}
                     ${prog.aliments[o.aliment].note ? h`<br><span class="petit">${prog.aliments[o.aliment].note}</span>` : ''}</td>
                   <td>${o.min ? `${o.min} g min.` : fmtQuantite(ligne(o)) || '—'}</td>
                 </tr>`)}
@@ -44,6 +48,7 @@ export function afficher(el) {
       })}
       ${prog.repas[repas].rappels?.length ? h`<div class="rappels">${prog.repas[repas].rappels.map((t) => h`<p>${t}</p>`)}</div>` : ''}
     `);
+    el.querySelector('#interrupteur-idees').addEventListener('click', () => { basculerIdees(); dessiner(); });
     el.querySelectorAll('[data-repas]').forEach((b) => b.addEventListener('click', () => {
       repas = b.dataset.repas;
       dessiner();

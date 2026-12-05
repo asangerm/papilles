@@ -7,7 +7,7 @@ import { garderEcranAllume, libererEcran } from '../wakelock.js';
 /** Mode cuisine : un écran pour les ingrédients, puis une étape par écran, puis l'astuce. */
 export function ouvrirCuisine(r, repas, mult, apresFin) {
   const zone = document.getElementById('cuisine');
-  const ingredients = lignesRecette(donnees.prog, r, repas).flatMap((g) => g.items);
+  const ingredients = lignesRecette(donnees.progEtendu, r, repas).flatMap((g) => g.items);
 
   const ecrans = [
     { titre: 'Prépare tes ingrédients', corps: h`<ul>

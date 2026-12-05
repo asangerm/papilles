@@ -1,7 +1,7 @@
-import { donnees, ORDRE_REPAS, nomRepas, emojiRepas } from '../data.js';
+import { donnees, ORDRE_REPAS, nomRepas, emojiRepas, recettesVisibles, basculerIdees } from '../data.js';
 import { normaliserItem } from '../programme.js';
 import { h, rendre, definirTitre, normaliser } from '../ui.js';
-import { carteRecette } from './composants.js';
+import { carteRecette, interrupteurIdees } from './composants.js';
 
 // Les filtres restent en mémoire tant que l'app est ouverte.
 const filtres = { repas: null, rapide: false, douceurs: false, proteine: null, texte: '' };
@@ -10,20 +10,20 @@ const filtres = { repas: null, rapide: false, douceurs: false, proteine: null, t
 function proteinesDe(r) {
   return (r.composants.proteine || []).map((x) => {
     const id = normaliserItem(x).aliment;
-    return donnees.prog.aliments[id]?.famille || id;
+    return donnees.progEtendu.aliments[id]?.famille || id;
   });
 }
 
 function texteRecherche(r) {
-  const al = Object.values(r.composants).flat().map((x) => donnees.prog.aliments[normaliserItem(x).aliment]?.nom || '');
+  const al = Object.values(r.composants).flat().map((x) => donnees.progEtendu.aliments[normaliserItem(x).aliment]?.nom || '');
   return normaliser([r.titre, ...al, ...(r.aromates_libres || []), ...(r.tags || [])].join(' '));
 }
 
 export function afficher(el) {
   definirTitre('Recettes');
 
-  const proteines = [...new Set(donnees.recettes.flatMap(proteinesDe))]
-    .map((id) => ({ id, ...donnees.prog.aliments[id] }))
+  const proteines = [...new Set(recettesVisibles().flatMap(proteinesDe))]
+    .map((id) => ({ id, ...donnees.progEtendu.aliments[id] }))
     .sort((a, b) => a.nom.localeCompare(b.nom, 'fr'));
 
   const puce = (cle, valeur, libelle) => h`
@@ -42,6 +42,7 @@ export function afficher(el) {
       ${puce('rapide', 'oui', '⏱ 20 min max')}
       ${proteines.map((p) => puce('proteine', p.id, `${p.emoji} ${p.nom}`))}
     </div>
+    <div class="puces">${interrupteurIdees()}</div>
     <p class="petit" id="nb-resultats"></p>
     <div id="resultats"></div>
   `);
@@ -51,7 +52,7 @@ export function afficher(el) {
 
   function majListe() {
     const q = normaliser(filtres.texte.trim());
-    const liste = donnees.recettes.filter((r) =>
+    const liste = recettesVisibles().filter((r) =>
       (!filtres.repas || r.repas.includes(filtres.repas)) &&
       (!filtres.rapide || r.temps <= 20) &&
       (!filtres.douceurs || r.tags?.includes('douceur')) &&
@@ -73,6 +74,12 @@ export function afficher(el) {
     });
     majListe();
   }));
+
+  el.querySelector('#interrupteur-idees').addEventListener('click', () => {
+    basculerIdees();
+    if (filtres.proteine && !recettesVisibles().some((r) => proteinesDe(r).includes(filtres.proteine))) filtres.proteine = null;
+    afficher(el);
+  });
 
   el.querySelector('#recherche').addEventListener('input', (e) => {
     filtres.texte = e.target.value;

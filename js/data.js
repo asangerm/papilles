@@ -1,14 +1,16 @@
 // Chargement des données JSON (mises en cache par le service worker pour le hors-ligne).
 
-import { ORDRE_REPAS } from './programme.js';
+import { ORDRE_REPAS, etendreProgramme } from './programme.js';
+import { store } from './store.js';
 
 export const donnees = {
-  prog: null,
+  prog: null,        // programme de la diététicienne, tel quel
+  progEtendu: null,  // programme + « idées en plus » (pour afficher n'importe quelle recette)
   recettes: [],
   parId: new Map(),
   astuces: [],
   themes: {},
-  idees: [],
+  idees: null,       // contenu de data/aliments.json
 };
 
 async function lireJson(chemin) {
@@ -25,11 +27,24 @@ export async function chargerDonnees() {
     lireJson('data/aliments.json'),
   ]);
   donnees.prog = prog;
+  donnees.progEtendu = etendreProgramme(prog, idees);
   donnees.recettes = recettes;
   donnees.parId = new Map(recettes.map((r) => [r.id, r]));
   donnees.astuces = astuces.astuces;
   donnees.themes = astuces.themes;
   donnees.idees = idees;
+}
+
+export const ideesActives = () => !!store.get().reglages.ideesEnPlus;
+
+/** Programme à proposer (équivalences, frigo) selon le réglage « idées en plus ». */
+export const progActif = () => (ideesActives() ? donnees.progEtendu : donnees.prog);
+
+/** Recettes à proposer : celles qui utilisent une idée en plus sont masquées par défaut. */
+export const recettesVisibles = () => donnees.recettes.filter((r) => !r.idee_en_plus || ideesActives());
+
+export function basculerIdees() {
+  store.modifier((s) => { s.reglages.ideesEnPlus = !s.reglages.ideesEnPlus; });
 }
 
 export const nomRepas = (r) => donnees.prog.repas[r]?.nom ?? r;

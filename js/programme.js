@@ -3,6 +3,22 @@
 
 export const ORDRE_REPAS = ['petit-dej', 'dejeuner', 'gouter', 'diner'];
 
+/**
+ * Programme + « idées en plus » (data/aliments.json) : chaque idée devient une option
+ * de sa catégorie, marquée `idee: true`. Le programme d'origine n'est pas modifié.
+ */
+export function etendreProgramme(prog, ideesDoc) {
+  const etendu = structuredClone(prog);
+  for (const idee of ideesDoc?.aliments || []) {
+    etendu.aliments[idee.id] = { nom: idee.nom, emoji: idee.emoji, note: idee.note, idee: true };
+    for (const [repas, p] of Object.entries(idee.repas)) {
+      const cat = etendu.repas[repas]?.categories.find((c) => c.id === idee.categorie);
+      if (cat) cat.options.push({ aliment: idee.id, quantite: p.quantite, idee: true });
+    }
+  }
+  return etendu;
+}
+
 export function normaliserItem(item) {
   return typeof item === 'string' ? { aliment: item } : item;
 }
@@ -68,6 +84,7 @@ export function lignesRecette(prog, recette, repas) {
         emoji: al.emoji,
         note: [al.note, opt.note && !estGenerique(opt, it.aliment) ? opt.note : null].filter(Boolean).join(' · ') || null,
         frequence: opt.frequence || null,
+        idee: !!al.idee,
         g: null, gMax: null, pieces: null, piece: null,
       };
       if (it.quantite != null) {

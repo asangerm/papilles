@@ -5,7 +5,7 @@ import { h, rendre, definirTitre, toast, normaliser } from '../ui.js';
 
 /** Ajoute (en les additionnant) les ingrédients d'une recette à la liste. */
 export function ajouterRecetteAuxCourses(r, repas, mult) {
-  const items = lignesRecette(donnees.prog, r, repas).flatMap((g) => g.items);
+  const items = lignesRecette(donnees.progEtendu, r, repas).flatMap((g) => g.items);
   store.modifier((s) => {
     const ajouter = (nouvel) => {
       const ex = s.courses.find((c) => c.cle === nouvel.cle);
