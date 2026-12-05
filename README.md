@@ -1,28 +1,107 @@
 # Papilles 🍋
 
-Des idées de recettes gourmandes qui respectent le programme alimentaire d'une diététicienne : recettes, astuces pour donner du goût, équivalences et liste de courses. L'app ne modifie pas le programme et ne donne aucun conseil médical.
+Papilles te donne des idées de recettes gourmandes **qui respectent ton programme** : des journées complètes, des recettes pas à pas, des astuces pour donner du goût et ta liste de courses.
 
-**👉 https://asangerm.github.io/papilles/**
+L'app ne change rien à ton programme et ne remplace pas ta diététicienne : elle t'aide juste à le transformer en bons petits plats.
 
-## L'installer sur iPhone
+### 👉 https://asangerm.github.io/papilles/
 
-1. Ouvre le lien ci-dessus dans **Safari**.
-2. Touche le bouton **Partager** (le carré avec une flèche vers le haut).
-3. Choisis **« Sur l'écran d'accueil »**, puis **Ajouter**.
-4. Ouvre Papilles depuis son icône 🍋 : elle marche même sans Internet.
+---
 
-## Pour développer
+## 📲 Installer Papilles sur ton iPhone
 
-Aucune étape de build : HTML, CSS et JavaScript simples, servis tels quels par GitHub Pages depuis `main`.
+Ça prend une minute, et il faut le faire **une seule fois**.
 
-```sh
-npm run valider   # vérifie que chaque recette respecte data/programme.json (à lancer avant chaque commit)
-npm run icones    # régénère les icônes
-python -m http.server 8000   # puis ouvrir http://localhost:8000
-```
+**1. Ouvre le lien ci-dessus dans Safari** (l'application avec la boussole bleue), puis touche le bouton **Partager** : le carré avec une flèche vers le haut, en bas de l'écran.
 
-- `data/programme.json` : le programme, source de vérité (catégories → aliments → portion, par repas)
-- `data/recettes.json` : les recettes. Les quantités ne sont pas écrites dans les recettes : elles sont lues dans le programme selon le repas.
-- `data/astuces.json` : astuces goût
-- `data/aliments.json` : « idées en plus », des aliments hors programme dont la portion est calculée avec la table Ciqual 2025 de l'ANSES (`scripts/generer-idees.py`). Masquées par défaut dans l'app.
-- `sw.js` : cache hors ligne. **Incrémente `VERSION` à chaque déploiement** pour que les téléphones se mettent à jour.
+<img src="docs/etapes/1-partager.svg" width="320" alt="Le bouton Partager, en bas de Safari">
+
+> Tu ne vois pas ce bouton ? Touche d'abord les **trois petits points ⋯** en bas à droite, ou touche une fois la barre d'adresse.
+
+**2. Fais glisser la liste vers le haut** et touche **« Sur l'écran d'accueil »**.
+
+<img src="docs/etapes/2-ecran-accueil.svg" width="320" alt="La ligne « Sur l'écran d'accueil »">
+
+**3. Touche « Ajouter »**, en haut à droite.
+
+<img src="docs/etapes/3-ajouter.svg" width="320" alt="Le bouton Ajouter, en haut à droite">
+
+**C'est fini !** L'icône 🍋 **Papilles** est maintenant sur ton écran d'accueil, comme une vraie application. Ouvre-la toujours depuis cette icône : elle marche **même sans Internet**.
+
+---
+
+## 🍽️ Ce que tu peux faire
+
+### 💡 Idées : ta journée toute prête
+
+Chaque jour, Papilles te propose un petit-déjeuner, un déjeuner, un goûter et un dîner qui respectent ton programme.
+
+- Une idée ne te dit rien ? Touche **🔀** pour en avoir une autre.
+- Tu as trouvé ton déjeuner ? Touche le **cadenas 🔒** pour le garder, puis relance les autres repas.
+
+<img src="docs/captures/idees.png" width="260" alt="L'écran Idées du jour">
+
+### 📖 Une recette
+
+Chaque recette te dit **ce que ça compte dans ton programme** (protéine ✔, féculent ✔, légumes ✔…) et te donne les **bonnes quantités pour toi**.
+
+- **×2** ou **×4** : pour cuisiner pour toute la famille, ou en avance pour plusieurs jours.
+- **❤️** pour la garder dans tes favoris, **✔ Je l'ai fait** quand tu l'as cuisinée, et une **note** pour toi (« un peu plus de citron la prochaine fois »).
+- **🛒** ajoute tous les ingrédients à ta liste de courses.
+
+<img src="docs/captures/recette.png" width="260" alt="Une recette avec ses quantités">
+
+### 👩‍🍳 Le mode cuisine
+
+Touche **« Je cuisine ! »** : une étape par écran, en très gros. **L'écran ne s'éteint pas** pendant que tu cuisines.
+
+- Glisse ton doigt vers la gauche (ou touche **Suivant**) pour passer à l'étape d'après.
+- Quand une étape dit « 15 minutes au four », touche **⏲ Lancer un minuteur** : ton téléphone sonne quand c'est prêt.
+
+<img src="docs/captures/mode-cuisine.png" width="260" alt="Le mode cuisine avec un minuteur">
+
+### 🧊 Mon frigo
+
+Coche 2 ou 3 choses que tu as sous la main (du poulet, des courgettes…) : Papilles te montre les recettes qui les utilisent. S'il n'y en a pas, elle te compose une assiette qui respecte ton programme.
+
+<img src="docs/captures/frigo.png" width="260" alt="L'écran Mon frigo">
+
+### 🛒 La liste de courses
+
+Touche le **chariot 🛒** en haut à droite. Les ingrédients sont **rangés par rayon** du supermarché, et les quantités s'additionnent quand tu ajoutes plusieurs recettes.
+
+- Coche au fur et à mesure dans le magasin.
+- Ajoute ce que tu veux à la main (« papier toilette » 😉).
+- **📤 Envoyer la liste** : pour l'envoyer par SMS à quelqu'un qui fait les courses pour toi.
+
+<img src="docs/captures/courses.png" width="260" alt="La liste de courses rangée par rayon">
+
+### ✨ Astuces
+
+Plus de 40 petites astuces pour que **ce ne soit jamais fade** : épices douces, marinades, herbes, vinaigrettes, et des idées de pâtisserie healthy.
+
+<img src="docs/captures/astuces.png" width="260" alt="L'écran Astuces">
+
+### ⚖️ Les équivalences
+
+Touche la **balance ⚖️** en haut : tu vois ce que tu peux prendre à la place de chaque aliment (« à la place de 100 g de pâtes complètes, tu peux prendre… »).
+
+### 🆕 Les idées en plus
+
+Dans l'onglet Recettes ou dans les équivalences, tu peux toucher **« 🆕 Inclure les idées en plus »** : ce sont des aliments qui ne sont **pas dans ton programme** (cabillaud, tofu, sarrasin…), avec une portion calculée pour être équivalente. Ils sont marqués **🆕 Idée en plus — à valider avec ta diététicienne** : demande-lui son avis avant de les utiliser. C'est désactivé au départ.
+
+---
+
+## 🤔 Bon à savoir
+
+- **Sans Internet**, tout marche : recettes, astuces, liste de courses.
+- Quand une nouvelle version est disponible, un bandeau vert apparaît en bas : touche **« Mettre à jour »**.
+- Tes favoris, tes notes et ta liste de courses restent **sur ton téléphone uniquement**. Si tu supprimes l'icône Papilles, ils sont effacés.
+- Les petits ⚠️ te rappellent les aliments à ne pas prendre trop souvent (la viande rouge 2 fois par semaine maximum, par exemple).
+- Une question sur ton programme ? C'est toujours **ta diététicienne** qui a le dernier mot.
+
+Bonne cuisine ! 🍋
+
+---
+
+<sub>Pour les curieux : [notes de développement](docs/DEVELOPPEMENT.md).</sub>

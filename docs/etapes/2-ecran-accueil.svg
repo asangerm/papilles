@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" font-family="-apple-system, Helvetica, Arial, sans-serif">
+  <rect x="1" y="1" width="318" height="198" rx="22" fill="#F1EEE8" stroke="#C9C2B6" stroke-width="2"/>
+  <rect x="16" y="18" width="288" height="50" rx="12" fill="#FFFFFF"/>
+  <text x="32" y="49" font-size="18" fill="#55605A">Copier</text>
+  <rect x="16" y="78" width="288" height="56" rx="12" fill="#FFFFFF" stroke="#A4451F" stroke-width="4"/>
+  <text x="32" y="112" font-size="19" font-weight="700" fill="#1E261F">Sur l'écran d'accueil</text>
+  <g stroke="#1E261F" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <rect x="262" y="94" width="24" height="24" rx="5"/>
+    <path d="M274 100 v12 M268 106 h12"/>
+  </g>
+  <rect x="16" y="144" width="288" height="44" rx="12" fill="#FFFFFF"/>
+  <text x="32" y="172" font-size="18" fill="#55605A">Ajouter aux favoris</text>
+</svg>
