@@ -12,6 +12,7 @@ function proposerInstallation() {
   return ios && !installee && !store.get().reglages.aideInstallationVue;
 }
 import { carteRecette } from './composants.js';
+import { choixVueIdees } from './semaine.js';
 
 /** Tire une recette pour ce repas, en évitant celles déjà prévues dans la journée (et l'actuelle). */
 function tirer(repas, jour) {
@@ -41,6 +42,7 @@ export function afficher(el) {
   function dessiner() {
     const { jour, verrous } = store.get();
     rendre(el, h`
+      ${choixVueIdees('jour')}
       ${proposerInstallation() ? h`
         <section class="carte installer" aria-labelledby="t-installer">
           <h2 id="t-installer" style="margin-top:0">📲 Installe Papilles</h2>

@@ -6,7 +6,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import {
-  ORDRE_REPAS, normaliserItem, trouverOption, estGenerique, compterPortions, etendreProgramme,
+  ORDRE_REPAS, normaliserItem, trouverOption, estGenerique, compterPortions, etendreProgramme, fmtUnite, repere,
 } from '../js/programme.js';
 
 const racine = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -157,6 +157,34 @@ for (const a of astuces) {
   if (!themes[a.theme]) err(ou, `thème inconnu « ${a.theme} »`);
   for (const champ of ['emoji', 'titre', 'texte']) if (!a[champ]) err(ou, `champ « ${champ} » manquant`);
   for (const r of a.recettes || []) if (!ids.has(r)) err(ou, `recette inconnue « ${r} »`);
+}
+
+// ---------- Repères à l'œil ----------
+{
+  const { reperes } = lire('reperes.json');
+  for (const [id, liste] of Object.entries(reperes)) {
+    const ou = `repère ${id}`;
+    if (!prog.aliments[id] && !progEtendu.aliments[id]) err(ou, 'aliment inconnu');
+    if (!Array.isArray(liste) || !liste.length) { err(ou, 'liste de repères vide'); continue; }
+    for (const u of liste) {
+      if (u.cru != null) { if (!(u.cru > 1)) err(ou, `rapport cuit/cru invalide (${u.cru})`); continue; }
+      if (!(u.g > 0)) err(ou, `poids d'une unité invalide (${u.g})`);
+      if (!Array.isArray(u.unite) || u.unite.length !== 2 || !u.unite.every(Boolean)) err(ou, 'unite doit être [singulier, pluriel]');
+    }
+  }
+  // Mise en forme : quelques cas connus.
+  const essais = [
+    [fmtUnite(8.3, { unite: ['amande', 'amandes'], entier: true }), '8 amandes'],
+    [fmtUnite(2 / 3, { unite: ['pomme', 'pommes'], f: true }), "⅔ d'une pomme"],
+    [fmtUnite(0.5, { unite: ['poivron', 'poivrons'] }), '½ poivron'],
+    [fmtUnite(1.4, { unite: ['tranche', 'tranches'], f: true }), '1 ½ tranche'],
+    [fmtUnite(2.1, { unite: ['tranche', 'tranches'], f: true }), '2 tranches'],
+    [repere(reperes, prog, { aliment: 'poulet', g: 100, gMax: 120 }, 2), '≈ 2 morceaux grands et épais comme la paume de ta main'],
+    [repere(reperes, prog, { aliment: 'riz-basmati', g: 100 }), '≈ 5 c. à soupe bombées · ≈ 35 g avant cuisson'],
+    [repere(reperes, prog, { aliment: 'salade', g: 12.5 }), '≈ ½ grosse poignée'],
+    [repere(reperes, prog, { aliment: 'epinards', g: 30 }), null],
+  ];
+  for (const [obtenu, attendu] of essais) if (obtenu !== attendu) err('repères', `« ${obtenu} » au lieu de « ${attendu} »`);
 }
 
 // ---------- Service worker : tous les fichiers de l'app doivent être en cache (hors-ligne) ----------

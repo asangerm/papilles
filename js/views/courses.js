@@ -1,4 +1,4 @@
-import { donnees } from '../data.js';
+import { donnees, repereDe } from '../data.js';
 import { lignesRecette, fmtQuantite } from '../programme.js';
 import { store } from '../store.js';
 import { h, rendre, definirTitre, toast, normaliser } from '../ui.js';
@@ -60,7 +60,30 @@ export function ajouterRecetteAuxCourses(r, repas, mult) {
   });
 }
 
-const texteArticle = (c) => [fmtQuantite({ g: c.g, gMax: null, pieces: c.pieces, piece: c.piece }), c.nom].filter(Boolean).join(' ');
+/** Remplit la liste avec tous les plats de la semaine. mode : 'remplacer' ou 'ajouter'. Renvoie le nombre de plats. */
+export function remplirCoursesDepuisSemaine(mode) {
+  const { semaine } = store.get();
+  if (mode === 'remplacer') store.modifier((s) => { s.courses = []; });
+  let n = 0;
+  for (const jour of semaine.jours) {
+    for (const repas of semaine.repas) {
+      const r = donnees.parId.get(jour[repas]);
+      if (!r) continue;
+      ajouterRecetteAuxCourses(r, repas, semaine.mult);
+      n++;
+    }
+  }
+  return n;
+}
+
+/** « 1,5 kg » au-delà d'un kilo, sinon comme dans les recettes. */
+function quantiteArticle(c) {
+  if (c.g >= 1000 && !c.pieces) return `${String(Math.round(c.g / 100) / 10).replace('.', ',')} kg`;
+  return fmtQuantite({ g: c.g, gMax: null, pieces: c.pieces, piece: c.piece });
+}
+/** Repère pour faire ses courses : « ≈ 15 carottes moyennes ». */
+const repereArticle = (c) => (c.cle.includes(':') ? null : repereDe({ aliment: c.cle, g: c.g, gMax: null, pieces: c.pieces }));
+const texteArticle = (c) => [quantiteArticle(c), c.nom].filter(Boolean).join(' ');
 const rayonArticle = (c) => c.rayon || (c.cle.startsWith('aro:') ? 'aromates' : c.cle.startsWith('libre:') ? 'autres' : rayonDe(c.cle));
 
 /** Liste à cocher en texte, pour l'envoyer par SMS ou messagerie. */
@@ -69,7 +92,7 @@ function enTexte(liste) {
   for (const rayon of RAYONS) {
     const articles = liste.filter((c) => !c.coche && rayonArticle(c) === rayon.id);
     if (!articles.length) continue;
-    lignes.push('', `${rayon.emoji} ${rayon.nom}`, ...articles.map((c) => `☐ ${texteArticle(c)}`));
+    lignes.push('', `${rayon.emoji} ${rayon.nom}`, ...articles.map((c) => `☐ ${texteArticle(c)}${repereArticle(c) ? ` (${repereArticle(c)})` : ''}`));
   }
   return lignes.join('\n');
 }
@@ -98,7 +121,7 @@ export function afficher(el) {
       <li class="course ${c.coche ? 'coche' : ''}">
         <label>
           <input type="checkbox" data-cle="${c.cle}" ${c.coche ? 'checked' : ''}>
-          <span class="texte"><span aria-hidden="true">${c.emoji || '•'}</span> ${texteArticle(c)}</span>
+          <span class="texte"><span aria-hidden="true">${c.emoji || '•'}</span> ${texteArticle(c)}${repereArticle(c) ? h`<span class="repere">${repereArticle(c)}</span>` : ''}</span>
         </label>
         <button type="button" class="icone-bouton" data-suppr="${c.cle}" aria-label="Retirer ${c.nom} de la liste">✕</button>
       </li>`;
@@ -113,7 +136,8 @@ export function afficher(el) {
       ${liste.length === 0 ? h`
         <p class="vide">Ta liste est vide.<br>Ouvre une recette et touche « 🛒 Ajouter les ingrédients à ma liste ».</p>` : ''}
 
-      ${recettes.length ? h`<p class="petit">Pour : ${recettes.join(' · ')}</p>` : ''}
+      ${recettes.length > 4 ? h`<details class="petit"><summary>Pour ${recettes.length} recettes</summary>${recettes.join(' · ')}</details>`
+        : recettes.length ? h`<p class="petit">Pour : ${recettes.join(' · ')}</p>` : ''}
 
       ${aAcheter.length ? h`
         <h2>À acheter (${aAcheter.length})</h2>

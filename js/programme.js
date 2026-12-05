@@ -146,3 +146,41 @@ export function fmtQuantite(ligne, mult = 1) {
   }
   return parts.join(' ');
 }
+
+// ---------- Repères à l'œil (data/reperes.json) ----------
+
+const FRACTIONS = [[0.25, '¼'], [1 / 3, '⅓'], [0.5, '½'], [2 / 3, '⅔'], [0.75, '¾'], [1, '1']];
+const proche = (n, valeurs) => valeurs.reduce((a, b) => (Math.abs(b - n) < Math.abs(a - n) ? b : a));
+
+/** « ⅔ d'une pomme moyenne », « 1 ½ c. à soupe », « 8 amandes »… */
+export function fmtUnite(n, { unite: [sing, plur], f = false, entier = false }) {
+  if (entier || n >= 3) {
+    const k = Math.max(1, Math.round(n));
+    return `${k} ${k > 1 ? plur : sing}`;
+  }
+  if (n < 0.875) {
+    const [v, txt] = FRACTIONS.reduce((a, b) => (Math.abs(b[0] - n) < Math.abs(a[0] - n) ? b : a));
+    if (v === 1) return `1 ${sing}`;
+    return v === 0.5 ? `½ ${sing}` : `${txt} d'${f ? 'une' : 'un'} ${sing}`;
+  }
+  const k = proche(n, [1, 1.5, 2, 2.5, 3]);
+  const txt = Number.isInteger(k) ? String(k) : `${Math.floor(k)} ½`;
+  return `${txt} ${k >= 2 ? plur : sing}`;
+}
+
+/**
+ * Repère sans balance pour une ligne d'ingrédient (voir lignesRecette), ou null.
+ * Cherche le repère de l'aliment, sinon celui de sa famille (poulet → viande blanche).
+ */
+export function repere(reperes, prog, ligne, mult = 1) {
+  if (!reperes || ligne.g == null || ligne.pieces) return null;
+  const liste = reperes[ligne.aliment] || reperes[prog.aliments[ligne.aliment]?.famille];
+  if (!liste) return null;
+  const g = (ligne.gMax != null ? (ligne.g + ligne.gMax) / 2 : ligne.g) * mult;
+  const textes = liste.map((u) => {
+    if (u.cru) return `${Math.max(5, Math.round(g / u.cru / 5) * 5)} g avant cuisson`;
+    const n = g / u.g;
+    return n < 0.2 && !u.entier ? null : fmtUnite(n, u); // trop petit pour être un repère utile
+  }).filter(Boolean);
+  return textes.length ? textes.map((t) => `≈ ${t}`).join(' · ') : null;
+}

@@ -1,4 +1,4 @@
-import { donnees, ORDRE_REPAS, nomRepas, emojiRepas, alimentsDe, progActif, recettesVisibles } from '../data.js';
+import { donnees, ORDRE_REPAS, nomRepas, emojiRepas, alimentsDe, progActif, recettesVisibles, repereDe } from '../data.js';
 import { lignesRecette, fmtQuantite } from '../programme.js';
 import { h, rendre, definirTitre, hasard } from '../ui.js';
 import { carteRecette, badgeIdee } from './composants.js';
@@ -126,6 +126,7 @@ export function afficher(el) {
         ${lignes.map((i) => h`
           <li><span class="em" aria-hidden="true">${i.emoji}</span>
             <span><span class="qte">${fmtQuantite(i, 1)}</span> ${i.nom}
+              ${repereDe(i) ? h`<span class="repere">${repereDe(i)}</span>` : ''}
               ${coches.has(i.aliment) ? h` <span class="badge">de ton frigo</span>` : ''}
               ${i.frequence ? h`<span class="frequence">⚠️ ${i.frequence}</span>` : ''}
               ${i.idee ? badgeIdee() : ''}

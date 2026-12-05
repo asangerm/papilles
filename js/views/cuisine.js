@@ -1,4 +1,4 @@
-import { donnees } from '../data.js';
+import { donnees, repereDe } from '../data.js';
 import { lignesRecette, compteProgramme, fmtQuantite } from '../programme.js';
 import { store } from '../store.js';
 import { h, rendre, toast } from '../ui.js';
@@ -15,7 +15,7 @@ export function ouvrirCuisine(r, repas, mult, apresFin) {
 
   const ecrans = [
     { titre: 'Prépare tes ingrédients', corps: h`<ul>
-      ${ingredients.map((i) => h`<li>${i.emoji} <strong>${fmtQuantite(i, mult)}</strong> ${i.nom}</li>`)}
+      ${ingredients.map((i) => h`<li>${i.emoji} <strong>${fmtQuantite(i, mult)}</strong> ${i.nom}${repereDe(i, mult) ? h`<span class="repere">${repereDe(i, mult)}</span>` : ''}</li>`)}
       ${complements.map((c) => h`<li>➕ <strong>${c.restant} ${c.cat.label.toLowerCase().replace(/s$/, '')} au choix</strong> en plus</li>`)}
       ${r.aromates_libres?.length ? h`<li>🌿 ${r.aromates_libres.join(', ')}</li>` : ''}
     </ul>` },

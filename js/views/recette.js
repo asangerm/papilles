@@ -1,10 +1,11 @@
-import { donnees, nomRepas, emojiRepas } from '../data.js';
+import { donnees, nomRepas, emojiRepas, repereDe } from '../data.js';
 import { lignesRecette, compteProgramme, fmtQuantite } from '../programme.js';
 import { store } from '../store.js';
 import { h, rendre, definirTitre, difficulte, toast } from '../ui.js';
 import { ajouterRecetteAuxCourses } from './courses.js';
 import { badgeIdee } from './composants.js';
 import { ouvrirCuisine } from './cuisine.js';
+import { JOURS, placerDansSemaine } from './semaine.js';
 
 const MULTS = [1, 2, 4];
 
@@ -23,6 +24,7 @@ export function afficher(el, route) {
   definirTitre(r.titre);
 
   let repas = r.repas.includes(route.params.get('repas')) ? route.params.get('repas') : r.repas[0];
+  let choixJour = false;
   let mult = MULTS.includes(Number(route.params.get('x'))) ? Number(route.params.get('x')) : 1;
 
   function dessiner() {
@@ -82,6 +84,7 @@ export function afficher(el, route) {
             <span class="em" aria-hidden="true">${i.emoji}</span>
             <span>
               <span class="qte">${fmtQuantite(i, mult)}</span> ${i.nom}
+              ${repereDe(i, mult) ? h`<span class="repere">${repereDe(i, mult)}</span>` : ''}
               ${i.note ? h`<span class="note">${i.note}</span>` : ''}
               ${i.idee ? badgeIdee() : ''}
             </span>
@@ -99,6 +102,7 @@ export function afficher(el, route) {
               <span class="note">ça ne compte pas dans ton programme</span></span>
           </li>` : ''}
       </ul>
+      <p class="petit">≈ : repère à l'œil, pour cuisiner sans balance.</p>
       ${mult > 1 ? h`<p class="petit">Quantités pour ${mult} personnes : chacun prend une part égale.</p>` : ''}
 
       ${rappels.length ? h`<div class="rappels">${rappels.map((t) => h`<p>${t}</p>`)}</div>` : ''}
@@ -115,6 +119,17 @@ export function afficher(el, route) {
         <button type="button" class="bouton secondaire ${fait ? 'actif' : ''}" id="fait" aria-pressed="${String(fait)}">${fait ? '✔ Déjà faite' : '☐ Je l’ai fait'}</button>
       </div>
       <button type="button" class="bouton discret large" id="courses">🛒 Ajouter les ingrédients à ma liste</button>
+      <button type="button" class="bouton discret large" id="semaine" aria-expanded="${String(choixJour)}" style="margin-top:.6rem">📅 Ajouter à ma semaine</button>
+      ${choixJour ? h`
+        <div class="carte">
+          <p style="margin-top:0">Quel jour, pour le ${nomRepas(repas).toLowerCase()} ?</p>
+          <div class="jours-choix">
+            ${JOURS.map((j, k) => {
+              const deja = donnees.parId.get(store.get().semaine.jours[k][repas]);
+              return h`<button type="button" class="bouton secondaire" data-jour="${k}">${j}${deja && deja.id !== r.id ? h`<span class="petit"> (remplace ${deja.titre})</span>` : deja ? ' ✔' : ''}</button>`;
+            })}
+          </div>
+        </div>` : ''}
 
       <h3><label for="note">📝 Ma note</label></h3>
       <textarea id="note" class="champ" placeholder="Ex. : un peu plus de citron la prochaine fois…">${store.get().notes[r.id] || ''}</textarea>
@@ -142,6 +157,13 @@ export function afficher(el, route) {
       ajouterRecetteAuxCourses(r, repas, mult);
       toast('🛒 Ajouté à ta liste de courses');
     });
+    el.querySelector('#semaine').addEventListener('click', () => { choixJour = !choixJour; dessiner(); });
+    el.querySelectorAll('[data-jour]').forEach((b) => b.addEventListener('click', () => {
+      placerDansSemaine(Number(b.dataset.jour), repas, r.id);
+      choixJour = false;
+      toast(`📅 Prévu ${JOURS[b.dataset.jour].toLowerCase()} (${nomRepas(repas).toLowerCase()})`);
+      dessiner();
+    }));
     el.querySelector('#cuisiner').addEventListener('click', () => ouvrirCuisine(r, repas, mult, dessiner));
     el.querySelector('#note').addEventListener('input', (e) => {
       store.modifier((s) => {

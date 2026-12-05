@@ -113,6 +113,7 @@ p { margin: .5rem 0; }
 /* Puces de filtre */
 .puces { display: flex; gap: .5rem; overflow-x: auto; padding: 2px 2px 8px; margin: 0 -2px; scrollbar-width: none; }
 .puces::-webkit-scrollbar { display: none; }
+.puces.enroule { flex-wrap: wrap; overflow: visible; }
 .puce {
   flex: 0 0 auto; min-height: 48px; padding: 8px 16px;
   border: 2px solid var(--bord); border-radius: 999px; background: var(--carte);
@@ -167,6 +168,34 @@ textarea.champ { min-height: 110px; resize: vertical; }
 .installer li { margin: .4rem 0; }
 .icone-partager { vertical-align: -4px; color: #0A66D8; }
 
+/* ---------- Idées : Aujourd'hui / Ma semaine ---------- */
+.bascule { display: flex; border: 2px solid var(--vert); border-radius: 14px; overflow: hidden; margin: 0 0 1rem; }
+.bascule a {
+  flex: 1; display: flex; align-items: center; justify-content: center; min-height: 52px;
+  background: var(--carte); color: var(--vert); font-weight: 700; text-decoration: none;
+}
+.bascule a + a { border-left: 2px solid var(--vert); }
+.bascule a[aria-current="page"] { background: var(--vert); color: #fff; }
+
+/* ---------- Ma semaine ---------- */
+.jours-choix { display: grid; gap: .5rem; }
+.jours-choix .bouton { justify-content: flex-start; flex-wrap: wrap; text-align: left; }
+.sous-titre { font-size: 1rem; color: var(--texte-doux); margin: .8rem 0 .3rem; }
+.ligne-mult { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin: .5rem 0 1rem; }
+.ligne-mult .sous-titre { margin: 0; }
+.jour-semaine h2 { margin: 0 0 .4rem; font-size: 1.25rem; }
+.case-repas { padding: 8px 0; border-top: 1px solid var(--bord); }
+.case-nom { display: block; font-size: .9rem; font-weight: 700; color: var(--texte-doux); }
+.case-plat { display: flex; align-items: center; gap: 4px; }
+.case-plat a { flex: 1; min-height: 48px; display: flex; align-items: center; gap: .4rem; color: var(--texte); font-weight: 600; text-decoration: none; line-height: 1.3; }
+.case-plat .icone-bouton { flex: 0 0 auto; color: var(--texte-doux); font-size: 1.2rem; }
+.case-vide { width: 100%; margin-top: 4px; justify-content: flex-start; color: var(--vert); }
+.confirmer { border: 2px solid var(--vert); }
+button.carte-recette { width: 100%; text-align: left; font: inherit; cursor: pointer; }
+button.carte-recette .titre, button.carte-recette .meta { display: block; }
+details.petit summary { cursor: pointer; min-height: 48px; display: flex; align-items: center; }
+.bouton:disabled { opacity: .5; cursor: default; }
+
 /* ---------- Idées du jour ---------- */
 .repas-jour { position: relative; }
 .repas-jour .repas-nom { display: flex; align-items: center; justify-content: space-between; font-weight: 700; color: var(--texte-doux); font-size: .95rem; }
@@ -196,6 +225,8 @@ textarea.champ { min-height: 110px; resize: vertical; }
 .ingredients li:last-child { border-bottom: 0; }
 .ingredients .em { font-size: 1.5rem; width: 1.8rem; text-align: center; flex: 0 0 auto; }
 .ingredients .qte { font-weight: 700; }
+.repere { display: block; font-size: .9rem; color: var(--vert); }
+.cuisine .repere { font-size: .75em; font-weight: 500; }
 .ingredients .note { display: block; font-size: .85rem; color: var(--texte-doux); }
 .frequence { display: inline-block; margin-top: 2px; font-size: .85rem; font-weight: 700; color: var(--terre); }
 .etapes { padding: 0; margin: 0; list-style: none; counter-reset: etape; }

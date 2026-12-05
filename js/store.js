@@ -10,6 +10,11 @@ const DEFAUT = {
   jour: {},           // repas → id de recette (idées du jour)
   verrous: {},        // repas → true
   reglages: { ideesEnPlus: false },
+  semaine: {          // menu de la semaine : jours[0 = lundi][repas] → id de recette
+    jours: [{}, {}, {}, {}, {}, {}, {}],
+    repas: ['petit-dej', 'dejeuner', 'gouter', 'diner'],
+    mult: 1,
+  },
 };
 
 let etat = charger();

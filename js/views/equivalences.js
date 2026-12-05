@@ -1,4 +1,4 @@
-import { ORDRE_REPAS, nomRepas, emojiRepas, progActif, basculerIdees, donnees } from '../data.js';
+import { ORDRE_REPAS, nomRepas, emojiRepas, progActif, basculerIdees, donnees, repereDe } from '../data.js';
 import { fmtQuantite } from '../programme.js';
 import { h, rendre, definirTitre } from '../ui.js';
 import { interrupteurIdees, badgeIdee } from './composants.js';
@@ -12,6 +12,7 @@ export function afficher(el) {
     const prog = progActif();
     rendre(el, h`
       <p class="intro">Tout ce que tu peux échanger, repas par repas. Dans une même catégorie, chaque ligne vaut <strong>une portion</strong>.</p>
+      <p class="petit">≈ : ${donnees.aideReperes}</p>
       <div class="puces" role="group" aria-label="Repas">
         ${ORDRE_REPAS.map((r) => h`<button type="button" class="puce" data-repas="${r}" aria-pressed="${String(r === repas)}">${emojiRepas(r)} ${nomRepas(r)}</button>`)}
       </div>
@@ -21,6 +22,7 @@ export function afficher(el) {
         const [premiere] = cat.options;
         const alPremier = prog.aliments[premiere.aliment];
         const ligne = (o) => ({
+          aliment: o.aliment,
           g: Array.isArray(o.quantite) ? o.quantite[0] : (o.quantite ?? o.defaut ?? null),
           gMax: Array.isArray(o.quantite) ? o.quantite[1] : null,
           pieces: o.pieces ?? null, piece: o.piece ?? null,
@@ -41,7 +43,7 @@ export function afficher(el) {
                     ${o.a_confirmer ? h`<br><span class="petit">❓ ${o.a_confirmer}</span>` : ''}
                     ${o.idee ? h`<br>${badgeIdee()}` : ''}
                     ${prog.aliments[o.aliment].note ? h`<br><span class="petit">${prog.aliments[o.aliment].note}</span>` : ''}</td>
-                  <td>${o.min ? `${o.min} g min.` : fmtQuantite(ligne(o)) || '—'}</td>
+                  <td>${o.min ? `${o.min} g min.` : fmtQuantite(ligne(o)) || '—'}${repereDe(ligne(o)) ? h`<span class="repere">${repereDe(ligne(o))}</span>` : ''}</td>
                 </tr>`)}
             </tbody></table>
           </section>`;

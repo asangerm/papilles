@@ -1,6 +1,6 @@
 // Chargement des données JSON (mises en cache par le service worker pour le hors-ligne).
 
-import { ORDRE_REPAS, etendreProgramme } from './programme.js';
+import { ORDRE_REPAS, etendreProgramme, repere } from './programme.js';
 import { store } from './store.js';
 
 export const donnees = {
@@ -11,6 +11,8 @@ export const donnees = {
   astuces: [],
   themes: {},
   idees: null,       // contenu de data/aliments.json
+  reperes: {},       // repères à l'œil (data/reperes.json)
+  aideReperes: '',
 };
 
 async function lireJson(chemin) {
@@ -20,11 +22,12 @@ async function lireJson(chemin) {
 }
 
 export async function chargerDonnees() {
-  const [prog, recettes, astuces, idees] = await Promise.all([
+  const [prog, recettes, astuces, idees, reperes] = await Promise.all([
     lireJson('data/programme.json'),
     lireJson('data/recettes.json'),
     lireJson('data/astuces.json'),
     lireJson('data/aliments.json'),
+    lireJson('data/reperes.json'),
   ]);
   donnees.prog = prog;
   donnees.progEtendu = etendreProgramme(prog, idees);
@@ -33,6 +36,8 @@ export async function chargerDonnees() {
   donnees.astuces = astuces.astuces;
   donnees.themes = astuces.themes;
   donnees.idees = idees;
+  donnees.reperes = reperes.reperes;
+  donnees.aideReperes = reperes.avertissement;
 }
 
 export const ideesActives = () => !!store.get().reglages.ideesEnPlus;
@@ -46,6 +51,9 @@ export const recettesVisibles = () => donnees.recettes.filter((r) => !r.idee_en_
 export function basculerIdees() {
   store.modifier((s) => { s.reglages.ideesEnPlus = !s.reglages.ideesEnPlus; });
 }
+
+/** « ≈ 8 amandes » : repère sans balance pour une ligne d'ingrédient, ou null. */
+export const repereDe = (ligne, mult = 1) => repere(donnees.reperes, donnees.progEtendu, ligne, mult);
 
 export const nomRepas = (r) => donnees.prog.repas[r]?.nom ?? r;
 export const emojiRepas = (r) => donnees.prog.repas[r]?.emoji ?? '';

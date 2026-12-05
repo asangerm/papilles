@@ -9,10 +9,11 @@ import * as astuces from './views/astuces.js';
 import * as favoris from './views/favoris.js';
 import * as courses from './views/courses.js';
 import * as equivalences from './views/equivalences.js';
+import * as semaine from './views/semaine.js';
 
-const ROUTES = { idees, recettes, recette, frigo, astuces, favoris, courses, equivalences };
+const ROUTES = { idees, recettes, recette, frigo, astuces, favoris, courses, equivalences, semaine };
 const SOUS_PAGES = new Set(['recette', 'courses', 'equivalences']);
-const ONGLET_PARENT = { recette: 'recettes' };
+const ONGLET_PARENT = { recette: 'recettes', semaine: 'idees' };
 
 const vue = document.getElementById('vue');
 const retour = document.getElementById('retour');
@@ -41,7 +42,7 @@ function afficher() {
     if (a.dataset.onglet === onglet) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
   });
-  retour.hidden = !SOUS_PAGES.has(route.nom);
+  retour.hidden = !(SOUS_PAGES.has(route.nom) || (route.nom === 'semaine' && route.args.length));
 
   try {
     nettoyer = module.afficher(vue, route) || null;
