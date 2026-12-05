@@ -12,7 +12,22 @@ const RAYONS = [
   { id: 'boulangerie', nom: 'Boulangerie', emoji: '🥖' },
   { id: 'epicerie', nom: 'Épicerie', emoji: '🥫' },
   { id: 'autres', nom: 'Autres', emoji: '🛒' },
+  { id: 'placard', nom: 'À vérifier dans le placard', emoji: '🔎', aide: 'Tu en as sûrement déjà : coche ce que tu as.' },
 ];
+
+// Ce qu'on a en général à la maison : rangé dans « À vérifier » plutôt que dans les courses.
+const PLACARD = new Set([
+  'huile-olive', 'huile-lin', 'huile-noix', 'huile-noisette', 'huile-sesame', 'huile-avocat',
+  'vinaigre-cidre', 'vinaigre-balsamique', 'vinaigre-vin', 'sauce-soja', 'moutarde', 'epices', 'cannelle',
+  'capres', 'cornichons', 'olives', 'miel', 'confiture', 'sirop-erable', 'sucre-coco',
+  'puree-amandes', 'puree-noisettes', 'beurre-cacahuete',
+]);
+// Aromates secs (les herbes fraîches, l'ail, le citron… restent dans les courses).
+const AROMATES_PLACARD = /poivre|vanille|cannelle|muscade|origan|laurier|levure|cumin|badiane|\bsel\b|en poudre|paprika|bouillon|extrait|girofle|cardamome|fleur d'oranger|vinaigre|herbes de provence/;
+// …sauf s'ils accompagnent un produit frais (« 1 oignon piqué d'un clou de girofle »).
+const FRAIS_AROMATES = /oignon|\bail\b|citron|echalote/;
+// Pas besoin d'acheter de l'eau ou des glaçons.
+const PAS_A_ACHETER = /(^|[\s'])eau( froide)?$|glacons/;
 
 const CREMERIE = new Set([
   'oeufs', 'skyr', 'fromage-blanc', 'petits-suisses', 'petits-suisses-0', 'faisselle', 'yaourt-nature',
@@ -55,6 +70,7 @@ export function ajouterRecetteAuxCourses(r, repas, mult) {
       }
     }
     for (const a of r.aromates_libres || []) {
+      if (PAS_A_ACHETER.test(normaliser(a))) continue;
       ajouter({ cle: `aro:${normaliser(a)}`, nom: a, emoji: '🌿', rayon: 'aromates', g: null, pieces: null, piece: null });
     }
   });
@@ -84,7 +100,11 @@ function quantiteArticle(c) {
 /** Repère pour faire ses courses : « ≈ 15 carottes moyennes ». */
 const repereArticle = (c) => (c.cle.includes(':') ? null : repereDe({ aliment: c.cle, g: c.g, gMax: null, pieces: c.pieces }));
 const texteArticle = (c) => [quantiteArticle(c), c.nom].filter(Boolean).join(' ');
-const rayonArticle = (c) => c.rayon || (c.cle.startsWith('aro:') ? 'aromates' : c.cle.startsWith('libre:') ? 'autres' : rayonDe(c.cle));
+function rayonArticle(c) {
+  if (PLACARD.has(c.cle)) return 'placard';
+  if (c.cle.startsWith('aro:')) return AROMATES_PLACARD.test(c.cle) && !FRAIS_AROMATES.test(c.cle) ? 'placard' : 'aromates';
+  return c.rayon || (c.cle.startsWith('libre:') ? 'autres' : rayonDe(c.cle));
+}
 
 /** Liste à cocher en texte, pour l'envoyer par SMS ou messagerie. */
 function enTexte(liste) {
@@ -145,6 +165,7 @@ export function afficher(el) {
           const articles = aAcheter.filter((c) => rayonArticle(c) === rayon.id);
           return articles.length ? h`
             <h3 class="rayon"><span aria-hidden="true">${rayon.emoji}</span> ${rayon.nom}</h3>
+            ${rayon.aide ? h`<p class="petit" style="margin:0 0 .3rem">${rayon.aide}</p>` : ''}
             <ul class="liste carte">${articles.map(ligne)}</ul>` : '';
         })}` : ''}
 

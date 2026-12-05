@@ -85,6 +85,7 @@ Coche 2 ou 3 choses que tu as sous la main (du poulet, des courgettes…) : Papi
 
 Touche le **chariot 🛒** en haut à droite. Les ingrédients sont **rangés par rayon** du supermarché, et les quantités s'additionnent quand tu ajoutes plusieurs recettes. Un repère te dit combien en prendre (« 1 kg tomates ≈ 9 tomates moyennes »).
 
+- Ce que tu as sûrement déjà à la maison (huile, vinaigre, épices, miel…) est rangé à la fin, dans **🔎 À vérifier dans le placard** : jette un œil avant de partir.
 - Coche au fur et à mesure dans le magasin.
 - Ajoute ce que tu veux à la main (« papier toilette » 😉).
 - **📤 Envoyer la liste** : pour l'envoyer par SMS à quelqu'un qui fait les courses pour toi.
