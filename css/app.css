@@ -35,6 +35,10 @@ h2 { font-size: 1.45rem; line-height: 1.25; margin: 1.4rem 0 .6rem; }
 h3 { font-size: 1.15rem; margin: 1.2rem 0 .5rem; }
 p { margin: .5rem 0; }
 [hidden] { display: none !important; }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
 
 /* ---------- En-tête ---------- */
 .entete {
@@ -157,6 +161,12 @@ textarea.champ { min-height: 110px; resize: vertical; }
 .badge.terre { background: var(--terre-clair); color: var(--terre); }
 .badge.idee { background: #EEE8FB; color: #4A2F91; white-space: normal; margin-top: 4px; }
 
+/* ---------- Aide à l'installation ---------- */
+.installer { border: 2px solid var(--vert); }
+.installer ol { padding-left: 1.4rem; margin: .5rem 0; }
+.installer li { margin: .4rem 0; }
+.icone-partager { vertical-align: -4px; color: #0A66D8; }
+
 /* ---------- Idées du jour ---------- */
 .repas-jour { position: relative; }
 .repas-jour .repas-nom { display: flex; align-items: center; justify-content: space-between; font-weight: 700; color: var(--texte-doux); font-size: .95rem; }
@@ -215,6 +225,8 @@ textarea.champ { min-height: 110px; resize: vertical; }
 .course input[type="checkbox"] { width: 28px; height: 28px; accent-color: var(--vert); flex: 0 0 auto; }
 .course.coche .texte { text-decoration: line-through; color: var(--texte-doux); }
 .course .sources { display: block; font-size: .8rem; color: var(--texte-doux); }
+.course .icone-bouton { color: var(--texte-doux); font-size: 1.1rem; }
+.rayon { margin: 1rem 0 .25rem; font-size: 1rem; color: var(--texte-doux); }
 
 /* ---------- Tableau d'équivalences ---------- */
 .equiv { width: 100%; border-collapse: collapse; }
@@ -237,6 +249,17 @@ textarea.champ { min-height: 110px; resize: vertical; }
 }
 .cuisine-texte ul { list-style: none; padding: 0; margin: 0; font-size: .7em; font-weight: 500; }
 .cuisine-texte li { padding: 6px 0; }
+.cuisine-ecran { margin: 0 0 4px; }
+.cuisine-minuteur {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  margin: 4px 0 8px; padding: 10px 12px; border-radius: 16px; background: var(--jaune-clair);
+}
+.cuisine-minuteur .temps { flex: 1; white-space: nowrap; font-size: 1.6rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.cuisine-minuteur .bouton { min-height: 48px; padding: 6px 12px; }
+.cuisine.alerte { animation: alerte 1s ease-in-out infinite; }
+.cuisine.alerte .cuisine-minuteur { background: var(--terre); color: #fff; }
+.cuisine.alerte .cuisine-minuteur .bouton { color: #fff; border-color: #fff; }
+@keyframes alerte { 50% { background: var(--terre-clair); } }
 .cuisine-nav { display: grid; grid-template-columns: 1fr 2fr; gap: 12px; }
 .cuisine-nav .bouton { min-height: 72px; font-size: 1.2rem; white-space: nowrap; padding: 10px 12px; }
 
@@ -257,5 +280,5 @@ textarea.champ { min-height: 110px; resize: vertical; }
 .maj button { min-height: 48px; padding: 0 16px; border: 0; border-radius: 12px; background: #fff; color: var(--vert); font-weight: 700; }
 
 @media (prefers-reduced-motion: reduce) {
-  * { transition: none !important; }
+  * { transition: none !important; animation: none !important; }
 }

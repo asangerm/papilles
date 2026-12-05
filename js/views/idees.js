@@ -1,6 +1,16 @@
 import { donnees, ORDRE_REPAS, nomRepas, emojiRepas, recettesVisibles } from '../data.js';
 import { store } from '../store.js';
-import { h, rendre, definirTitre, hasard } from '../ui.js';
+import { h, raw, rendre, definirTitre, hasard } from '../ui.js';
+
+// Icône « Partager » de Safari (carré avec une flèche vers le haut).
+const ICONE_PARTAGER = raw('<svg class="icone-partager" viewBox="0 0 24 24" width="22" height="22" aria-label="Partager" role="img"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>');
+
+/** Sur iPhone/iPad dans Safari (app pas encore installée), on explique comment l'installer. */
+function proposerInstallation() {
+  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const installee = navigator.standalone || matchMedia('(display-mode: standalone)').matches;
+  return ios && !installee && !store.get().reglages.aideInstallationVue;
+}
 import { carteRecette } from './composants.js';
 
 /** Tire une recette pour ce repas, en évitant celles déjà prévues dans la journée (et l'actuelle). */
@@ -31,6 +41,17 @@ export function afficher(el) {
   function dessiner() {
     const { jour, verrous } = store.get();
     rendre(el, h`
+      ${proposerInstallation() ? h`
+        <section class="carte installer" aria-labelledby="t-installer">
+          <h2 id="t-installer" style="margin-top:0">📲 Installe Papilles</h2>
+          <ol>
+            <li>Touche ${ICONE_PARTAGER} <strong>Partager</strong>, en bas de Safari.</li>
+            <li>Choisis <strong>« Sur l'écran d'accueil »</strong>.</li>
+            <li>Touche <strong>Ajouter</strong>.</li>
+          </ol>
+          <p class="petit">Papilles s'ouvrira alors comme une vraie application, même sans Internet.</p>
+          <button type="button" class="bouton discret" id="installer-ok">C'est fait, merci !</button>
+        </section>` : ''}
       <p class="intro">Une journée complète qui respecte ton programme. Ça ne te dit rien ? Relance !</p>
       <button type="button" class="bouton large" id="relancer">🔀 Une autre journée</button>
       <p class="petit" style="text-align:center">Touche 🔒 pour garder un repas quand tu relances.</p>
@@ -55,6 +76,10 @@ export function afficher(el) {
       })}
     `);
 
+    el.querySelector('#installer-ok')?.addEventListener('click', () => {
+      store.modifier((s) => { s.reglages.aideInstallationVue = true; });
+      dessiner();
+    });
     el.querySelector('#relancer').addEventListener('click', () => {
       completerJournee({ forcer: true });
       dessiner();

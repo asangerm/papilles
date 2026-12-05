@@ -49,8 +49,10 @@ function afficher() {
     console.error(e);
     vue.innerHTML = `<p class="vide">Oups, cette page n'a pas pu s'afficher.<br><small>${esc(e.message)}</small></p>`;
   }
+  const premiere = !routeCourante;
   routeCourante = route;
   window.scrollTo(0, defilements.get(route.cle) || 0);
+  if (!premiere) vue.focus({ preventScroll: true });
 }
 
 retour.addEventListener('click', () => {

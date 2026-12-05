@@ -1,5 +1,5 @@
 // Service worker « cache-first ». Change VERSION à chaque déploiement pour forcer la mise à jour.
-const VERSION = 'papilles-v2';
+const VERSION = 'papilles-v3';
 
 const FICHIERS = [
   './',
@@ -8,6 +8,7 @@ const FICHIERS = [
   'css/app.css',
   'js/app.js',
   'js/data.js',
+  'js/minuteur.js',
   'js/programme.js',
   'js/store.js',
   'js/ui.js',

@@ -2,12 +2,14 @@
 
 let verrou = null;
 let voulu = false;
+let surChangement = () => {};
 
 async function demander() {
   try {
     if ('wakeLock' in navigator && document.visibilityState === 'visible') {
       verrou = await navigator.wakeLock.request('screen');
-      verrou.addEventListener('release', () => { verrou = null; });
+      surChangement(true);
+      verrou.addEventListener('release', () => { verrou = null; surChangement(false); });
     }
   } catch { /* non supporté ou refusé : tant pis */ }
 }
@@ -17,10 +19,16 @@ document.addEventListener('visibilitychange', () => {
   if (voulu && !verrou && document.visibilityState === 'visible') demander();
 });
 
-export function garderEcranAllume() { voulu = true; demander(); }
+/** `rappel(actif)` est appelé quand l'écran est (ou n'est plus) maintenu allumé. */
+export function garderEcranAllume(rappel = () => {}) {
+  voulu = true;
+  surChangement = rappel;
+  demander();
+}
 
 export function libererEcran() {
   voulu = false;
+  surChangement = () => {};
   verrou?.release().catch(() => {});
   verrou = null;
 }

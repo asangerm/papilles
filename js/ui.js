@@ -27,9 +27,19 @@ export function definirTitre(t) {
   document.title = t === 'Papilles' ? 'Papilles' : `${t} · Papilles`;
 }
 
-/** Affiche un fragment h`` dans un élément. */
+/** Sélecteur qui permet de retrouver un élément après un nouveau rendu (id ou premier attribut data-*). */
+function selecteurDe(elt) {
+  if (elt.id) return `#${CSS.escape(elt.id)}`;
+  const d = [...elt.attributes].find((a) => a.name.startsWith('data-'));
+  return d ? `${elt.tagName.toLowerCase()}[${d.name}="${CSS.escape(d.value)}"]` : null;
+}
+
+/** Affiche un fragment h`` dans un élément, en gardant le focus clavier / VoiceOver sur le même bouton. */
 export function rendre(el, fragment) {
+  const actif = document.activeElement;
+  const sel = actif && actif !== el && el.contains(actif) ? selecteurDe(actif) : null;
   el.innerHTML = typeof fragment === 'string' ? fragment : fragment.s;
+  if (sel) el.querySelector(sel)?.focus({ preventScroll: true });
 }
 
 let minuteur;
