@@ -1,0 +1,10 @@
+{
+  "name": "papilles",
+  "private": true,
+  "type": "module",
+  "description": "PWA de recettes conformes à un programme alimentaire",
+  "scripts": {
+    "valider": "node scripts/valider.js",
+    "icones": "node scripts/icones.js"
+  }
+}

@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "source": "Programme alimentaire établi par la diététicienne. L'app ne le modifie pas : elle le décline en idées de cuisine.",
+  "ordre_repas": ["petit-dej", "dejeuner", "gouter", "diner"],
+
+  "aliments": {
+    "pain-complet":      { "nom": "pain complet T150 au levain", "emoji": "🍞" },
+    "pain-nordique":     { "nom": "pain nordique", "emoji": "🍞" },
+    "pain-seigle":       { "nom": "pain de seigle ou d'épeautre", "emoji": "🍞" },
+    "flocons-avoine":    { "nom": "flocons d'avoine", "emoji": "🥣" },
+    "crepe":             { "nom": "crêpe", "emoji": "🥞" },
+    "pancakes":          { "nom": "pancakes", "emoji": "🥞" },
+    "muffin-anglais":    { "nom": "muffin anglais complet", "emoji": "🍞" },
+    "flakes-epeautre":   { "nom": "flakes d'épeautre sans sucre", "emoji": "🥣" },
+    "flakes-sarrasin":   { "nom": "flakes de sarrasin sans sucre", "emoji": "🥣" },
+    "pains-suedois":     { "nom": "pains grillés suédois complets", "emoji": "🍘" },
+    "pates-completes":   { "nom": "pâtes complètes", "emoji": "🍝" },
+    "pates":             { "nom": "pâtes", "emoji": "🍝" },
+    "riz-complet":       { "nom": "riz complet", "emoji": "🍚" },
+    "riz-basmati":       { "nom": "riz basmati", "emoji": "🍚" },
+    "lentilles-vertes":  { "nom": "lentilles vertes", "emoji": "🫘" },
+    "pois-chiches":      { "nom": "pois chiches", "emoji": "🫘" },
+    "quinoa":            { "nom": "quinoa", "emoji": "🌾" },
+    "patate-douce":      { "nom": "patate douce", "emoji": "🍠" },
+    "pomme-de-terre":    { "nom": "pomme de terre", "emoji": "🥔" },
+    "boulgour":          { "nom": "boulgour", "emoji": "🌾" },
+    "petits-pois":       { "nom": "petits pois", "emoji": "🫛" },
+    "flageolets":        { "nom": "flageolets", "emoji": "🫘" },
+    "haricots-blancs":   { "nom": "haricots blancs", "emoji": "🫘" },
+    "haricots-rouges":   { "nom": "haricots rouges", "emoji": "🫘" },
+    "mais-doux":         { "nom": "maïs doux", "emoji": "🌽" },
+
+    "beurre":            { "nom": "beurre doux 82 %", "emoji": "🧈" },
+    "puree-amandes":     { "nom": "purée d'amandes complètes", "emoji": "🌰" },
+    "puree-noisettes":   { "nom": "purée de noisettes", "emoji": "🌰" },
+    "beurre-cacahuete":  { "nom": "beurre de cacahuète", "emoji": "🥜" },
+    "fromage":           { "nom": "fromage", "emoji": "🧀" },
+    "avocat":            { "nom": "avocat", "emoji": "🥑" },
+    "cottage-cheese":    { "nom": "cottage cheese", "emoji": "🥛" },
+    "carre-frais":       { "nom": "Carré frais 0 %", "emoji": "🧀" },
+    "cancoillotte":      { "nom": "cancoillotte", "emoji": "🧀" },
+    "huile-olive":       { "nom": "huile d'olive vierge extra", "emoji": "🫒" },
+    "huile-lin":         { "nom": "huile de lin", "emoji": "🫗" },
+    "huile-noix":        { "nom": "huile de noix", "emoji": "🫗" },
+    "huile-noisette":    { "nom": "huile de noisette", "emoji": "🫗" },
+    "huile-sesame":      { "nom": "huile de sésame", "emoji": "🫗" },
+    "huile-avocat":      { "nom": "huile d'avocat", "emoji": "🫗" },
+    "creme-legere":      { "nom": "crème fluide légère 12 %", "emoji": "🥛" },
+    "lait-coco":         { "nom": "lait de coco", "emoji": "🥥" },
+    "creme-coco":        { "nom": "crème de coco", "emoji": "🥥" },
+    "creme-soja":        { "nom": "crème de soja", "emoji": "🥛" },
+    "feta":              { "nom": "feta AOP", "emoji": "🧀" },
+    "mozzarella":        { "nom": "mozzarella di bufala", "emoji": "🧀" },
+    "burrata":           { "nom": "burrata", "emoji": "🧀" },
+    "pesto":             { "nom": "pesto", "emoji": "🌿" },
+    "gruyere":           { "nom": "gruyère", "emoji": "🧀" },
+    "parmesan":          { "nom": "parmesan", "emoji": "🧀" },
+
+    "oeufs":             { "nom": "œufs", "emoji": "🥚", "note": "bio ou Bleu-Blanc-Cœur" },
+    "jambon":            { "nom": "jambon cuit supérieur sans nitrite", "emoji": "🍖" },
+    "blanc-volaille":    { "nom": "blanc de poulet ou de dinde (tranches)", "emoji": "🍗" },
+    "skyr":              { "nom": "skyr", "emoji": "🥛" },
+    "faisselle":         { "nom": "faisselle 6 %", "emoji": "🥛" },
+    "saumon-fume":       { "nom": "saumon fumé", "emoji": "🐟" },
+    "fromage-blanc":     { "nom": "fromage blanc 0 %", "emoji": "🥛" },
+    "petits-suisses-0":  { "nom": "petits-suisses 0 %", "emoji": "🥛" },
+    "viande-blanche":    { "nom": "viande blanche", "emoji": "🍗" },
+    "poulet":            { "nom": "poulet", "emoji": "🍗", "famille": "viande-blanche" },
+    "dinde":             { "nom": "dinde", "emoji": "🦃", "famille": "viande-blanche" },
+    "viande-rouge":      { "nom": "viande rouge", "emoji": "🥩" },
+    "boeuf":             { "nom": "bœuf", "emoji": "🥩", "famille": "viande-rouge" },
+    "poisson-blanc":     { "nom": "poisson blanc", "emoji": "🐟" },
+    "crustaces":         { "nom": "crustacés", "emoji": "🦐" },
+    "crevettes":         { "nom": "crevettes cuites", "emoji": "🦐", "famille": "crustaces" },
+    "filet-mignon":      { "nom": "filet mignon de porc", "emoji": "🐖" },
+    "escalope-veau":     { "nom": "escalope de veau", "emoji": "🥩" },
+    "thon":              { "nom": "thon au naturel", "emoji": "🐟", "note": "Listao, pas Albacore" },
+    "saumon":            { "nom": "saumon", "emoji": "🐟" },
+    "maquereau":         { "nom": "maquereau au naturel", "emoji": "🐟" },
+    "sardines":          { "nom": "sardines à l'huile, égouttées", "emoji": "🐟" },
+
+    "vinaigre-cidre":    { "nom": "vinaigre de cidre", "emoji": "🍶" },
+    "vinaigre-balsamique": { "nom": "vinaigre balsamique", "emoji": "🍶" },
+    "vinaigre-vin":      { "nom": "vinaigre de vin rouge", "emoji": "🍶" },
+    "cornichons":        { "nom": "petits cornichons", "emoji": "🥒" },
+    "capres":            { "nom": "câpres", "emoji": "🌿" },
+    "sauce-soja":        { "nom": "sauce soja", "emoji": "🍶" },
+    "moutarde":          { "nom": "moutarde", "emoji": "🟡" },
+    "epices":            { "nom": "épices douces", "emoji": "🧂", "note": "curry doux, paprika doux, gingembre, cannelle… jamais piquant" },
+    "olives":            { "nom": "olives noires ou vertes", "emoji": "🫒" },
+
+    "miel":              { "nom": "miel", "emoji": "🍯" },
+    "confiture":         { "nom": "confiture extra", "emoji": "🍓" },
+    "sirop-erable":      { "nom": "sirop d'érable", "emoji": "🍁" },
+    "sucre-coco":        { "nom": "sucre de fleur de coco", "emoji": "🥥" },
+
+    "petits-suisses":    { "nom": "petits-suisses nature", "emoji": "🥛" },
+    "yaourt-nature":     { "nom": "yaourt nature", "emoji": "🥛" },
+    "cannelle":          { "nom": "cannelle de Ceylan", "emoji": "🍂" },
+    "amandes":           { "nom": "amandes avec la peau", "emoji": "🌰" },
+    "noisettes":         { "nom": "noisettes", "emoji": "🌰" },
+    "noix-bresil":       { "nom": "noix du Brésil", "emoji": "🌰" },
+    "pistaches":         { "nom": "pistaches", "emoji": "🌰" },
+    "macadamia":         { "nom": "noix de macadamia", "emoji": "🌰" },
+    "cajou":             { "nom": "noix de cajou grillées non salées", "emoji": "🌰" },
+    "pecan":             { "nom": "noix de pécan", "emoji": "🌰" },
+    "noix":              { "nom": "cerneaux de noix", "emoji": "🌰" },
+    "compote":           { "nom": "compote sans sucres ajoutés", "emoji": "🍏" },
+    "chocolat-noir":     { "nom": "chocolat noir 70 % minimum", "emoji": "🍫" },
+
+    "fruit":             { "nom": "fruit", "emoji": "🍎" },
+    "pomme":             { "nom": "pomme", "emoji": "🍎", "famille": "fruit" },
+    "poire":             { "nom": "poire", "emoji": "🍐", "famille": "fruit" },
+    "banane":            { "nom": "banane", "emoji": "🍌", "famille": "fruit" },
+    "fraises":           { "nom": "fraises", "emoji": "🍓", "famille": "fruit" },
+    "framboises":        { "nom": "framboises", "emoji": "🍓", "famille": "fruit" },
+    "myrtilles":         { "nom": "myrtilles", "emoji": "🫐", "famille": "fruit" },
+    "fruits-rouges":     { "nom": "fruits rouges (frais ou surgelés)", "emoji": "🍒", "famille": "fruit" },
+    "orange":            { "nom": "orange", "emoji": "🍊", "famille": "fruit" },
+    "clementine":        { "nom": "clémentine", "emoji": "🍊", "famille": "fruit" },
+    "kiwi":              { "nom": "kiwi", "emoji": "🥝", "famille": "fruit" },
+    "mangue":            { "nom": "mangue", "emoji": "🥭", "famille": "fruit" },
+    "ananas":            { "nom": "ananas", "emoji": "🍍", "famille": "fruit" },
+    "abricot":           { "nom": "abricots", "emoji": "🍑", "famille": "fruit" },
+    "peche":             { "nom": "pêche", "emoji": "🍑", "famille": "fruit" },
+    "cerises":           { "nom": "cerises", "emoji": "🍒", "famille": "fruit" },
+    "raisin":            { "nom": "raisin", "emoji": "🍇", "famille": "fruit" },
+    "prune":             { "nom": "prunes", "emoji": "🟣", "famille": "fruit" },
+    "melon":             { "nom": "melon", "emoji": "🍈", "famille": "fruit" },
+
+    "legume":            { "nom": "légumes", "emoji": "🥦" },
+    "courgette":         { "nom": "courgette", "emoji": "🥒", "famille": "legume" },
+    "haricots-verts":    { "nom": "haricots verts", "emoji": "🫛", "famille": "legume" },
+    "brocoli":           { "nom": "brocoli", "emoji": "🥦", "famille": "legume" },
+    "carotte":           { "nom": "carottes", "emoji": "🥕", "famille": "legume" },
+    "poivron":           { "nom": "poivron", "emoji": "🫑", "famille": "legume" },
+    "tomate":            { "nom": "tomates", "emoji": "🍅", "famille": "legume" },
+    "tomates-cerises":   { "nom": "tomates cerises", "emoji": "🍅", "famille": "legume" },
+    "epinards":          { "nom": "épinards", "emoji": "🥬", "famille": "legume" },
+    "champignons":       { "nom": "champignons de Paris", "emoji": "🍄", "famille": "legume" },
+    "aubergine":         { "nom": "aubergine", "emoji": "🍆", "famille": "legume" },
+    "poireau":           { "nom": "poireaux", "emoji": "🥬", "famille": "legume" },
+    "chou-fleur":        { "nom": "chou-fleur", "emoji": "🥦", "famille": "legume" },
+    "fenouil":           { "nom": "fenouil", "emoji": "🌿", "famille": "legume" },
+    "salade":            { "nom": "salade verte", "emoji": "🥬", "famille": "legume" },
+    "concombre":         { "nom": "concombre", "emoji": "🥒", "famille": "legume" },
+    "radis":             { "nom": "radis", "emoji": "🌱", "famille": "legume" },
+    "betterave":         { "nom": "betterave cuite", "emoji": "🟥", "famille": "legume" },
+    "potiron":           { "nom": "potiron ou butternut", "emoji": "🎃", "famille": "legume" },
+    "chou":              { "nom": "chou", "emoji": "🥬", "famille": "legume" },
+    "asperges":          { "nom": "asperges", "emoji": "🌱", "famille": "legume" },
+    "soupe-legumes":     { "nom": "soupe de légumes", "emoji": "🍲" }
+  },
+
+  "repas": {
+    "petit-dej": {
+      "nom": "Petit-déjeuner", "emoji": "☕",
+      "categories": [
+        { "id": "feculent", "label": "Féculent", "emoji": "🍞", "nombre": 1, "obligatoire": true, "options": [
+          { "aliment": "pain-complet", "quantite": [50, 60] },
+          { "aliment": "pain-nordique", "quantite": [50, 60] },
+          { "aliment": "pain-seigle", "quantite": [50, 60] },
+          { "aliment": "flocons-avoine", "quantite": 30 },
+          { "aliment": "crepe", "quantite": 200, "pieces": 1, "piece": ["crêpe", "crêpes"] },
+          { "aliment": "pancakes", "quantite": 120, "pieces": 2, "piece": ["pancake", "pancakes"] },
+          { "aliment": "muffin-anglais", "quantite": 63, "pieces": 1, "piece": ["muffin", "muffins"] },
+          { "aliment": "flakes-epeautre", "quantite": 30, "frequence": "occasionnellement" },
+          { "aliment": "flakes-sarrasin", "quantite": 30, "frequence": "occasionnellement" },
+          { "aliment": "pains-suedois", "quantite": 39, "pieces": 3, "piece": ["pain grillé", "pains grillés"], "frequence": "occasionnellement" }
+        ]},
+        { "id": "lipides", "label": "Lipide", "emoji": "🧈", "nombre": 1, "obligatoire": true, "options": [
+          { "aliment": "beurre", "quantite": 8 },
+          { "aliment": "puree-amandes", "quantite": null, "pieces": 1, "piece": ["c. à café rase", "c. à café rases"] },
+          { "aliment": "puree-noisettes", "quantite": null, "pieces": 1, "piece": ["c. à café rase", "c. à café rases"] },
+          { "aliment": "beurre-cacahuete", "quantite": 15, "pieces": 1, "piece": ["c. à soupe rase", "c. à soupe rases"] },
+          { "aliment": "fromage", "quantite": 20 },
+          { "aliment": "avocat", "quantite": 45, "pieces": 0.5, "piece": ["petit avocat", "petits avocats"] },
+          { "aliment": "cottage-cheese", "quantite": 60 },
+          { "aliment": "carre-frais", "quantite": null, "pieces": 1, "piece": ["Carré frais", "Carrés frais"] },
+          { "aliment": "cancoillotte", "quantite": 40 }
+        ]},
+        { "id": "proteine", "label": "Protéine", "emoji": "🥚", "nombre": 1, "obligatoire": true, "options": [
+          { "aliment": "oeufs", "quantite": null, "pieces": 2, "piece": ["œuf", "œufs"] },
+          { "aliment": "jambon", "quantite": 70, "pieces": 2, "piece": ["tranche", "tranches"] },
+          { "aliment": "blanc-volaille", "quantite": 60, "pieces": 2, "piece": ["tranche", "tranches"] },
+          { "aliment": "skyr", "quantite": 150 },
+          { "aliment": "faisselle", "quantite": 100, "pieces": 1, "piece": ["pot", "pots"], "frequence": "1 à 2 fois par semaine" },
+          { "aliment": "saumon-fume", "quantite": 60, "frequence": "1 à 2 fois par semaine" },
+          { "aliment": "fromage-blanc", "quantite": 150 },
+          { "aliment": "petits-suisses-0", "quantite": 180, "pieces": 3, "piece": ["petit-suisse", "petits-suisses"] }
+        ]},
+        { "id": "fruit", "label": "Fruit", "emoji": "🍓", "nombre": 1, "obligatoire": true, "options": [
+          { "aliment": "fruit", "quantite": 100, "note": "frais ou surgelé" }
+        ]},
+        { "id": "sucre", "label": "Sucre", "emoji": "🍯", "nombre": 1, "obligatoire": false, "options": [
+          { "aliment": "miel", "quantite": 8, "pieces": 1, "piece": ["c. à café", "c. à café"] },
+          { "aliment": "confiture", "quantite": 10 },
+          { "aliment": "sirop-erable", "quantite": 8 },
+          { "aliment": "sucre-coco", "quantite": 10 }
+        ]}
+      ],
+      "rappels": []
+    },
+
+    "dejeuner": {
+      "nom": "Déjeuner", "emoji": "🍽️",
+      "categories": [
+        { "id": "proteine", "label": "Protéine", "emoji": "🥩", "nombre": 1, "obligatoire": true, "options": [
+          { "aliment": "viande-blanche", "quantite": [100, 120], "note": "poids cuit" },
+          { "aliment": "viande-rouge", "quantite": [125, 150], "frequence": "2 fois par semaine maximum" },
+          { "aliment": "poisson-blanc", "quantite": 120, "note": "poids cuit" },
+          { "aliment": "oeufs", "quantite": null, "pieces": 2, "piece": ["œuf", "œufs"] },
+          { "aliment": "jambon", "quantite": 80, "pieces": 2, "piece": ["tranche", "tranches"] },
+          { "aliment": "blanc-volaille", "quantite": 80, "pieces": 2, "piece": ["tranche", "tranches"] },
+          { "aliment": "crustaces", "quantite": 100 },
+          { "aliment": "filet-mignon", "quantite": 100 },
+          { "aliment": "escalope-veau", "quantite": 110 },
+          { "aliment": "thon", "quantite": 112 },
+          { "aliment": "saumon", "quantite": 120, "note": "vapeur" },
+          { "aliment": "maquereau", "quantite": 110 },
+          { "aliment": "sardines", "quantite": 90 }
+        ]},
+        { "id": "feculent", "label": "Féculent", "emoji": "🍝", "nombre": 1, "obligatoire": true, "poids": "cuit", "options": [
+          { "aliment": "pates-completes", "quantite": 100 },
+          { "aliment": "riz-complet", "quantite": 80 },
+          { "aliment": "lentilles-vertes", "quantite": 120 },
+          { "aliment": "pois-chiches", "quantite": 120 },
+          { "aliment": "quinoa", "quantite": 80 },
+          { "aliment": "patate-douce", "quantite": 200 },
+          { "aliment": "pomme-de-terre", "quantite": 130 },
+          { "aliment": "pain-complet", "quantite": 50 },
+          { "aliment": "riz-basmati", "quantite": 100 },
+          { "aliment": "boulgour", "quantite": 110 },
+          { "aliment": "petits-pois", "quantite": 230 },
+          { "aliment": "pates", "quantite": 100 },
+          { "aliment": "flageolets", "quantite": 120 },
+          { "aliment": "haricots-blancs", "quantite": 120 }
+        ]},
+        { "id": "legumes", "label": "Légumes", "emoji": "🥦", "nombre": null, "obligatoire": true, "options": [
+          { "aliment": "legume", "min": 150, "defaut": 200, "note": "au moins ¼ de l'assiette, idéalement la moitié, cuits ou en crudités" }
+        ]},
+        { "id": "lipides", "label": "Lipides", "emoji": "🫒", "nombre": 2, "obligatoire": true, "options": [
+          { "aliment": "huile-olive", "quantite": 10, "pieces": 1, "piece": ["c. à soupe", "c. à soupe"] },
+          { "aliment": "huile-lin", "quantite": 10, "pieces": 1, "piece": ["c. à soupe", "c. à soupe"] },
+          { "aliment": "huile-noix", "quantite": 10, "pieces": 1, "piece": ["c. à soupe", "c. à soupe"] },
+          { "aliment": "huile-noisette", "quantite": 10, "pieces": 1, "piece": ["c. à soupe", "c. à soupe"] },
+          { "aliment": "huile-sesame", "quantite": 10, "pieces": 1, "piece": ["c. à soupe", "c. à soupe"] },
+          { "aliment": "huile-avocat", "quantite": 10, "pieces": 1, "piece": ["c. à soupe", "c. à soupe"] },
+          { "aliment": "creme-legere", "quantite": 80 },
+          { "aliment": "lait-coco", "quantite": 60 },
+          { "aliment": "avocat", "quantite": 45, "pieces": 0.5, "piece": ["petit avocat", "petits avocats"], "frequence": "2 à 3 fois par semaine" },
+          { "aliment": "feta", "quantite": 30 },
+          { "aliment": "mozzarella", "quantite": 35 },
+          { "aliment": "burrata", "quantite": 40 },
+          { "aliment": "pesto", "quantite": 30 },
+          { "aliment": "gruyere", "quantite": 20 },
+          { "aliment": "parmesan", "quantite": 20 }
+        ]},
+        { "id": "condiment", "label": "Condiment", "emoji": "🍋", "nombre": 1, "obligatoire": true, "options": [
+          { "aliment": "vinaigre-cidre", "quantite": 20 },
+          { "aliment": "vinaigre-balsamique", "quantite": 20 },
+          { "aliment": "vinaigre-vin", "quantite": 20 },
+          { "aliment": "cornichons", "quantite": 60, "pieces": 6, "piece": ["cornichon", "cornichons"] },
+          { "aliment": "capres", "quantite": 30 },
+          { "aliment": "sauce-soja", "quantite": 16, "pieces": 1, "piece": ["c. à soupe", "c. à soupe"] },
+          { "aliment": "moutarde", "quantite": 25, "pieces": 1, "piece": ["c. à soupe", "c. à soupe"] },
+          { "aliment": "epices", "quantite": 5 },
+          { "aliment": "olives", "quantite": 20 }
+        ]}
+      ],
+      "rappels": ["🍎 En dessert : 1 fruit"]
+    },
+
+    "gouter": {
+      "nom": "Goûter", "emoji": "🫖",
+      "categories": [
+        { "id": "laitage", "label": "Laitage", "emoji": "🥛", "nombre": 1, "obligatoire": true, "options": [
+          { "aliment": "petits-suisses", "quantite": 120, "pieces": 2, "piece": ["petit-suisse", "petits-suisses"] },
+          { "aliment": "yaourt-nature", "quantite": 125, "pieces": 1, "piece": ["pot", "pots"] },
+          { "aliment": "skyr", "quantite": 100 },
+          { "aliment": "fromage-blanc", "quantite": 150 }
+        ]},
+        { "id": "cannelle", "label": "Cannelle", "emoji": "🍂", "nombre": 1, "obligatoire": true, "options": [
+          { "aliment": "cannelle", "quantite": null, "pieces": 1, "piece": ["pincée généreuse", "pincées généreuses"] }
+        ]},
+        { "id": "oleagineux", "label": "Oléagineux", "emoji": "🌰", "nombre": 1, "obligatoire": true, "options": [
+          { "aliment": "amandes", "quantite": 10 },
+          { "aliment": "noisettes", "quantite": 10 },
+          { "aliment": "noix-bresil", "quantite": 10 },
+          { "aliment": "pistaches", "quantite": 10 },
+          { "aliment": "macadamia", "quantite": 10 },
+          { "aliment": "cajou", "quantite": 10 },
+          { "aliment": "pecan", "quantite": 10 },
+          { "aliment": "noix", "quantite": 10 }
+        ]},
+        { "id": "fruit", "label": "Fruit", "emoji": "🍎", "nombre": 1, "obligatoire": true, "options": [
+          { "aliment": "fruit", "quantite": 100 },
+          { "aliment": "compote", "quantite": 100 }
+        ]}
+      ],
+      "rappels": ["🕓 Vers 16 h"]
+    },
+
+    "diner": {
+      "nom": "Dîner", "emoji": "🌙",
+      "categories": [
+        { "id": "proteine", "label": "Protéine", "emoji": "🥩", "nombre": 1, "obligatoire": true, "options": [
+          { "aliment": "viande-blanche", "quantite": [100, 120], "note": "poids cuit" },
+          { "aliment": "poisson-blanc", "quantite": 140, "note": "poids cuit" },
+          { "aliment": "oeufs", "quantite": null, "pieces": 2, "piece": ["œuf", "œufs"] },
+          { "aliment": "jambon", "quantite": 80, "pieces": 2, "piece": ["tranche", "tranches"] },
+          { "aliment": "crevettes", "quantite": 120 },
+          { "aliment": "thon", "quantite": 100 }
+        ]},
+        { "id": "feculent", "label": "Féculent", "emoji": "🍝", "nombre": 1, "obligatoire": true, "poids": "cuit", "options": [
+          { "aliment": "pates-completes", "quantite": 100 },
+          { "aliment": "riz-complet", "quantite": 80 },
+          { "aliment": "riz-basmati", "quantite": 80 },
+          { "aliment": "lentilles-vertes", "quantite": 100 },
+          { "aliment": "pois-chiches", "quantite": 100 },
+          { "aliment": "haricots-rouges", "quantite": 110 },
+          { "aliment": "mais-doux", "quantite": 80 },
+          { "aliment": "pain-complet", "quantite": 40 },
+          { "aliment": "pain-nordique", "quantite": 40 },
+          { "aliment": "quinoa", "quantite": 80 },
+          { "aliment": "pomme-de-terre", "quantite": 100 },
+          { "aliment": "patate-douce", "quantite": 160 }
+        ]},
+        { "id": "legumes", "label": "Légumes", "emoji": "🥦", "nombre": null, "obligatoire": true, "options": [
+          { "aliment": "legume", "min": 150, "defaut": 200, "note": "au moins ¼ de l'assiette, idéalement la moitié" },
+          { "aliment": "soupe-legumes", "quantite": 400, "pieces": 1, "piece": ["bol", "bols"] }
+        ]},
+        { "id": "lipides", "label": "Lipide", "emoji": "🫒", "nombre": 1, "obligatoire": true, "options": [
+          { "aliment": "huile-olive", "quantite": 10, "pieces": 1, "piece": ["c. à soupe", "c. à soupe"] },
+          { "aliment": "huile-lin", "quantite": 10, "pieces": 1, "piece": ["c. à soupe", "c. à soupe"] },
+          { "aliment": "huile-noix", "quantite": 10, "pieces": 1, "piece": ["c. à soupe", "c. à soupe"] },
+          { "aliment": "huile-noisette", "quantite": 10, "pieces": 1, "piece": ["c. à soupe", "c. à soupe"] },
+          { "aliment": "huile-sesame", "quantite": 10, "pieces": 1, "piece": ["c. à soupe", "c. à soupe"] },
+          { "aliment": "huile-avocat", "quantite": 10, "pieces": 1, "piece": ["c. à soupe", "c. à soupe"] },
+          { "aliment": "creme-legere", "quantite": 60 },
+          { "aliment": "lait-coco", "quantite": 60 },
+          { "aliment": "creme-coco", "quantite": 60, "frequence": "1 à 2 fois par semaine", "a_confirmer": "quantité non précisée par le programme" },
+          { "aliment": "creme-soja", "quantite": 60 },
+          { "aliment": "avocat", "quantite": 45, "pieces": 0.5, "piece": ["petit avocat", "petits avocats"], "frequence": "2 à 3 fois par semaine" },
+          { "aliment": "feta", "quantite": 30 },
+          { "aliment": "mozzarella", "quantite": 35 },
+          { "aliment": "burrata", "quantite": 40 },
+          { "aliment": "pesto", "quantite": 30 },
+          { "aliment": "gruyere", "quantite": 20 },
+          { "aliment": "parmesan", "quantite": 20 }
+        ]},
+        { "id": "condiment", "label": "Condiment", "emoji": "🍋", "nombre": 1, "obligatoire": true, "options": [
+          { "aliment": "vinaigre-cidre", "quantite": 20 },
+          { "aliment": "vinaigre-balsamique", "quantite": 20 },
+          { "aliment": "vinaigre-vin", "quantite": 20 },
+          { "aliment": "cornichons", "quantite": 60, "pieces": 6, "piece": ["cornichon", "cornichons"] },
+          { "aliment": "capres", "quantite": 30 },
+          { "aliment": "sauce-soja", "quantite": 16, "pieces": 1, "piece": ["c. à soupe", "c. à soupe"] },
+          { "aliment": "moutarde", "quantite": 25, "pieces": 1, "piece": ["c. à soupe", "c. à soupe"] },
+          { "aliment": "epices", "quantite": 5 },
+          { "aliment": "olives", "quantite": 20 }
+        ]}
+      ],
+      "rappels": ["🥛 En dessert : 1 laitage nature, de préférence de brebis ou de chèvre (fromage blanc 100 g, 2 petits-suisses, 1 yaourt ou skyr 100 g) + cannelle + 1 carré de chocolat noir 70 % (10 g)"]
+    }
+  }
+}
