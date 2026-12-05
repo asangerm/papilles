@@ -1,13 +1,37 @@
 {
   "themes": {
-    "techniques": { "nom": "Techniques", "emoji": "🔥" },
-    "marinades": { "nom": "Marinades", "emoji": "🥣" },
-    "umami": { "nom": "Umami", "emoji": "🍄" },
-    "herbes-agrumes": { "nom": "Herbes et agrumes", "emoji": "🌿" },
-    "epices": { "nom": "Mélanges d'épices", "emoji": "🧂" },
-    "vinaigrettes": { "nom": "Vinaigrettes", "emoji": "🥗" },
-    "rendre-bon": { "nom": "Comment rendre bon…", "emoji": "✨" },
-    "patisserie": { "nom": "Pâtisserie healthy", "emoji": "🧁" }
+    "techniques": {
+      "nom": "Techniques",
+      "emoji": "🔥"
+    },
+    "marinades": {
+      "nom": "Marinades",
+      "emoji": "🥣"
+    },
+    "umami": {
+      "nom": "Umami",
+      "emoji": "🍄"
+    },
+    "herbes-agrumes": {
+      "nom": "Herbes et agrumes",
+      "emoji": "🌿"
+    },
+    "epices": {
+      "nom": "Mélanges d'épices",
+      "emoji": "🧂"
+    },
+    "vinaigrettes": {
+      "nom": "Vinaigrettes",
+      "emoji": "🥗"
+    },
+    "rendre-bon": {
+      "nom": "Comment rendre bon…",
+      "emoji": "✨"
+    },
+    "patisserie": {
+      "nom": "Pâtisserie healthy",
+      "emoji": "🧁"
+    }
   },
   "astuces": [
     {
@@ -16,7 +40,9 @@
       "emoji": "🔥",
       "titre": "Rôtis, plutôt que bouillis",
       "texte": "Les légumes cuits au four à 200 °C caramélisent et deviennent sucrés. Coupe-les en morceaux de même taille, étale-les bien sur la plaque sans les entasser, et ne les remue qu'une seule fois.",
-      "recettes": ["poulet-citron-thym-patate-douce"]
+      "recettes": [
+        "poulet-citron-thym-patate-douce"
+      ]
     },
     {
       "id": "papillote",
@@ -24,7 +50,9 @@
       "emoji": "📦",
       "titre": "La papillote, ton amie",
       "texte": "Dans une papillote, rien ne s'échappe : le poisson cuit dans le jus des légumes, du citron et des herbes. Il reste moelleux sans ajouter de matière grasse en plus.",
-      "recettes": ["papillote-poisson-courgettes-riz"]
+      "recettes": [
+        "papillote-poisson-courgettes-riz"
+      ]
     },
     {
       "id": "zeste-a-la-fin",
@@ -48,7 +76,9 @@
       "emoji": "🫘",
       "titre": "Des lentilles qui ont du goût",
       "texte": "Fais cuire les lentilles avec un oignon piqué d'un clou de girofle, du thym et du laurier. Assaisonne-les encore tièdes : elles absorbent la vinaigrette.",
-      "recettes": ["salade-lentilles-oeuf-feta"]
+      "recettes": [
+        "salade-lentilles-oeuf-feta"
+      ]
     },
     {
       "id": "banane-a-la-place-du-sucre",
@@ -56,7 +86,407 @@
       "emoji": "🍌",
       "titre": "La banane remplace le sucre",
       "texte": "Une banane bien mûre écrasée sucre et rend moelleux un gâteau, un bowl cake ou des pancakes. Elle compte comme ton fruit du petit-déjeuner.",
-      "recettes": ["bowl-cake-banane-myrtilles"]
+      "recettes": [
+        "bowl-cake-banane-myrtilles"
+      ]
+    },
+    {
+      "id": "poeler-sans-remuer",
+      "theme": "techniques",
+      "emoji": "🍳",
+      "titre": "Laisse dorer, ne remue pas !",
+      "texte": "Dans une poêle bien chaude, pose la viande, le poisson ou les champignons… et n'y touche plus pendant 2 ou 3 minutes. C'est la croûte dorée qui fait le goût. Si tu remues tout le temps, ça bout au lieu de griller.",
+      "recettes": [
+        "escalope-dinde-champignons-creme",
+        "tofu-saute-legumes-soja"
+      ]
+    },
+    {
+      "id": "griller-a-sec",
+      "theme": "techniques",
+      "emoji": "🔥",
+      "titre": "Griller sans matière grasse",
+      "texte": "Une poêle antiadhésive très chaude suffit à griller maïs, poivrons, pêches ou ananas. Les marques dorées, c'est du sucre caramélisé : du goût gratuit, qui ne compte pas dans ton programme.",
+      "recettes": [
+        "bowl-mexicain-poulet-mais",
+        "peche-grillee-yaourt-macadamia"
+      ]
+    },
+    {
+      "id": "oignons-fond-eau",
+      "theme": "techniques",
+      "emoji": "🧅",
+      "titre": "Les oignons fondus à l'eau",
+      "texte": "Pas besoin d'huile pour faire revenir un oignon : mets-le dans la poêle avec 2 ou 3 cuillères d'eau, couvre, et laisse fondre 8 minutes. Quand l'eau s'évapore, il commence à dorer : rajoute un peu d'eau et gratte le fond. Ton huile reste pour l'assiette, là où on la goûte.",
+      "recettes": [
+        "curry-doux-poulet-coco",
+        "poulet-basquaise-doux"
+      ]
+    },
+    {
+      "id": "caramelisation-a-sec",
+      "theme": "techniques",
+      "emoji": "🟤",
+      "titre": "Des oignons caramélisés sans sucre",
+      "texte": "Émince 2 oignons et laisse-les cuire 25 minutes à feu doux, avec un fond d'eau qu'on renouvelle. Ils deviennent bruns, fondants et très sucrés. Une cuillère sur un poisson, une omelette ou des lentilles, et c'est un plat de chef.",
+      "recettes": []
+    },
+    {
+      "id": "reposer-la-viande",
+      "theme": "techniques",
+      "emoji": "⏱️",
+      "titre": "Laisse reposer la viande",
+      "texte": "Après la cuisson, laisse le steak ou le poulet 2 à 5 minutes sur une assiette, couvert d'une feuille d'alu. Le jus se répartit à l'intérieur au lieu de couler dans l'assiette : la viande est plus tendre et plus juteuse.",
+      "recettes": [
+        "steak-puree-petits-pois-menthe",
+        "poulet-roti-dimanche-legumes"
+      ]
+    },
+    {
+      "id": "vapeur-douce",
+      "theme": "techniques",
+      "emoji": "♨️",
+      "titre": "Une vapeur qui a du goût",
+      "texte": "Ajoute dans l'eau de ton cuit-vapeur une branche de thym, du laurier, une rondelle de citron ou du gingembre : la vapeur parfume les légumes et le poisson pendant la cuisson.",
+      "recettes": [
+        "saumon-creme-aneth-pommes-de-terre"
+      ]
+    },
+    {
+      "id": "marinade-soja-gingembre",
+      "theme": "marinades",
+      "emoji": "🥢",
+      "titre": "Marinade soja-gingembre-ail",
+      "texte": "1 c. à soupe de sauce soja (c'est ton condiment), 1 cm de gingembre râpé, 1 gousse d'ail et le jus d'un demi-citron vert. 15 minutes suffisent pour du poulet, des crevettes ou du tofu.",
+      "recettes": [
+        "wok-crevettes-brocoli-sesame",
+        "poke-bowl-saumon-avocat"
+      ]
+    },
+    {
+      "id": "marinade-moutarde-citron",
+      "theme": "marinades",
+      "emoji": "🟡",
+      "titre": "Marinade moutarde-citron-thym",
+      "texte": "1 c. à soupe de moutarde (ton condiment), le zeste et le jus d'un citron, du thym et de l'ail. Badigeonne-en le poulet ou le porc avant de le cuire : la moutarde forme une croûte dorée et parfumée. Le miel des marinades classiques n'est prévu qu'au petit-déj : ici, on s'en passe très bien.",
+      "recettes": [
+        "poulet-citron-thym-patate-douce",
+        "filet-mignon-moutarde-ancienne"
+      ]
+    },
+    {
+      "id": "marinade-yaourt-epices",
+      "theme": "marinades",
+      "emoji": "🥛",
+      "titre": "Marinade yaourt-citron-épices douces",
+      "texte": "Le soir, prends 2 c. à soupe du yaourt de ton dessert et mélange-les avec du citron, de l'ail, du cumin et du paprika doux. Enrobe le poulet et laisse reposer 30 minutes (ou toute la journée au frigo) : le yaourt le rend incroyablement tendre. Il te restera juste un peu moins de yaourt au dessert.",
+      "recettes": []
+    },
+    {
+      "id": "marinade-herbes-citron-poisson",
+      "theme": "marinades",
+      "emoji": "🐟",
+      "titre": "Le poisson : 10 minutes, pas plus",
+      "texte": "Le poisson blanc est fragile : 10 minutes de marinade suffisent. Zeste et jus de citron, aneth ou persil, une gousse d'ail. Au-delà, le citron « cuit » la chair et elle devient farineuse.",
+      "recettes": [
+        "papillote-poisson-courgettes-riz"
+      ]
+    },
+    {
+      "id": "marinade-dans-la-boite",
+      "theme": "marinades",
+      "emoji": "🫙",
+      "titre": "La marinade de la veille",
+      "texte": "Le soir, mets la viande du lendemain dans une boîte avec ail, herbes, citron ou épices. Le lendemain, elle est prête à cuire et bien plus parfumée. Zéro effort, beaucoup de goût.",
+      "recettes": []
+    },
+    {
+      "id": "champignons-bien-dores",
+      "theme": "umami",
+      "emoji": "🍄",
+      "titre": "Des champignons bien dorés",
+      "texte": "Les champignons sont pleins d'eau : fais-les cuire à feu vif, sans couvrir, jusqu'à ce que toute l'eau s'évapore et qu'ils dorent. Leur goût de sous-bois, très « viande », relève n'importe quel plat.",
+      "recettes": [
+        "escalope-dinde-champignons-creme",
+        "polenta-cremeuse-champignons-oeuf"
+      ]
+    },
+    {
+      "id": "tomates-roties",
+      "theme": "umami",
+      "emoji": "🍅",
+      "titre": "Des tomates rôties qui ont du goût",
+      "texte": "Coupe des tomates en deux, parsème d'herbes de Provence et d'ail, et enfourne 40 minutes à 160 °C. Elles deviennent confites et très parfumées, même en hiver. Garde-les au frigo pour tes salades et tes pâtes.",
+      "recettes": []
+    },
+    {
+      "id": "sauce-soja-umami",
+      "theme": "umami",
+      "emoji": "🍶",
+      "titre": "Une goutte de sauce soja",
+      "texte": "La sauce soja n'est pas que pour l'asiatique : quelques gouttes dans une sauce tomate, un velouté de champignons ou une poêlée de légumes donnent de la profondeur. C'est ton condiment du repas : choisis-la à la place du vinaigre ou de la moutarde.",
+      "recettes": [
+        "riz-saute-oeufs-legumes"
+      ]
+    },
+    {
+      "id": "bouillon-maison",
+      "theme": "umami",
+      "emoji": "🍲",
+      "titre": "Le bouillon fait tout",
+      "texte": "Cuire le riz, les lentilles, la polenta ou les flocons dans un bouillon dégraissé au lieu de l'eau, c'est du goût en plus sans rien compter. Garde des carcasses de poulet et des fanes de légumes au congélateur pour un bouillon maison.",
+      "recettes": [
+        "porridge-sale-oeuf-fromage",
+        "polenta-cremeuse-champignons-oeuf"
+      ]
+    },
+    {
+      "id": "herbes-fraiches-a-profusion",
+      "theme": "herbes-agrumes",
+      "emoji": "🌿",
+      "titre": "Des herbes à pleines poignées",
+      "texte": "Persil, coriandre, menthe, basilic, ciboulette, aneth : les herbes fraîches ne comptent pas dans ton programme. Mets-en beaucoup, à la fin, juste avant de servir. Elles changent complètement le goût d'un plat simple.",
+      "recettes": [
+        "taboule-quinoa-poulet"
+      ]
+    },
+    {
+      "id": "garder-les-herbes",
+      "theme": "herbes-agrumes",
+      "emoji": "🫙",
+      "titre": "Des herbes fraîches toute la semaine",
+      "texte": "Mets le bouquet dans un verre d'eau, comme des fleurs, au frigo, avec un sac en plastique posé dessus. Ou cisèle-les et congèle-les dans un bac à glaçons avec un peu d'eau.",
+      "recettes": []
+    },
+    {
+      "id": "citron-vert-orange",
+      "theme": "herbes-agrumes",
+      "emoji": "🍊",
+      "titre": "Citron vert, orange, pamplemousse…",
+      "texte": "Change d'agrume ! Le citron vert va avec l'asiatique et le mexicain. Le zeste d'orange va avec les carottes, le poisson et les desserts. Une pointe de zeste de pamplemousse sur une salade surprend toujours.",
+      "recettes": [
+        "veloute-carottes-cumin-crevettes",
+        "fraises-menthe-fromage-blanc-pistaches"
+      ]
+    },
+    {
+      "id": "ail-en-chemise",
+      "theme": "herbes-agrumes",
+      "emoji": "🧄",
+      "titre": "L'ail rôti, doux comme une confiture",
+      "texte": "Mets des gousses d'ail entières, avec la peau, dans le plat du four. Après 30 minutes, elles deviennent fondantes et douces. Presse-les sur ta viande ou tes légumes : aucune agressivité, que du parfum.",
+      "recettes": [
+        "poulet-citron-thym-patate-douce"
+      ]
+    },
+    {
+      "id": "zaatar-maison",
+      "theme": "epices",
+      "emoji": "🌿",
+      "titre": "Le za'atar maison",
+      "texte": "Mélange 2 c. à soupe de thym séché, 1 c. à soupe d'origan, 1 c. à café de graines de sésame grillées et le zeste séché d'un citron. Une pincée suffit sur le poulet, les légumes rôtis, les œufs ou une tartine. Jamais piquant.",
+      "recettes": []
+    },
+    {
+      "id": "ras-el-hanout-doux",
+      "theme": "epices",
+      "emoji": "🧂",
+      "titre": "Un ras-el-hanout tout doux",
+      "texte": "Fais ton mélange sans piment : 2 c. à café de cumin, 2 de coriandre moulue, 1 de cannelle, 1 de curcuma, ½ de gingembre en poudre et ½ de paprika doux. Garde-le dans un pot pour les tajines, les carottes et les pois chiches.",
+      "recettes": [
+        "bowl-pois-chiches-roties-oeuf"
+      ]
+    },
+    {
+      "id": "herbes-de-provence",
+      "theme": "epices",
+      "emoji": "🌾",
+      "titre": "Les herbes de Provence, partout",
+      "texte": "Thym, romarin, sarriette, origan : un pot d'herbes de Provence, c'est le soleil en hiver. Frotte-les entre tes doigts avant de les mettre, pour réveiller leur parfum.",
+      "recettes": [
+        "poulet-roti-dimanche-legumes"
+      ]
+    },
+    {
+      "id": "curry-doux",
+      "theme": "epices",
+      "emoji": "🍛",
+      "titre": "Choisir un curry vraiment doux",
+      "texte": "Sur le pot, cherche « curry doux » ou « korma ». Fais toujours griller la poudre 1 minute dans la poêle avant d'ajouter le liquide : elle perd son goût de poussière et devient parfumée.",
+      "recettes": [
+        "curry-doux-poulet-coco",
+        "moules-curry-doux-creme"
+      ]
+    },
+    {
+      "id": "epices-douces-pain-epices",
+      "theme": "epices",
+      "emoji": "🍪",
+      "titre": "Le mélange « pain d'épices »",
+      "texte": "Cannelle, gingembre, muscade, girofle et un peu d'anis : c'est le parfum du pain d'épices. Une pincée dans la compote, le fromage blanc ou le porridge, et c'est déjà Noël.",
+      "recettes": [
+        "compote-chaude-fromage-blanc-noix"
+      ]
+    },
+    {
+      "id": "vinaigrette-classique",
+      "theme": "vinaigrettes",
+      "emoji": "🥗",
+      "titre": "La vinaigrette « 1 lipide + 1 condiment »",
+      "texte": "1 c. à soupe d'huile (10 g, ton lipide) + 1 c. à soupe de vinaigre (ton condiment) + du citron, de l'ail, de l'échalote et des herbes à volonté. Ajoute 1 c. à soupe d'eau : la vinaigrette est plus légère et en couvre davantage.",
+      "recettes": [
+        "maquereau-pommes-de-terre-betterave"
+      ]
+    },
+    {
+      "id": "vinaigrette-moutarde",
+      "theme": "vinaigrettes",
+      "emoji": "🟡",
+      "titre": "Vinaigrette crémeuse à la moutarde",
+      "texte": "1 c. à soupe de moutarde (ton condiment) + 1 c. à soupe d'huile (ton lipide) + 2 c. à soupe d'eau + du citron. Fouette : la moutarde rend le tout crémeux, comme une mayonnaise légère.",
+      "recettes": [
+        "salade-cesar-restes-poulet"
+      ]
+    },
+    {
+      "id": "vinaigrette-asiatique",
+      "theme": "vinaigrettes",
+      "emoji": "🥢",
+      "titre": "Vinaigrette asiatique",
+      "texte": "1 c. à soupe d'huile de sésame (ton lipide) + 1 c. à soupe de sauce soja (ton condiment) + jus de citron vert + gingembre râpé + coriandre. Sur du chou, des carottes, du concombre ou des nouilles froides.",
+      "recettes": [
+        "feuilles-laitue-crevettes-mais"
+      ]
+    },
+    {
+      "id": "vinaigrette-noix-cidre",
+      "theme": "vinaigrettes",
+      "emoji": "🌰",
+      "titre": "Huile de noix et vinaigre de cidre",
+      "texte": "Le duo d'automne : 1 c. à soupe d'huile de noix (ton lipide) + 1 c. à soupe de vinaigre de cidre (ton condiment) + échalote. Parfait avec les endives, la betterave, les lentilles et la pomme.",
+      "recettes": [
+        "salade-lentilles-oeuf-feta"
+      ]
+    },
+    {
+      "id": "vinaigrette-pot",
+      "theme": "vinaigrettes",
+      "emoji": "🫙",
+      "titre": "La vinaigrette dans un pot de confiture",
+      "texte": "Mets tous les ingrédients dans un petit pot, ferme, secoue : c'est prêt et ça se garde 3 jours au frigo. Mesure bien l'huile avec une vraie cuillère à soupe : à l'œil, on en verse souvent le double.",
+      "recettes": []
+    },
+    {
+      "id": "poisson-blanc-bon",
+      "theme": "rendre-bon",
+      "emoji": "🐟",
+      "titre": "Un poisson blanc qui a du goût",
+      "texte": "Le poisson blanc a besoin de compagnie : sauce vierge, câpres, citron, herbes, une croûte de moutarde et de persil… Et surtout, ne le cuis pas trop : 4 à 6 minutes suffisent, il doit juste se détacher en lamelles.",
+      "recettes": [
+        "poisson-puree-epinards-sauce-vierge",
+        "papillote-poisson-courgettes-riz"
+      ]
+    },
+    {
+      "id": "blanc-poulet-moelleux",
+      "theme": "rendre-bon",
+      "emoji": "🍗",
+      "titre": "Un blanc de poulet moelleux",
+      "texte": "Aplatis-le au rouleau pour qu'il ait la même épaisseur partout, fais-le dorer 3 minutes de chaque côté, puis couvre et laisse 5 minutes hors du feu. Il finit de cuire doucement et reste juteux, jamais sec.",
+      "recettes": [
+        "salade-grecque-poulet-feta",
+        "taboule-quinoa-poulet"
+      ]
+    },
+    {
+      "id": "legumes-vapeur-bons",
+      "theme": "rendre-bon",
+      "emoji": "🥦",
+      "titre": "Des légumes vapeur qui ne sont pas tristes",
+      "texte": "Cuis-les juste ce qu'il faut : ils doivent rester verts et un peu croquants. Puis assaisonne-les encore chauds : zeste de citron, herbes, une goutte de sauce soja ou ton parmesan râpé fin. Chauds, ils absorbent tout.",
+      "recettes": [
+        "gratin-pates-jambon-brocoli"
+      ]
+    },
+    {
+      "id": "courgettes-pas-fades",
+      "theme": "rendre-bon",
+      "emoji": "🥒",
+      "titre": "Des courgettes pas fades",
+      "texte": "Coupe-les en rondelles épaisses ou en demi-lunes, fais-les dorer à la poêle très chaude, puis ajoute menthe, citron et ail à la fin. Elles ont alors le goût de l'été italien, et non de l'eau.",
+      "recettes": [
+        "frittata-courgettes-pommes-de-terre"
+      ]
+    },
+    {
+      "id": "brocoli-roti",
+      "theme": "rendre-bon",
+      "emoji": "🌳",
+      "titre": "Le brocoli rôti",
+      "texte": "Essaie le brocoli au four : en petits bouquets, avec ton huile et de l'ail, 20 minutes à 200 °C. Les pointes deviennent croustillantes et grillées. Même ceux qui n'aiment pas le brocoli l'aiment comme ça.",
+      "recettes": []
+    },
+    {
+      "id": "compote-a-la-place-du-sucre",
+      "theme": "patisserie",
+      "emoji": "🍏",
+      "titre": "La compote remplace sucre et beurre",
+      "texte": "Dans une pâte, la compote sans sucres ajoutés apporte à la fois douceur et moelleux. Elle compte alors comme ton fruit : vérifie que la quantité de la recette correspond à ta portion.",
+      "recettes": [
+        "verrine-crumble-pomme-noisette"
+      ]
+    },
+    {
+      "id": "skyr-en-patisserie",
+      "theme": "patisserie",
+      "emoji": "🥛",
+      "titre": "Le skyr, l'ami des gâteaux",
+      "texte": "Épais et doux, le skyr remplace la crème dans les verrines et rend les mug cakes moelleux. Fouetté avec vanille et zeste de citron, il a un vrai goût de cheesecake.",
+      "recettes": [
+        "mug-cake-skyr-framboises",
+        "verrine-cheesecake-fraises"
+      ]
+    },
+    {
+      "id": "vanille-tonka-cannelle",
+      "theme": "patisserie",
+      "emoji": "✨",
+      "titre": "Vanille, fève tonka, cannelle",
+      "texte": "Les épices pâtissières donnent une impression de sucre sans en ajouter. Râpe un tout petit peu de fève tonka (elle est très forte) sur un fromage blanc : un goût de caramel et d'amande. La cannelle de Ceylan est plus douce et plus fine que la cannelle classique.",
+      "recettes": []
+    },
+    {
+      "id": "flocons-mixes-farine",
+      "theme": "patisserie",
+      "emoji": "🥣",
+      "titre": "Des flocons mixés à la place de la farine",
+      "texte": "Mixe tes 30 g de flocons d'avoine : tu obtiens une farine complète pour pancakes, clafoutis, muffins et mug cakes. Ils comptent comme ton féculent du petit-déjeuner.",
+      "recettes": [
+        "pancakes-avoine-banane",
+        "clafoutis-express-cerises",
+        "muffins-avoine-myrtilles-batch"
+      ]
+    },
+    {
+      "id": "fruits-rotis-dessert",
+      "theme": "patisserie",
+      "emoji": "🍑",
+      "titre": "Les fruits rôtis, dessert express",
+      "texte": "Pommes, poires, prunes, abricots, ananas : 15 à 20 minutes au four avec de la cannelle ou de la vanille. Le sucre du fruit caramélise, et tu as un dessert chaud qui sent la pâtisserie, sans rien ajouter.",
+      "recettes": [
+        "pomme-au-four-skyr-noix",
+        "prunes-roties-yaourt-noix-bresil"
+      ]
+    },
+    {
+      "id": "fleur-de-sel-sucre",
+      "theme": "patisserie",
+      "emoji": "🧂",
+      "titre": "Une pincée de sel dans le sucré",
+      "texte": "Une toute petite pincée de fleur de sel sur un crumble ou des noisettes grillées fait ressortir le goût sucré et caramel. C'est le secret du beurre salé breton.",
+      "recettes": [
+        "crumble-pomme-poire-flocons"
+      ]
     }
   ]
 }
