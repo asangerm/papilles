@@ -23,5 +23,6 @@ python -m http.server 8000   # puis ouvrir http://localhost:8000
 
 - `data/programme.json` : le programme, source de vérité (catégories → aliments → portion, par repas)
 - `data/recettes.json` : les recettes. Les quantités ne sont pas écrites dans les recettes : elles sont lues dans le programme selon le repas.
-- `data/astuces.json`, `data/aliments.json` : astuces goût et « idées en plus »
+- `data/astuces.json` : astuces goût
+- `data/aliments.json` : « idées en plus », des aliments hors programme dont la portion est calculée avec la table Ciqual 2025 de l'ANSES (`scripts/generer-idees.py`). Masquées par défaut dans l'app.
 - `sw.js` : cache hors ligne. **Incrémente `VERSION` à chaque déploiement** pour que les téléphones se mettent à jour.

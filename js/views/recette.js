@@ -64,7 +64,7 @@ export function afficher(el, route) {
               ? h`<li class="manque">${cat.emoji} ${cat.label.toLowerCase()} ✘</li>`
               : h`<li class="petit">${cat.emoji} ${cat.label.toLowerCase()} : facultatif</li>`;
             const nb = cat.nombre > 1 ? `${n} ` : '';
-            const label = n > 1 ? cat.label.toLowerCase() : cat.label.toLowerCase().replace(/s$/, '');
+            const label = cat.nombre > 1 && n === 1 ? cat.label.toLowerCase().replace(/s$/, '') : cat.label.toLowerCase();
             return h`<li>${cat.emoji} ${nb}${label} ✔${restant ? h` <span class="badge terre">+ ${restant} au choix</span>` : ''}</li>`;
           })}
         </ul>

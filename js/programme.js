@@ -127,7 +127,7 @@ export function fmtNombre(n) {
 }
 
 function arrondirG(g) {
-  return g >= 50 ? Math.round(g / 5) * 5 : Math.round(g);
+  return Math.round(g); // quantités exactes du programme (ex. 112 g de thon)
 }
 
 /** « 2 tranches (80 g) », « 100 à 120 g », « 2 œufs »… multiplié par `mult`. */
