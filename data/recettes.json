@@ -1,0 +1,133 @@
+[
+  {
+    "id": "bowl-cake-banane-myrtilles",
+    "titre": "Bowl cake moelleux banane-myrtilles",
+    "emoji": "🧁",
+    "repas": ["petit-dej"],
+    "temps": 8, "difficulte": 1,
+    "cuisine": "douceur",
+    "tags": ["douceur", "micro-ondes", "rapide"],
+    "composants": {
+      "feculent": ["flocons-avoine"],
+      "proteine": ["oeufs"],
+      "fruit": [{ "aliment": "banane", "quantite": 50 }, { "aliment": "myrtilles", "quantite": 50 }],
+      "lipides": ["puree-noisettes"]
+    },
+    "aromates_libres": ["cannelle", "vanille", "1 pincée de levure chimique"],
+    "etapes": [
+      "Écrase la banane à la fourchette dans un grand bol allant au micro-ondes.",
+      "Ajoute les 2 œufs, les flocons d'avoine, la levure, la cannelle et la vanille. Mélange bien.",
+      "Ajoute les myrtilles et enfonce-les un peu dans la pâte.",
+      "Fais cuire 2 min 30 au micro-ondes (900 W). Le centre doit être juste pris.",
+      "Laisse tiédir 2 minutes, puis fais couler la purée de noisettes sur le dessus."
+    ],
+    "astuce_gout": "Plus la banane est mûre (avec des taches noires), plus le gâteau est sucré : pas besoin d'ajouter de sucre. Mixe les flocons avant pour une texture encore plus fondante.",
+    "kcal_estime": { "petit-dej": 370 }
+  },
+  {
+    "id": "poulet-citron-thym-patate-douce",
+    "titre": "Poulet rôti citron-thym, patate douce et haricots verts",
+    "emoji": "🍗",
+    "repas": ["dejeuner", "diner"],
+    "temps": 35, "difficulte": 1,
+    "cuisine": "francaise",
+    "tags": ["four", "familial", "batch"],
+    "composants": {
+      "proteine": ["poulet"],
+      "feculent": ["patate-douce"],
+      "legumes": [{ "aliment": "haricots-verts", "quantite": 200 }],
+      "lipides": ["huile-olive"],
+      "condiment": ["moutarde"]
+    },
+    "aromates_libres": ["1 citron (jus et zeste)", "thym", "2 gousses d'ail", "1 oignon rouge", "poivre"],
+    "etapes": [
+      "Préchauffe le four à 200 °C.",
+      "Coupe la patate douce en gros cubes et l'oignon en quartiers. Mets-les sur une plaque avec l'huile d'olive, le thym et les gousses d'ail entières.",
+      "Enfourne 15 minutes.",
+      "Pendant ce temps, mélange la moutarde avec le zeste et la moitié du jus de citron. Badigeonne le poulet avec ce mélange.",
+      "Pose le poulet sur la plaque, au milieu des légumes, et remets au four 20 minutes.",
+      "Fais cuire les haricots verts 8 minutes à la vapeur ou dans l'eau bouillante.",
+      "Arrose le tout avec le reste du jus de citron et poivre."
+    ],
+    "astuce_gout": "Écrase les gousses d'ail rôties sur la patate douce : elles deviennent douces comme une confiture. Et le zeste de citron ajouté à la fin réveille tout le plat.",
+    "kcal_estime": { "dejeuner": 530, "diner": 500 }
+  },
+  {
+    "id": "papillote-poisson-courgettes-riz",
+    "titre": "Papillote de poisson blanc, courgettes, câpres et riz basmati",
+    "emoji": "🐟",
+    "repas": ["dejeuner", "diner"],
+    "temps": 25, "difficulte": 1,
+    "cuisine": "mediterraneenne",
+    "tags": ["four", "papillote", "leger"],
+    "composants": {
+      "proteine": ["poisson-blanc"],
+      "feculent": ["riz-basmati"],
+      "legumes": [{ "aliment": "courgette", "quantite": 150 }, { "aliment": "tomates-cerises", "quantite": 60 }],
+      "lipides": ["huile-olive"],
+      "condiment": ["capres"]
+    },
+    "aromates_libres": ["½ citron en rondelles", "aneth ou persil", "1 échalote", "poivre"],
+    "etapes": [
+      "Préchauffe le four à 200 °C et fais cuire le riz.",
+      "Coupe la courgette en fines rondelles, les tomates cerises en deux et l'échalote en lamelles.",
+      "Sur une grande feuille de papier cuisson, dépose les courgettes, puis le poisson, les tomates, l'échalote, les câpres et 2 rondelles de citron.",
+      "Arrose avec l'huile d'olive, poivre, et ferme bien la papillote en roulant les bords.",
+      "Enfourne 15 minutes.",
+      "Ouvre la papillote à table et parsème d'herbes fraîches. Sers avec le riz."
+    ],
+    "astuce_gout": "Le poisson blanc cuit dans le jus des légumes, des câpres et du citron : il reste moelleux et prend tout leur goût. Verse le jus de la papillote sur le riz, c'est la meilleure partie !",
+    "kcal_estime": { "dejeuner": 380, "diner": 370 }
+  },
+  {
+    "id": "salade-lentilles-oeuf-feta",
+    "titre": "Salade de lentilles, œufs mollets, feta et carottes",
+    "emoji": "🥗",
+    "repas": ["dejeuner"],
+    "temps": 20, "difficulte": 1,
+    "cuisine": "francaise",
+    "tags": ["froid", "rapide", "lunchbox"],
+    "composants": {
+      "proteine": ["oeufs"],
+      "feculent": ["lentilles-vertes"],
+      "legumes": [{ "aliment": "carotte", "quantite": 100 }, { "aliment": "salade", "quantite": 50 }, { "aliment": "radis", "quantite": 50 }],
+      "lipides": ["huile-noix", "feta"],
+      "condiment": ["vinaigre-cidre"]
+    },
+    "aromates_libres": ["1 échalote", "persil plat", "ciboulette", "1 pincée de cumin", "poivre"],
+    "etapes": [
+      "Plonge les œufs dans l'eau bouillante pendant 6 minutes, puis dans l'eau froide. Écale-les.",
+      "Râpe les carottes, coupe les radis en rondelles et cisèle l'échalote et les herbes.",
+      "Dans le saladier, fouette le vinaigre de cidre, l'huile de noix, le cumin et l'échalote.",
+      "Ajoute les lentilles cuites, les carottes, les radis et la salade. Mélange.",
+      "Pose les œufs coupés en deux, émiette la feta et parsème d'herbes."
+    ],
+    "astuce_gout": "Assaisonne les lentilles encore tièdes : elles absorbent la vinaigrette et deviennent bien plus parfumées. Le cumin et l'huile de noix leur donnent un petit goût de noisette.",
+    "kcal_estime": { "dejeuner": 520 }
+  },
+  {
+    "id": "verrine-cheesecake-fraises",
+    "titre": "Verrine façon cheesecake aux fraises et amandes grillées",
+    "emoji": "🍓",
+    "repas": ["gouter"],
+    "temps": 10, "difficulte": 1,
+    "cuisine": "douceur",
+    "tags": ["douceur", "sans-cuisson", "rapide"],
+    "composants": {
+      "laitage": ["fromage-blanc"],
+      "cannelle": ["cannelle"],
+      "oleagineux": ["amandes"],
+      "fruit": [{ "aliment": "fraises", "quantite": 100 }]
+    },
+    "aromates_libres": ["vanille", "zeste de citron"],
+    "etapes": [
+      "Fais griller les amandes 3 minutes à sec dans une poêle, puis concasse-les grossièrement.",
+      "Fouette le fromage blanc avec la vanille, le zeste de citron et la moitié de la cannelle : il devient plus léger.",
+      "Écrase la moitié des fraises à la fourchette et coupe le reste en morceaux.",
+      "Dans un verre, alterne fraises écrasées, fromage blanc et morceaux de fraises.",
+      "Termine avec les amandes et le reste de la cannelle."
+    ],
+    "astuce_gout": "Le zeste de citron et la vanille donnent le goût de cheesecake, et les amandes grillées font croustiller comme un fond de biscuit. Hors saison, prends des fruits rouges surgelés décongelés.",
+    "kcal_estime": { "gouter": 170 }
+  }
+]

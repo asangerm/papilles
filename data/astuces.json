@@ -1,0 +1,62 @@
+{
+  "themes": {
+    "techniques": { "nom": "Techniques", "emoji": "🔥" },
+    "marinades": { "nom": "Marinades", "emoji": "🥣" },
+    "umami": { "nom": "Umami", "emoji": "🍄" },
+    "herbes-agrumes": { "nom": "Herbes et agrumes", "emoji": "🌿" },
+    "epices": { "nom": "Mélanges d'épices", "emoji": "🧂" },
+    "vinaigrettes": { "nom": "Vinaigrettes", "emoji": "🥗" },
+    "rendre-bon": { "nom": "Comment rendre bon…", "emoji": "✨" },
+    "patisserie": { "nom": "Pâtisserie healthy", "emoji": "🧁" }
+  },
+  "astuces": [
+    {
+      "id": "rotir-plutot-que-bouillir",
+      "theme": "techniques",
+      "emoji": "🔥",
+      "titre": "Rôtis, plutôt que bouillis",
+      "texte": "Les légumes cuits au four à 200 °C caramélisent et deviennent sucrés. Coupe-les en morceaux de même taille, étale-les bien sur la plaque sans les entasser, et ne les remue qu'une seule fois.",
+      "recettes": ["poulet-citron-thym-patate-douce"]
+    },
+    {
+      "id": "papillote",
+      "theme": "techniques",
+      "emoji": "📦",
+      "titre": "La papillote, ton amie",
+      "texte": "Dans une papillote, rien ne s'échappe : le poisson cuit dans le jus des légumes, du citron et des herbes. Il reste moelleux sans ajouter de matière grasse en plus.",
+      "recettes": ["papillote-poisson-courgettes-riz"]
+    },
+    {
+      "id": "zeste-a-la-fin",
+      "theme": "herbes-agrumes",
+      "emoji": "🍋",
+      "titre": "Le zeste, au dernier moment",
+      "texte": "Le zeste de citron ou d'orange râpé juste avant de servir réveille n'importe quel plat. Il ne compte pas dans ton programme : n'hésite pas !",
+      "recettes": []
+    },
+    {
+      "id": "parmesan-fin",
+      "theme": "umami",
+      "emoji": "🧀",
+      "titre": "Le parmesan qui s'étale",
+      "texte": "Râpe ton parmesan avec une râpe très fine (type Microplane) : tes 20 g couvrent alors toute l'assiette, et tu as du goût à chaque bouchée.",
+      "recettes": []
+    },
+    {
+      "id": "lentilles-tiedes",
+      "theme": "rendre-bon",
+      "emoji": "🫘",
+      "titre": "Des lentilles qui ont du goût",
+      "texte": "Fais cuire les lentilles avec un oignon piqué d'un clou de girofle, du thym et du laurier. Assaisonne-les encore tièdes : elles absorbent la vinaigrette.",
+      "recettes": ["salade-lentilles-oeuf-feta"]
+    },
+    {
+      "id": "banane-a-la-place-du-sucre",
+      "theme": "patisserie",
+      "emoji": "🍌",
+      "titre": "La banane remplace le sucre",
+      "texte": "Une banane bien mûre écrasée sucre et rend moelleux un gâteau, un bowl cake ou des pancakes. Elle compte comme ton fruit du petit-déjeuner.",
+      "recettes": ["bowl-cake-banane-myrtilles"]
+    }
+  ]
+}
